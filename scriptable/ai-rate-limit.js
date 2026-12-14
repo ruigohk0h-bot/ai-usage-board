@@ -91,8 +91,14 @@ async function buildWidget() {
     row.addSpacer(6);
 
     if (svc.note) {
-      const note = row.addText(svc.note);
-      note.textColor = new Color("#9a9aa0");
+      let noteText = svc.note;
+      let staleDays = -1;
+      if (svc.checked_at) {
+        staleDays = Math.floor((Date.now() - new Date(svc.checked_at + "T00:00:00+09:00").getTime()) / 86400000);
+        if (staleDays >= 2) noteText += " (" + staleDays + "日前)";
+      }
+      const note = row.addText(noteText);
+      note.textColor = staleDays >= 8 ? new Color("#ef4444") : staleDays >= 4 ? new Color("#f59e0b") : new Color("#9a9aa0");
       note.font = Font.systemFont(10);
     }
     row.addSpacer();
