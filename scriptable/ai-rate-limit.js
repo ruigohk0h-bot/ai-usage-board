@@ -93,9 +93,9 @@ async function buildWidget() {
     row.addSpacer();
 
     if (svc.remaining_percent === null || svc.remaining_percent === undefined) {
-      const na = row.addText("残り —");
-      na.textColor = new Color("#9a9aa0");
-      na.font = Font.boldSystemFont(16);
+      const na = row.addText(svc.extra ? svc.extra : "残り —");
+      na.textColor = new Color(svc.color);
+      na.font = Font.boldSystemFont(14);
     } else {
       const remLabel = row.addText("残り ");
       remLabel.textColor = new Color("#c9c9ce");
