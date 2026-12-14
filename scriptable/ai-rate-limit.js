@@ -5,10 +5,14 @@
 const DATA_URL = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/data/usage.json";
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
 
+const FAMILY = config.widgetFamily || "systemMedium";
+const COMPACT = FAMILY !== "systemLarge";
+
 function fmtReset(iso) {
   const d = new Date(iso);
   const now = new Date();
   const base = `${d.getMonth() + 1}/${d.getDate()}(${WEEKDAYS[d.getDay()]}) ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  if (COMPACT) return base;
   const diffMs = d - now;
   if (diffMs <= 0) return base + " (リセット済みのはず)";
   const hours = Math.floor(diffMs / 3600000);
@@ -43,7 +47,7 @@ function barImage(percent, colorHex) {
 async function buildWidget() {
   const widget = new ListWidget();
   widget.backgroundColor = new Color("#17171c");
-  widget.setPadding(14, 16, 12, 16);
+  widget.setPadding(10, 12, 8, 12);
 
   let data = null;
   try {
@@ -57,8 +61,9 @@ async function buildWidget() {
     return widget;
   }
 
-  // ヘッダー
-  const head = widget.addStack();
+  // ヘッダー (コンパクト時は省略して行の高さを確保)
+  const head = COMPACT ? null : widget.addStack();
+  if (!COMPACT) {
   head.centerAlignContent();
   const title = head.addText("AI レート制限");
   title.textColor = Color.white();
@@ -68,8 +73,8 @@ async function buildWidget() {
   const updText = head.addText(`${String(upd.getHours()).padStart(2, "0")}:${String(upd.getMinutes()).padStart(2, "0")} 時点`);
   updText.textColor = new Color("#9a9aa0");
   updText.font = Font.systemFont(11);
-
-  widget.addSpacer(8);
+  }
+  widget.addSpacer(COMPACT ? 0 : 8);
 
   for (const svc of data.services) {
     const row = widget.addStack();
@@ -77,45 +82,45 @@ async function buildWidget() {
 
     const dot = row.addText("●");
     dot.textColor = new Color(svc.color);
-    dot.font = Font.systemFont(10);
+    dot.font = Font.systemFont(9);
     row.addSpacer(6);
 
     const name = row.addText(svc.name);
     name.textColor = Color.white();
-    name.font = Font.boldSystemFont(14);
+    name.font = Font.boldSystemFont(12);
     row.addSpacer(6);
 
     if (svc.note) {
       const note = row.addText(svc.note);
       note.textColor = new Color("#9a9aa0");
-      note.font = Font.systemFont(11);
+      note.font = Font.systemFont(10);
     }
     row.addSpacer();
 
     if (svc.remaining_percent === null || svc.remaining_percent === undefined) {
       const na = row.addText(svc.extra ? svc.extra : "残り —");
       na.textColor = new Color(svc.color);
-      na.font = Font.boldSystemFont(14);
+      na.font = Font.boldSystemFont(13);
     } else {
       const remLabel = row.addText("残り ");
       remLabel.textColor = new Color("#c9c9ce");
       remLabel.font = Font.systemFont(12);
       const rem = row.addText(`${svc.remaining_percent}%`);
       rem.textColor = new Color(svc.color);
-      rem.font = Font.boldSystemFont(20);
+      rem.font = Font.boldSystemFont(16);
       row.addSpacer(8);
       const reset = row.addText(fmtReset(svc.reset_at));
       reset.textColor = new Color("#9a9aa0");
-      reset.font = Font.systemFont(10);
+      reset.font = Font.systemFont(9);
     }
 
-    widget.addSpacer(3);
+    widget.addSpacer(2);
     if (svc.remaining_percent !== null && svc.remaining_percent !== undefined) {
       const bar = widget.addImage(barImage(svc.remaining_percent, svc.color));
-      bar.imageSize = new Size(300, 7);
-      bar.cornerRadius = 3;
+      bar.imageSize = new Size(288, 5);
+      bar.cornerRadius = 2;
     }
-    widget.addSpacer(8);
+    widget.addSpacer(5);
   }
 
   widget.addSpacer();
