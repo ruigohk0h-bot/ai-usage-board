@@ -1,7 +1,8 @@
 // AGENTS 発射台 (Scriptable)
 // 公式アプリのアイコンだけを大きく並べたランチャー。各セルのタップで、そのエージェント本人へ直接飛ぶ。
 // どのサイズも見出しなし・名前なしの 2x2。
-// セルごとの url は WidgetStack.url を使う (中・大サイズで有効。小サイズはウィジェット全体で1つ)。
+// セルごとの url は WidgetStack.url を使い、小サイズも含めて必ず付ける。
+// (公式ドキュメントでは小サイズは対象外。ただし全セルに付けていた版では、実機で4つとも開いたと報告あり)
 // セル以外の余白をタップした場合や、Scriptable アプリ内で実行した場合は、
 // 4つから選ぶメニューを出してそこから開く (セル個別 url が効かない環境への保険)。
 //
@@ -79,7 +80,12 @@ const FLEX = 8;
 const MARGIN = 16 + FLEX + 6;
 const GAP = 14;
 const ICON = Math.floor((HEIGHT - MARGIN * 2 - GAP) / 2);
-const CELL = Math.floor((WIDTH - MARGIN * 2 - GAP) / 2); // セル (タップ範囲) の幅
+const COLUMN = Math.floor((WIDTH - MARGIN * 2 - GAP) / 2);
+
+// セル (タップ範囲) は外周の余白と間隔の半分まで広げ、隣のセルと隙間なく並べる
+const OUTER = MARGIN - FLEX;
+const INNER = GAP / 2;
+const SIDE = Math.floor((COLUMN - ICON) / 2); // 中サイズで余る横幅を左右に振り分ける
 
 const BG = "#17171c";
 const TEXT = "#f5f5f7";
@@ -146,19 +152,21 @@ function addTextTile(line, agent) {
   addText(tile, agent.name, Math.max(8, Math.round(ICON * 0.2)), true, TEXT);
 }
 
-// セルは固定サイズ。幅に余裕がある中サイズだけ、左右のスペーサーでアイコンを中央に置く
-function addCell(row, agent, icon) {
+// 長さ固定のスペーサーだけで組む。背景色は地と同じ色で、透明な部分もタップ範囲にするために付ける
+function addCell(row, agent, icon, isTop, isLeft) {
   const cell = row.addStack();
-  cell.layoutHorizontally();
-  cell.centerAlignContent();
-  cell.size = new Size(CELL, ICON);
-  if (!SMALL) cell.url = agent.url;
+  cell.layoutVertically();
+  cell.backgroundColor = color(BG);
+  cell.url = agent.url;
 
-  const roomy = CELL >= ICON + FLEX * 2;
-  if (roomy) cell.addSpacer();
-  if (icon) cell.addImage(icon).imageSize = new Size(ICON, ICON);
-  else addTextTile(cell, agent);
-  if (roomy) cell.addSpacer();
+  cell.addSpacer(isTop ? OUTER : INNER);
+  const line = cell.addStack();
+  line.layoutHorizontally();
+  line.addSpacer(SIDE + (isLeft ? OUTER : INNER));
+  if (icon) line.addImage(icon).imageSize = new Size(ICON, ICON);
+  else addTextTile(line, agent);
+  line.addSpacer(SIDE + (isLeft ? INNER : OUTER));
+  cell.addSpacer(isTop ? INNER : OUTER);
 }
 
 function buildWidget(icons) {
@@ -169,13 +177,11 @@ function buildWidget(icons) {
 
   widget.addSpacer();
   for (let i = 0; i < AGENTS.length; i += 2) {
-    if (i > 0) widget.addSpacer(GAP);
     const row = widget.addStack();
     row.layoutHorizontally();
     row.addSpacer();
     AGENTS.slice(i, i + 2).forEach(function (agent, n) {
-      if (n > 0) row.addSpacer(GAP);
-      addCell(row, agent, icons[agent.key]);
+      addCell(row, agent, icons[agent.key], i === 0, n === 0);
     });
     row.addSpacer();
   }
