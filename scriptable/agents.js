@@ -73,9 +73,10 @@ const HEIGHT = LARGE ? WIDE : SHORT;
 // 長さ指定なしの addSpacer() は、最小でも 8pt ほど場所を取ることがある。
 // その分 (FLEX) も必ず計算に入れる。入れないと実機で端が切れる
 const FLEX = 8;
-// 枠からアイコンまでの余白。iOS が外周に 16pt の余白を足しても収まるよう、16 + FLEX を確保する
-const MARGIN = 16 + FLEX;
-const GAP = 10;
+// 枠からアイコンまでの余白。iOS が外周に 16pt の余白を足しても収まる 16 + FLEX に、
+// 詰まって見えないためのゆとり 6pt を足す
+const MARGIN = 16 + FLEX + 6;
+const GAP = 14;
 const ICON = Math.floor((HEIGHT - MARGIN * 2 - GAP) / 2);
 const CELL = Math.floor((WIDTH - MARGIN * 2 - GAP) / 2); // セル (タップ範囲) の幅
 
@@ -141,7 +142,7 @@ function addTextTile(line, agent) {
   tile.size = new Size(ICON, ICON);
   tile.backgroundColor = color(agent.tint, 0.25);
   tile.cornerRadius = Math.round(ICON * 0.22);
-  addText(tile, agent.name, Math.round(ICON * 0.2), true, TEXT);
+  addText(tile, agent.name, Math.max(8, Math.round(ICON * 0.2)), true, TEXT);
 }
 
 // セルは固定サイズ。幅に余裕がある中サイズだけ、左右のスペーサーでアイコンを中央に置く
