@@ -151,21 +151,33 @@ async function loadFeed() {
 }
 
 // ---- 表示 --------------------------------------------------------------
+// バーの fill の幅 (pt)。トラック幅 × 使用率
+function barFillWidth(used, trackWidth) {
+  const percent = Math.min(100, Math.max(0, num(used, 0)));
+  return (trackWidth * percent) / 100;
+}
+
+// 暗いトラックの中に、左から [fill][残り] を固定長で並べる。合計は必ずトラック幅になる。
+// 長さ指定なしの addSpacer() は使わない: 伸びて fill が全幅になり、使用率と合わなくなるため
 function addBar(parent, used, hex, alpha, L) {
+  const fillWidth = barFillWidth(used, L.barW);
+  const restWidth = L.barW - fillWidth;
+
   const track = parent.addStack();
   track.layoutHorizontally();
   track.size = new Size(L.barW, L.barH);
   track.backgroundColor = color(TRACK);
   track.cornerRadius = L.barH / 2;
-  const width = Math.round((L.barW * num(used, 0)) / 100);
-  if (width > 0) {
+
+  if (fillWidth > 0) {
     const fill = track.addStack();
-    fill.size = new Size(Math.max(L.barH, width), L.barH);
+    fill.layoutHorizontally();
+    fill.size = new Size(fillWidth, L.barH);
     fill.backgroundColor = color(hex, alpha);
-    fill.cornerRadius = L.barH / 2;
-    fill.addSpacer();
+    fill.cornerRadius = Math.min(L.barH, fillWidth) / 2;
+    fill.addSpacer(fillWidth); // size が効かない場合でも、中身の長さで幅が決まる
   }
-  track.addSpacer();
+  if (restWidth > 0) track.addSpacer(restWidth);
 }
 
 function addRow(widget, svc, L) {
