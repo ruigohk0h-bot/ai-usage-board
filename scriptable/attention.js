@@ -43,11 +43,46 @@ function agoText(iso) {
   const t = parseTime(iso);
   if (t === null) return "";
   const mins = Math.max(0, Math.floor((Date.now() - t) / 60000));
-  if (mins < 1) return "いま";
-  if (mins < 60) return `${mins}分前から`;
+  if (mins < 1) return "just now";
+  if (mins < 60) return `${mins}m ago`;
   const hours = Math.floor(mins / 60);
-  if (hours < 24) return `${hours}時間前から`;
-  return `${Math.floor(hours / 24)}日前から`;
+  if (hours < 24) return `${hours}h ago`;
+  return `${Math.floor(hours / 24)}d ago`;
+}
+
+// ---- ラベル (データは日本語のまま、表示だけ英語に読み替える) ------------
+const LABELS = {
+  "承認": "APPROVAL",
+  "承認待ち": "APPROVAL",
+  "判断": "DECISION",
+  "判断待ち": "DECISION",
+  "確認": "REVIEW",
+  "確認待ち": "REVIEW",
+  "レビュー": "REVIEW",
+  "返信": "REPLY",
+  "返信待ち": "REPLY",
+  "回答": "ANSWER",
+  "回答待ち": "ANSWER",
+  "入力": "INPUT",
+  "入力待ち": "INPUT",
+  "支払い": "PAYMENT",
+  "支払": "PAYMENT",
+  "ログイン": "LOGIN",
+  "投稿承認": "POST",
+  "至急": "URGENT",
+  "Threads承認": "THREADS",
+  "X承認": "X",
+  "LINE返信": "LINE",
+};
+
+function labelText(raw) {
+  const s = String(raw || "").trim();
+  if (!s) return "DECISION";
+  if (LABELS[s]) return LABELS[s];
+  // 「〇〇承認」「〇〇返信」など、英字サービス名 + 定型語は サービス名だけ大文字で出す
+  const m = s.match(/^([A-Za-z0-9][A-Za-z0-9 ._-]*?)\s*(承認|承認待ち|返信|返信待ち|確認|確認待ち)$/);
+  if (m) return m[1].toUpperCase();
+  return s; // 未知のラベルはそのまま
 }
 
 function clockText(iso, fallback) {
@@ -228,10 +263,10 @@ function addItemCard(parent, item, opt) {
   const meta = body.addStack();
   meta.centerAlignContent();
   if (urgent) {
-    addPill(meta, "至急", col("#ffffff"), col(C.red, 1), opt.metaSize - 1);
+    addPill(meta, "URGENT", col("#ffffff"), col(C.red, 1), opt.metaSize - 1);
     meta.addSpacer(5);
   }
-  addText(meta, item.source_label || "判断待ち", Font.boldSystemFont(opt.metaSize), col(accent), { lines: 1 });
+  addText(meta, labelText(item.source_label), Font.boldSystemFont(opt.metaSize), col(accent), { lines: 1 });
   meta.addSpacer();
   const ago = agoText(item.since);
   if (ago) addText(meta, ago, Font.mediumSystemFont(opt.metaSize), col(urgent ? "#ffb3ad" : C.sub), { lines: 1 });
@@ -244,7 +279,7 @@ function addItemCard(parent, item, opt) {
   }
 
   body.addSpacer(opt.lineGap);
-  addText(body, item.title || "(無題)", Font.semiboldSystemFont(opt.titleSize), col(C.text), { lines: opt.titleLines, scale: 0.9 });
+  addText(body, item.title || "(untitled)", Font.semiboldSystemFont(opt.titleSize), col(C.text), { lines: opt.titleLines, scale: 0.9 });
   return card;
 }
 
@@ -267,24 +302,19 @@ function buildMedium(widget, items, data, offline) {
   label.centerAlignContent();
   addText(label, "●", Font.systemFont(7), col(accent));
   label.addSpacer(4);
-  addText(label, "あなたの番", Font.boldSystemFont(11), col(C.sub), { lines: 1 });
+  addText(label, "YOUR MOVE", Font.heavySystemFont(11), col(C.sub), { lines: 1 });
 
   left.addSpacer();
   const num = left.addStack();
   num.bottomAlignContent();
   addText(num, String(items.length), Font.heavySystemFont(items.length >= 10 ? 40 : 50), col(accent), { lines: 1, scale: 0.6 });
-  num.addSpacer(2);
-  const unit = num.addStack();
-  unit.layoutVertically();
-  addText(unit, "件", Font.boldSystemFont(15), col(C.text));
-  unit.addSpacer(7);
-  addText(left, "判断待ち", Font.semiboldSystemFont(11), col(C.sub), { lines: 1 });
+  addText(left, items.length === 1 ? "PENDING ITEM" : "PENDING ITEMS", Font.boldSystemFont(10), col(C.sub), { lines: 1, scale: 0.8 });
   left.addSpacer();
 
   if (urgentCount > 0) {
-    addPill(left, `至急 ${urgentCount}`, col("#ffffff"), col(C.red), 11);
+    addPill(left, `URGENT ${urgentCount}`, col("#ffffff"), col(C.red), 11);
   } else {
-    addText(left, (offline ? "オフライン " : "") + clockText(data.updated_at, "--:--") + " 確認", Font.systemFont(10), col(C.muted), { lines: 1, scale: 0.8 });
+    addText(left, (offline ? "OFFLINE " : "UPDATED ") + clockText(data.updated_at, "--:--"), Font.mediumSystemFont(10), col(C.muted), { lines: 1, scale: 0.8 });
   }
 
   row.addSpacer(10);
@@ -315,7 +345,7 @@ function buildMedium(widget, items, data, offline) {
       const more = right.addStack();
       more.centerAlignContent();
       more.addSpacer(11);
-      addText(more, `ほか ${items.length - shown.length} 件`, Font.semiboldSystemFont(11), col(C.sub));
+      addText(more, `+${items.length - shown.length} MORE`, Font.boldSystemFont(11), col(C.sub));
       more.addSpacer();
     }
     right.addSpacer();
@@ -334,29 +364,24 @@ function buildLarge(widget, items, data, offline) {
   head.centerAlignContent();
   const hl = head.addStack();
   hl.layoutVertically();
-  addText(hl, "あなたの番です", Font.boldSystemFont(18), col(C.text), { lines: 1 });
+  addText(hl, "YOUR MOVE", Font.heavySystemFont(19), col(C.text), { lines: 1 });
   hl.addSpacer(2);
   const subline = hl.addStack();
   subline.centerAlignContent();
-  addText(subline, "MUSEがあなたの判断を待っています", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.85 });
+  addText(subline, "MUSE is waiting on your call", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.85 });
   head.addSpacer();
 
   const count = head.addStack();
   count.bottomAlignContent();
   addText(count, String(items.length), Font.heavySystemFont(36), col(accent), { lines: 1, scale: 0.6 });
-  count.addSpacer(2);
-  const cu = count.addStack();
-  cu.layoutVertically();
-  addText(cu, "件", Font.boldSystemFont(14), col(C.text));
-  cu.addSpacer(5);
 
   widget.addSpacer(8);
   if (urgentCount > 0) {
     const ur = widget.addStack();
     ur.centerAlignContent();
-    addPill(ur, `至急 ${urgentCount}件`, col("#ffffff"), col(C.red), 11);
+    addPill(ur, `URGENT ${urgentCount}`, col("#ffffff"), col(C.red), 11);
     ur.addSpacer(6);
-    addText(ur, "先に見てください", Font.semiboldSystemFont(11), col("#ffb3ad"));
+    addText(ur, "Handle these first", Font.semiboldSystemFont(11), col("#ffb3ad"));
     widget.addSpacer(8);
   } else {
     const line = widget.addStack();
@@ -382,10 +407,10 @@ function buildLarge(widget, items, data, offline) {
   const foot = widget.addStack();
   foot.centerAlignContent();
   if (items.length > shown.length) {
-    addText(foot, `ほか ${items.length - shown.length} 件`, Font.semiboldSystemFont(11), col(C.sub));
+    addText(foot, `+${items.length - shown.length} MORE`, Font.boldSystemFont(11), col(C.sub));
   }
   foot.addSpacer();
-  addText(foot, (offline ? "オフライン表示 · " : "最終確認 ") + clockText(data.updated_at, "--:--"), Font.systemFont(10), col(C.muted), { lines: 1 });
+  addText(foot, (offline ? "OFFLINE " : "UPDATED ") + clockText(data.updated_at, "--:--"), Font.mediumSystemFont(10), col(C.muted), { lines: 1 });
 }
 
 // ---- レイアウト: 待ちなし ---------------------------------------------
@@ -393,16 +418,16 @@ function buildEmpty(widget, data, offline) {
   widget.backgroundImage = backgroundImage(C.mint, LARGE ? 0.5 : 0.14, LARGE ? 0.42 : 0.5);
   widget.setPadding(LARGE ? 16 : 14, LARGE ? 16 : 16, 14, 16);
 
-  const stamp = (offline ? "オフライン表示 · " : "最終確認 ") + clockText(data.updated_at, "--:--");
+  const stamp = (offline ? "OFFLINE " : "UPDATED ") + clockText(data.updated_at, "--:--");
 
   if (!LARGE) {
     const head = widget.addStack();
     head.centerAlignContent();
     addText(head, "●", Font.systemFont(7), col(C.mint));
     head.addSpacer(4);
-    addText(head, "あなたの番", Font.boldSystemFont(11), col(C.sub));
+    addText(head, "YOUR MOVE", Font.heavySystemFont(11), col(C.sub));
     head.addSpacer();
-    addText(head, stamp, Font.systemFont(10), col(C.muted), { lines: 1 });
+    addText(head, stamp, Font.mediumSystemFont(10), col(C.muted), { lines: 1 });
 
     widget.addSpacer();
     const row = widget.addStack();
@@ -412,10 +437,10 @@ function buildEmpty(widget, data, offline) {
     row.addSpacer(16);
     const txt = row.addStack();
     txt.layoutVertically();
-    addText(txt, "いま待ちなし", Font.heavySystemFont(24), col(C.text), { lines: 1, scale: 0.8 });
+    addText(txt, "ALL CLEAR", Font.heavySystemFont(26), col(C.text), { lines: 1, scale: 0.8 });
     txt.addSpacer(4);
-    addText(txt, "MUSEは自走中。判断が必要になったら", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.8 });
-    addText(txt, "ここにお知らせします。", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.8 });
+    addText(txt, "MUSE is on it. Nothing needs you.", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.8 });
+    addText(txt, "You'll see it here when it does.", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.8 });
     row.addSpacer();
     widget.addSpacer();
     return;
@@ -423,11 +448,9 @@ function buildEmpty(widget, data, offline) {
 
   const head = widget.addStack();
   head.centerAlignContent();
-  addText(head, "あなたの番です", Font.boldSystemFont(18), col(C.text));
+  addText(head, "YOUR MOVE", Font.heavySystemFont(19), col(C.text));
   head.addSpacer();
   addText(head, "0", Font.heavySystemFont(36), col(C.mint));
-  head.addSpacer(2);
-  addText(head, "件", Font.boldSystemFont(14), col(C.text));
 
   widget.addSpacer();
   const center = widget.addStack();
@@ -439,16 +462,16 @@ function buildEmpty(widget, data, offline) {
 
   const t1 = widget.addStack();
   t1.addSpacer();
-  addText(t1, "いま待ちなし", Font.heavySystemFont(28), col(C.text));
+  addText(t1, "ALL CLEAR", Font.heavySystemFont(30), col(C.text));
   t1.addSpacer();
   widget.addSpacer(6);
   const t2 = widget.addStack();
   t2.addSpacer();
-  addText(t2, "MUSEは自走中。ひと息どうぞ。", Font.systemFont(13), col(C.sub));
+  addText(t2, "MUSE is on it. Take a breather.", Font.systemFont(13), col(C.sub));
   t2.addSpacer();
   const t3 = widget.addStack();
   t3.addSpacer();
-  addText(t3, "判断が必要になったらここにお知らせします。", Font.systemFont(12), col(C.muted));
+  addText(t3, "Anything that needs you will show up here.", Font.systemFont(12), col(C.muted));
   t3.addSpacer();
 
   widget.addSpacer();
@@ -465,11 +488,11 @@ function buildError(widget) {
   head.centerAlignContent();
   addText(head, "●", Font.systemFont(7), col(C.muted));
   head.addSpacer(4);
-  addText(head, "あなたの番", Font.boldSystemFont(11), col(C.sub));
+  addText(head, "YOUR MOVE", Font.heavySystemFont(11), col(C.sub));
   widget.addSpacer();
-  addText(widget, "いまは確認できません", Font.boldSystemFont(LARGE ? 20 : 17), col(C.text));
+  addText(widget, "OFFLINE", Font.heavySystemFont(LARGE ? 24 : 20), col(C.text));
   widget.addSpacer(4);
-  addText(widget, "通信が戻ると自動で更新されます。", Font.systemFont(11), col(C.sub));
+  addText(widget, "Can't reach the board. It'll refresh once you're back online.", Font.systemFont(11), col(C.sub), { lines: 2 });
   widget.addSpacer();
 }
 
