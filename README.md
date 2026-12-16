@@ -19,6 +19,7 @@ AIサービスの使用量（残り%とリセット時刻）を、スマホの�
 
 - Muse: 週間枠（残り% / リセット）
 - Claude (Team): セッション枠・週間枠（残り% / リセット）
+- ChatGPT (Plus): Codex の5時間枠・週間枠（残り% / リセット）
 
 ## ウィジェットの入れ方（iPhone）
 
@@ -29,3 +30,5 @@ AIサービスの使用量（残り%とリセット時刻）を、スマホの�
 ## 更新
 
 `data/usage.json` はClaudeが使用量確認のたびに更新する。Claude (Team) 分は、VM側のClaude Code CLIログインが済むと自動取得に切り替わる。
+
+ChatGPT 分は、`codex login` 済みのPCで `node tools/fetch-chatgpt-usage.mjs --write` を実行すると、`data/usage.json` の2行が更新される（commit と push は別途）。

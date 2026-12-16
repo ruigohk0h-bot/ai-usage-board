@@ -1,5 +1,5 @@
 // AI 使用量ボード (Scriptable) - シンプル版
-// data/usage.json を読んで3行表示するだけ。実機で落ちないことを最優先にしている。
+// data/usage.json を読んで行を並べるだけ。実機で落ちないことを最優先にしている。
 //
 // 守ること:
 // - 背景は単色。画像はバーだけで、描けなければスタックのバーに切り替える
@@ -7,12 +7,12 @@
 // - Scriptable の API に渡す値は、必ず下の str() / num() / color() / addText() を通す
 
 const DATA_URL = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/data/usage.json";
-const VERSION = "v8"; // 画面右上に出す。どのコードで描かれたかを実機で見分けるため
+const VERSION = "v9"; // 画面右上に出す。どのコードで描かれたかを実機で見分けるため
 const CACHE_NAME = "ai-usage-board-cache.json";
 const STALE_HOURS = 12;
 const REFRESH_MINUTES = 15; // iOS への希望値。実際の更新時刻は iOS が決める
 const RETRY_MINUTES = 5; // 取得に失敗したとき
-const MAX_ROWS = 3;
+const MAX_ROWS = 5; // 超えた分は見出しに "+N" と出す
 const WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
 const BG = "#17171c";
@@ -28,6 +28,14 @@ const RED = "#ff5d52";
 
 const MEDIUM = { large: false, pad: 10, side: 14, head: 10, big: 24, bigW: 68, name: 12, small: 9, barW: 216, barH: 5, gap: 2 };
 const LARGE = { large: true, pad: 18, side: 16, head: 13, big: 28, bigW: 76, name: 16, small: 10, barW: 208, barH: 8, gap: 6 };
+// 4行以上のとき。中サイズは1行を「見出し＋リセット」「バー」の2段に詰める (compact)
+const MEDIUM_MANY = { large: false, compact: true, pad: 10, side: 14, head: 10, big: 16, bigW: 46, name: 11, small: 9, barW: 238, barH: 4, gap: 1 };
+const LARGE_MANY = { large: true, pad: 14, side: 16, head: 12, big: 26, bigW: 76, name: 14, small: 10, barW: 208, barH: 6, gap: 3 };
+
+function layoutFor(L, count) {
+  if (count <= 3) return L;
+  return L.large ? LARGE_MANY : MEDIUM_MANY;
+}
 
 // ---- 値の防御 ----------------------------------------------------------
 function str(v, fallback) {
@@ -263,9 +271,12 @@ function addRow(widget, svc, L, offline) {
     addText(title, svc.note, L.name - 2, false, GRAY, alpha);
   }
   title.addSpacer();
+  // 詰めた行では、古い・オフラインのときだけリセットの代わりに確認時刻を出す
+  if (L.compact) addText(title, dim ? checked : resetLabel(svc.reset_at), L.small, dim, dim ? WHITE : GRAY, dim ? 0.7 : 1);
 
   right.addSpacer(L.gap);
   addBar(right, used, hex, alpha, L);
+  if (L.compact) return;
   right.addSpacer(L.gap);
 
   const meta = right.addStack();
@@ -311,9 +322,11 @@ function messageWidget(L, title, detail) {
 async function buildWidget(L) {
   const feed = await loadFeed();
   if (!feed.data) return messageWidget(L, "OFFLINE", "No saved data yet. Will retry automatically.");
-  const rows = feed.data.services.filter(function (s) { return !!s && typeof s === "object"; }).slice(0, MAX_ROWS);
+  const all = feed.data.services.filter(function (s) { return !!s && typeof s === "object"; });
+  const rows = all.slice(0, MAX_ROWS);
   if (rows.length === 0) return messageWidget(L, "NO DATA", "The usage feed is empty.");
 
+  L = layoutFor(L, rows.length);
   const widget = newWidget(L, feed.offline);
   const head = widget.addStack();
   head.layoutHorizontally();
@@ -321,6 +334,10 @@ async function buildWidget(L) {
   head.addSpacer(5);
   if (feed.offline) addText(head, "OFFLINE", L.head, true, AMBER);
   else addText(head, "% USED", L.head, false, GRAY);
+  if (all.length > rows.length) {
+    head.addSpacer(5);
+    addText(head, "+" + (all.length - rows.length), L.head, true, AMBER);
+  }
   head.addSpacer();
   // FEED = データの更新時刻、RUN = この画面を作った時刻。RUN が古ければ iOS がまだ描き直していない
   addText(head, VERSION + " FEED " + stamp(parseTime(feed.data.updated_at)) + " / RUN " + stamp(Date.now()), L.small, false, GRAY);
