@@ -6,7 +6,9 @@
 // セル以外の余白をタップした場合や、Scriptable アプリ内で実行した場合は、
 // 4つから選ぶメニューを出してそこから開く (セル個別 url が効かない環境への保険)。
 //
-// アイコンは assets/icons/{key}.png (App Store 公式アートワークを角丸に加工したもの)。
+// 元のアイコンは assets/icons/{key}.png (App Store 公式アートワークを角丸に加工したもの)。
+// 表示に使うのは assets/icons/clear/{key}.png で、地を半透明にし、絵柄を透明度でも描き分けた版。
+// ホーム画面が「色合い調整」「クリア」のとき、不透明な画像は白い四角に塗りつぶされうるため。
 // cue.png だけは「Cue!」の文字を外すため、顔の部分を切り抜いている。
 // dot.png は本人の Dot「わた」のアバター (本人提供のスクショから切り抜き)。
 // 一度読めたら端末に保存して使い回す。画像を差し替えたら ICON_VERSION を上げること。
@@ -47,8 +49,8 @@ const AGENTS = [
   },
 ];
 
-const ICON_BASE = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/assets/icons/";
-const ICON_VERSION = 4;
+const ICON_BASE = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/assets/icons/clear/";
+const ICON_VERSION = 5;
 
 // Scriptable の値は "small" / "medium" / "large" ("systemSmall" ではない)
 const FAMILY = String(config.widgetFamily || "medium");
