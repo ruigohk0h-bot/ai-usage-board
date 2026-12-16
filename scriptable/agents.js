@@ -152,11 +152,13 @@ function addTextTile(line, agent) {
   addText(tile, agent.name, Math.max(8, Math.round(ICON * 0.2)), true, TEXT);
 }
 
-// 長さ固定のスペーサーだけで組む。背景色は地と同じ色で、透明な部分もタップ範囲にするために付ける
+// 長さ固定のスペーサーだけで組む。背景色は、アイコンの周りもタップ範囲にするために付ける。
+// 必ずほぼ透明にする: ホーム画面が「色合い調整」「クリア」のとき、iOS は不透明な色を白で塗るため、
+// 不透明にするとウィジェット全体が白くなる
 function addCell(row, agent, icon, isTop, isLeft) {
   const cell = row.addStack();
   cell.layoutVertically();
-  cell.backgroundColor = color(BG);
+  cell.backgroundColor = color("#ffffff", 0.01);
   cell.url = agent.url;
 
   cell.addSpacer(isTop ? OUTER : INNER);
