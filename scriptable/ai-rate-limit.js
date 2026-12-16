@@ -2,12 +2,12 @@
 // data/usage.json を読んで3行表示するだけ。実機で落ちないことを最優先にしている。
 //
 // 守ること:
-// - 画像生成 API は使わない。背景は単色、バーは背景色付きの空スタック
+// - 背景は単色。画像はバーだけで、描けなければスタックのバーに切り替える
 // - フォントは Font.systemFont / Font.boldSystemFont のみ
 // - Scriptable の API に渡す値は、必ず下の str() / num() / color() / addText() を通す
 
 const DATA_URL = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/data/usage.json";
-const VERSION = "v7"; // 画面右上に出す。どのコードで描かれたかを実機で見分けるため
+const VERSION = "v8"; // 画面右上に出す。どのコードで描かれたかを実機で見分けるため
 const CACHE_NAME = "ai-usage-board-cache.json";
 const STALE_HOURS = 12;
 const REFRESH_MINUTES = 15; // iOS への希望値。実際の更新時刻は iOS が決める
@@ -174,9 +174,43 @@ function barFillWidth(used, trackWidth) {
   return (trackWidth * percent) / 100;
 }
 
-// 暗いトラックの中に、左から [fill][残り] を固定長で並べる。合計は必ずトラック幅になる。
-// 長さ指定なしの addSpacer() は使わない: 伸びて fill が全幅になり、使用率と合わなくなるため
+// バーを1枚の透過画像として描く。1pt = 3px
+function barImage(used, hex, alpha, L) {
+  const px = 3;
+  const w = L.barW * px;
+  const h = L.barH * px;
+  const fill = Math.round(barFillWidth(used, w));
+  const ctx = new DrawContext();
+  ctx.size = new Size(w, h);
+  ctx.opaque = false;
+  ctx.respectScreenScale = false;
+  const shape = function (width, fillColor) {
+    const r = Math.min(h, width) / 2;
+    const path = new Path();
+    path.addRoundedRect(new Rect(0, 0, width, h), r, r);
+    ctx.addPath(path);
+    ctx.setFillColor(fillColor);
+    ctx.fillPath();
+  };
+  shape(w, color(TRACK_HEX, TRACK_ALPHA));
+  if (fill > 0) shape(fill, color(hex, alpha));
+  return ctx.getImage();
+}
+
 function addBar(parent, used, hex, alpha, L) {
+  let image = null;
+  try {
+    image = barImage(used, hex, alpha, L);
+  } catch (e) {
+    console.log(str(e, "bar image failed"));
+  }
+  if (image) parent.addImage(image).imageSize = new Size(L.barW, L.barH);
+  else addStackBar(parent, used, hex, alpha, L);
+}
+
+// 画像が作れないときの予備。左から [fill][残り] を固定長で並べる。合計は必ずトラック幅になる。
+// 長さ指定なしの addSpacer() は使わない: 伸びて使用率と合わなくなるため
+function addStackBar(parent, used, hex, alpha, L) {
   const fillWidth = barFillWidth(used, L.barW);
   const restWidth = L.barW - fillWidth;
 
