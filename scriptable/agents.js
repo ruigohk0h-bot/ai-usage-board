@@ -73,8 +73,9 @@ const HEIGHT = LARGE ? WIDE : SHORT;
 // 長さ指定なしの addSpacer() は、最小でも 8pt ほど場所を取ることがある。
 // その分 (FLEX) も必ず計算に入れる。入れないと実機で端が切れる
 const FLEX = 8;
-const MARGIN = 12; // 枠からアイコンまでの余白 (FLEX を含む)
-const GAP = LARGE ? 10 : 8;
+// 枠からアイコンまでの余白。iOS が外周に 16pt の余白を足しても収まるよう、16 + FLEX を確保する
+const MARGIN = 16 + FLEX;
+const GAP = 10;
 const ICON = Math.floor((HEIGHT - MARGIN * 2 - GAP) / 2);
 const CELL = Math.floor((WIDTH - MARGIN * 2 - GAP) / 2); // セル (タップ範囲) の幅
 
@@ -161,8 +162,7 @@ function addCell(row, agent, icon) {
 function buildWidget(icons) {
   const widget = new ListWidget();
   widget.backgroundColor = color(BG);
-  const pad = MARGIN - FLEX; // 残りは外周のスペーサーが受け持つ
-  widget.setPadding(pad, pad, pad, pad);
+  widget.setPadding(0, 0, 0, 0); // 余白は外周のスペーサーが受け持ち、全体を中央に置く
   // widget.url は設定しない: セル外の余白タップは Scriptable を開き、選択メニューを出す
 
   widget.addSpacer();
