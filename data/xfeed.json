@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-12-17T00:47:00+09:00",
+  "stale": false,
+  "items": [
+    {"kind": "trend", "rank": 1, "topic": "#ポリティカルパン", "summary": "香取慎吾出演の水10ドラマ。Blu-ray&DVD BOX発売決定の発表で話題", "metric": "110.3K posts", "url": "https://x.com/search?q=%23%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3"},
+    {"kind": "trend", "rank": 2, "topic": "名探偵津田", "summary": "水曜日のダウンタウンの人気企画が放送。SCRAPコラボのドッキリキット発売も発表", "metric": "63.2K posts", "url": "https://x.com/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E6%B4%A5%E7%94%B0"},
+    {"kind": "trend", "rank": 3, "topic": "#水曜日のダウンタウン", "summary": "名探偵津田の新作回が放送され、津田ワールドの住人たちの再登場で盛り上がり", "metric": "36.8K posts", "url": "https://x.com/search?q=%23%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%82%BF%E3%82%A6%E3%83%B3"},
+    {"kind": "ai", "topic": "AIエージェントの自律性", "summary": "高自律エージェントOpenClawが示した能力の行き先を論じた投稿が30万回表示で拡散", "metric": "30.5万 views", "url": "https://x.com/search?q=OpenClaw"},
+    {"kind": "ai", "topic": "Anthropic社内のAI稼働", "summary": "社内AIエージェントの仕事量が7か月で約195倍、従業員5,300人に約43,000体が同時稼働との投稿", "metric": null, "url": "https://x.com/search?q=Anthropic%20AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88"}
+  ]
+}
