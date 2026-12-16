@@ -21,8 +21,8 @@ const SAND = "#e6dccd";
 const GRAY = "#a5a5ad";
 const AMBER = "#f6a54a";
 
-// 画面幅ごとのウィジェット寸法 (pt): [画面幅, 小の一辺, 中・大の幅, 大の高さ]
-const FRAMES = [[320, 141, 292, 311], [360, 155, 329, 345], [375, 148, 321, 324], [390, 158, 338, 354], [414, 169, 360, 379], [430, 170, 364, 382]];
+// 画面幅ごとのウィジェットの高さ (pt): [画面幅, 小・中, 大]。行数と行間を決めるためだけに使う
+const FRAMES = [[320, 141, 311], [360, 155, 345], [375, 148, 324], [390, 158, 354], [414, 169, 379], [430, 170, 382]];
 
 // rows = 最大行数。行が少なく高さに余裕があれば、summary は maxLines 行まで使う
 const SMALL = { small: true, rows: 3, maxLines: 2, pad: 10, side: 12, head: 11, topic: 12, summary: 9, metric: 8, lead: 18, gap: 5 };
@@ -114,7 +114,7 @@ function pickItems(items, max) {
 }
 
 // ---- 寸法 --------------------------------------------------------------
-function frameSize(family) {
+function frameHeight(family) {
   let f = FRAMES[0]; // 画面幅が分からなければ、必ず収まる一番小さい寸法
   try {
     const s = Device.screenSize();
@@ -123,8 +123,7 @@ function frameSize(family) {
   } catch (e) {
     // 一番小さい寸法のまま
   }
-  if (family === "small") return { w: f[1], h: f[1] };
-  return { w: f[2], h: family === "large" ? f[3] : f[1] };
+  return family === "large" ? f[2] : f[1];
 }
 
 // ---- 表示 --------------------------------------------------------------
@@ -165,17 +164,26 @@ function addHeader(widget, L, time, stale, hidden) {
   }
 }
 
-// 左に寄せた1行。幅を固定して、長い文字が metric を押し出さないようにする
-function addLine(parent, width, value, size, bold, hex) {
+// 左に寄せた1行。幅は指定せず、空いた幅に合わせて伸び縮みさせる
+function addLine(parent, value, size, bold, hex) {
   const line = parent.addStack();
   line.layoutHorizontally();
-  line.size = new Size(width, 0);
   const t = addText(line, value, size, bold, hex);
   line.addSpacer();
   return t;
 }
 
-function addRow(widget, it, L, frame, lines, padV) {
+// 右端の metric。幅を固定して先に確保するので、狭いときは左のトピックと要約が先に縮む
+function addMetric(parent, value, L) {
+  const box = parent.addStack();
+  box.layoutHorizontally();
+  box.size = new Size(FLEX + textWidth(value, L.metric) + 2, 0);
+  box.addSpacer();
+  addText(box, value, L.metric, false, SAND).minimumScaleFactor = 0.5;
+}
+
+// 横幅は画面幅から決め打ちしない。実際の枠より広いと、左右がはみ出して切れるため (iPhone Duo で発生)
+function addRow(widget, it, L, lines, padV) {
   const row = widget.addStack();
   row.layoutHorizontally();
   row.centerAlignContent();
@@ -200,36 +208,29 @@ function addRow(widget, it, L, frame, lines, padV) {
 
   // 小サイズは幅がないので、metric は単位を省いて summary の行の右端に置く
   const metric = L.small ? it.metric.replace(/\s*(posts|views)$/i, "") : it.metric;
-  const full = frame.w - L.side * 2 - L.lead - L.gap;
-  const metricW = metric ? Math.min(textWidth(metric, L.metric) + 2, Math.round(full * 0.4)) : 0;
-  const beside = metric ? full - metricW - (L.small ? 0 : FLEX) : full;
-
   const body = row.addStack();
   body.layoutVertically();
-  addLine(body, L.small ? full : beside, it.topic, L.topic, true, WHITE);
+  addLine(body, it.topic, L.topic, true, WHITE);
   if (!L.small) {
-    if (it.summary) addLine(body, beside, it.summary, L.summary, false, GRAY).lineLimit = lines;
-    row.addSpacer();
-    if (metric) addText(row, metric, L.metric, false, SAND);
+    if (it.summary) addLine(body, it.summary, L.summary, false, GRAY).lineLimit = lines;
+    if (metric) addMetric(row, metric, L);
   } else if (it.summary || metric) {
     const sub = body.addStack();
     sub.layoutHorizontally();
-    sub.size = new Size(full, 0);
-    if (it.summary) addLine(sub, beside, it.summary, L.summary, false, GRAY).lineLimit = lines;
+    if (it.summary) addLine(sub, it.summary, L.summary, false, GRAY).lineLimit = lines;
     else sub.addSpacer();
-    if (metric) addText(sub, metric, L.metric, false, SAND);
+    if (metric) addMetric(sub, metric, L);
   }
 }
 
 function feedWidget(data, family) {
-  const frame = frameSize(family);
   const all = readItems(data);
   let L = family === "small" ? SMALL : family === "large" ? LARGE : MEDIUM;
   if (L === MEDIUM && all.length <= MEDIUM_FEW.rows) L = MEDIUM_FEW;
 
   const stale = data.stale === true;
   const headH = L.pad + L.head * LINE + (stale && L.small ? L.metric * LINE : 0);
-  const room = frame.h - headH - FLEX; // 行に使える高さ
+  const room = frameHeight(family) - headH - FLEX; // 行に使える高さ
   const rowHeight = function (lines) { return (L.topic + L.summary * lines) * LINE; };
 
   const max = Math.max(1, Math.min(L.rows, Math.floor(room / rowHeight(1))));
@@ -247,7 +248,7 @@ function feedWidget(data, family) {
   while (lines > 1 && items.length * rowHeight(lines) > room) lines--;
   const spare = room / items.length - rowHeight(lines);
   const padV = Math.max(0, Math.min(9, Math.floor(spare * 5) / 10)); // 行間も行の余白として持つ
-  for (const it of items) addRow(widget, it, L, frame, lines, padV);
+  for (const it of items) addRow(widget, it, L, lines, padV);
   widget.addSpacer(); // 余りは下へ
   return widget;
 }
