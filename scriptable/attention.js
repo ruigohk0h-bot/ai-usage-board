@@ -6,102 +6,496 @@
 // item の形式:
 // { "id": "一意なID", "source_label": "承認", "title": "何が待っているか",
 //   "since": "2026-12-16T01:00:00+09:00", "level": "normal" | "urgent" }
+//
+// デザイン: 使用量ボード (ai-rate-limit.js / #17171c) と同系のウォームチャコールを地に、
+// 壁紙の暖色オレンジをアンバーの差し色として使う。至急はレッド、待ちなしは落ち着いたミント。
+// 外部アセットは使わず、装飾は DrawContext で描く。
 
 const DATA_URL = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/data/attention.json";
+const CACHE_NAME = "attention-board-cache.json";
 
 const FAMILY = config.widgetFamily || "systemMedium";
 const LARGE = FAMILY === "systemLarge";
 
-function agoText(iso) {
+// ---- パレット ----------------------------------------------------------
+const C = {
+  bgTop: "#1d1b1f",
+  bgBottom: "#111013",
+  text: "#f5f5f7",
+  sub: "#b4b4bb",
+  muted: "#85858d",
+  card: "#ffffff",       // alpha は使う側で指定
+  amber: "#f6a54a",
+  red: "#ff5d52",
+  mint: "#7fd6ac",
+};
+const col = (hex, a) => new Color(hex, a === undefined ? 1 : a);
+
+// ---- 時刻 --------------------------------------------------------------
+const pad2 = (n) => String(n).padStart(2, "0");
+
+function parseTime(iso) {
   const t = new Date(iso).getTime();
-  if (isNaN(t)) return "";
+  return isNaN(t) ? null : t;
+}
+
+function agoText(iso) {
+  const t = parseTime(iso);
+  if (t === null) return "";
   const mins = Math.max(0, Math.floor((Date.now() - t) / 60000));
-  if (mins < 1) return "たった今";
+  if (mins < 1) return "いま";
   if (mins < 60) return `${mins}分前から`;
   const hours = Math.floor(mins / 60);
   if (hours < 24) return `${hours}時間前から`;
   return `${Math.floor(hours / 24)}日前から`;
 }
 
-async function buildWidget() {
-  const widget = new ListWidget();
-  widget.backgroundColor = new Color("#17171c");
-  widget.setPadding(10, 12, 8, 12);
+function clockText(iso, fallback) {
+  const t = parseTime(iso);
+  if (t === null) return fallback || "";
+  const d = new Date(t);
+  const now = new Date();
+  const sameDay = d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate();
+  const hm = `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+  return sameDay ? hm : `${d.getMonth() + 1}/${d.getDate()} ${hm}`;
+}
 
-  let data = null;
+// ---- データ ------------------------------------------------------------
+async function loadData() {
+  let fm = null;
+  let cachePath = null;
+  try {
+    fm = FileManager.local();
+    cachePath = fm.joinPath(fm.documentsDirectory(), CACHE_NAME);
+  } catch (e) { fm = null; }
+
   try {
     const req = new Request(DATA_URL + "?t=" + Date.now());
     req.timeoutInterval = 15;
-    data = await req.loadJSON();
+    const data = await req.loadJSON();
+    if (!data || typeof data !== "object") throw new Error("bad json");
+    if (fm) { try { fm.writeString(cachePath, JSON.stringify(data)); } catch (e) {} }
+    return { data, offline: false };
   } catch (e) {
-    const t = widget.addText("あなたの番です: 取得に失敗しました");
-    t.textColor = Color.white();
-    t.font = Font.boldSystemFont(14);
-    return widget;
+    if (fm) {
+      try {
+        if (fm.fileExists(cachePath)) return { data: JSON.parse(fm.readString(cachePath)), offline: true };
+      } catch (e2) {}
+    }
+    return { data: null, offline: true };
+  }
+}
+
+function normalizeItems(data) {
+  const raw = data && Array.isArray(data.items) ? data.items : [];
+  const items = raw.filter((it) => it && typeof it === "object");
+  // 至急を先頭に、その中では待ち時間が長い順
+  return items.slice().sort((a, b) => {
+    const ua = a.level === "urgent" ? 0 : 1;
+    const ub = b.level === "urgent" ? 0 : 1;
+    if (ua !== ub) return ua - ub;
+    const ta = parseTime(a.since);
+    const tb = parseTime(b.since);
+    return (ta === null ? Infinity : ta) - (tb === null ? Infinity : tb);
+  });
+}
+
+// ---- 描画パーツ (DrawContext) -----------------------------------------
+// 背景: ウォームチャコールの縦グラデーション + 状態色のごく淡いグロー
+function backgroundImage(glowHex, glowX, glowY) {
+  const W = LARGE ? 680 : 680;
+  const H = LARGE ? 712 : 318;
+  const ctx = new DrawContext();
+  ctx.size = new Size(W, H);
+  ctx.opaque = true;
+  ctx.respectScreenScale = false;
+
+  const top = hexToRgb(C.bgTop);
+  const bot = hexToRgb(C.bgBottom);
+  const bands = 48;
+  for (let i = 0; i < bands; i++) {
+    const t = i / (bands - 1);
+    const r = Math.round(top[0] + (bot[0] - top[0]) * t);
+    const g = Math.round(top[1] + (bot[1] - top[1]) * t);
+    const b = Math.round(top[2] + (bot[2] - top[2]) * t);
+    ctx.setFillColor(new Color(rgbToHex(r, g, b)));
+    const y = Math.floor((H * i) / bands);
+    ctx.fillRect(new Rect(0, y, W, Math.ceil(H / bands) + 1));
   }
 
-  const items = Array.isArray(data.items) ? data.items : [];
+  if (glowHex) {
+    const cx = W * glowX;
+    const cy = H * glowY;
+    const maxR = Math.max(W, H) * 0.55;
+    const steps = 28;
+    for (let i = 0; i < steps; i++) {
+      const r = maxR * (1 - i / steps);
+      ctx.setFillColor(col(glowHex, 0.0075));
+      ctx.fillEllipse(new Rect(cx - r, cy - r, r * 2, r * 2));
+    }
+  }
+
+  // 上端のハイライト (ガラスの縁っぽさ)
+  ctx.setFillColor(col("#ffffff", 0.05));
+  ctx.fillRect(new Rect(0, 0, W, 2));
+  return ctx.getImage();
+}
+
+function hexToRgb(hex) {
+  const h = hex.replace("#", "");
+  return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)];
+}
+function rgbToHex(r, g, b) {
+  return "#" + [r, g, b].map((v) => v.toString(16).padStart(2, "0")).join("");
+}
+
+// 待ちなし用: ミントのリング + チェック
+function checkRingImage() {
+  const S = 160;
+  const ctx = new DrawContext();
+  ctx.size = new Size(S, S);
+  ctx.opaque = false;
+  ctx.respectScreenScale = false;
+
+  ctx.setFillColor(col(C.mint, 0.10));
+  ctx.fillEllipse(new Rect(6, 6, S - 12, S - 12));
+  ctx.setStrokeColor(col(C.mint, 0.85));
+  ctx.setLineWidth(7);
+  ctx.strokeEllipse(new Rect(10, 10, S - 20, S - 20));
+
+  const check = new Path();
+  check.move(new Point(S * 0.30, S * 0.52));
+  check.addLine(new Point(S * 0.44, S * 0.66));
+  check.addLine(new Point(S * 0.71, S * 0.37));
+  ctx.addPath(check);
+  ctx.setStrokeColor(col(C.mint, 1));
+  ctx.setLineWidth(11);
+  ctx.strokePath();
+  // 角の丸み代わりに端点へ小円
+  ctx.setFillColor(col(C.mint, 1));
+  for (const p of [[0.30, 0.52], [0.44, 0.66], [0.71, 0.37]]) {
+    ctx.fillEllipse(new Rect(S * p[0] - 5.5, S * p[1] - 5.5, 11, 11));
+  }
+  return ctx.getImage();
+}
+
+// ---- 共通UI ------------------------------------------------------------
+function addText(stack, str, font, color, opts) {
+  const t = stack.addText(String(str));
+  t.font = font;
+  t.textColor = color;
+  if (opts && opts.lines !== undefined) t.lineLimit = opts.lines;
+  if (opts && opts.scale) t.minimumScaleFactor = opts.scale;
+  return t;
+}
+
+function addPill(stack, label, fg, bg, size) {
+  const p = stack.addStack();
+  p.backgroundColor = bg;
+  p.cornerRadius = 6;
+  p.setPadding(2, 6, 2, 6);
+  p.centerAlignContent();
+  addText(p, label, Font.boldSystemFont(size || 10), fg, { lines: 1 });
+  return p;
+}
+
+function accentOf(item) {
+  return item.level === "urgent" ? C.red : C.amber;
+}
+
+// 1件分のカード
+function addItemCard(parent, item, opt) {
+  const urgent = item.level === "urgent";
+  const accent = accentOf(item);
+
+  const card = parent.addStack();
+  card.layoutHorizontally();
+  card.backgroundColor = urgent ? col(C.red, 0.13) : col(C.card, 0.065);
+  card.cornerRadius = opt.radius;
+  card.setPadding(opt.padV, 0, opt.padV, opt.padH);
+  card.centerAlignContent();
+
+  // 左端のアクセントバー
+  const bar = card.addStack();
+  bar.size = new Size(3, opt.barH);
+  bar.backgroundColor = col(accent, urgent ? 1 : 0.9);
+  bar.cornerRadius = 1.5;
+  card.addSpacer(opt.gap);
+
+  const body = card.addStack();
+  body.layoutVertically();
+
+  const meta = body.addStack();
+  meta.centerAlignContent();
+  if (urgent) {
+    addPill(meta, "至急", col("#ffffff"), col(C.red, 1), opt.metaSize - 1);
+    meta.addSpacer(5);
+  }
+  addText(meta, item.source_label || "判断待ち", Font.boldSystemFont(opt.metaSize), col(accent), { lines: 1 });
+  meta.addSpacer();
+  const ago = agoText(item.since);
+  if (ago) addText(meta, ago, Font.mediumSystemFont(opt.metaSize), col(urgent ? "#ffb3ad" : C.sub), { lines: 1 });
+  if (opt.showClock) {
+    const clk = clockText(item.since);
+    if (clk) {
+      meta.addSpacer(5);
+      addText(meta, clk, Font.systemFont(opt.metaSize), col(C.muted), { lines: 1 });
+    }
+  }
+
+  body.addSpacer(opt.lineGap);
+  addText(body, item.title || "(無題)", Font.semiboldSystemFont(opt.titleSize), col(C.text), { lines: opt.titleLines, scale: 0.9 });
+  return card;
+}
+
+// ---- レイアウト: 中サイズ ---------------------------------------------
+function buildMedium(widget, items, data, offline) {
+  const urgentCount = items.filter((i) => i.level === "urgent").length;
+  const accent = urgentCount > 0 ? C.red : C.amber;
+  widget.backgroundImage = backgroundImage(accent, 0.08, 0.95);
+  widget.setPadding(14, 14, 14, 14);
+
+  const row = widget.addStack();
+  row.layoutHorizontally();
+
+  // 左: 件数
+  const left = row.addStack();
+  left.layoutVertically();
+  left.size = new Size(84, 0);
+
+  const label = left.addStack();
+  label.centerAlignContent();
+  addText(label, "●", Font.systemFont(7), col(accent));
+  label.addSpacer(4);
+  addText(label, "あなたの番", Font.boldSystemFont(11), col(C.sub), { lines: 1 });
+
+  left.addSpacer();
+  const num = left.addStack();
+  num.bottomAlignContent();
+  addText(num, String(items.length), Font.heavySystemFont(items.length >= 10 ? 40 : 50), col(accent), { lines: 1, scale: 0.6 });
+  num.addSpacer(2);
+  const unit = num.addStack();
+  unit.layoutVertically();
+  addText(unit, "件", Font.boldSystemFont(15), col(C.text));
+  unit.addSpacer(7);
+  addText(left, "判断待ち", Font.semiboldSystemFont(11), col(C.sub), { lines: 1 });
+  left.addSpacer();
+
+  if (urgentCount > 0) {
+    addPill(left, `至急 ${urgentCount}`, col("#ffffff"), col(C.red), 11);
+  } else {
+    addText(left, (offline ? "オフライン " : "") + clockText(data.updated_at, "--:--") + " 確認", Font.systemFont(10), col(C.muted), { lines: 1, scale: 0.8 });
+  }
+
+  row.addSpacer(10);
+  const divider = row.addStack();
+  divider.size = new Size(1, 120);
+  divider.backgroundColor = col("#ffffff", 0.08);
+  row.addSpacer(10);
+
+  // 右: リスト (最大3件。4件以上は2件 + 「ほか」行)
+  const right = row.addStack();
+  right.layoutVertically();
+  const overflow = items.length > 3;
+  const shown = overflow ? items.slice(0, 2) : items.slice(0, 3);
+  const cardOpt = { radius: 10, padV: 6, padH: 10, gap: 8, barH: 28, metaSize: 10, titleSize: 13, titleLines: 1, lineGap: 2, showClock: false };
+
+  if (shown.length === 1) {
+    // 1件だけのときは2行タイトルでゆったり
+    right.addSpacer();
+    addItemCard(right, shown[0], Object.assign({}, cardOpt, { padV: 10, barH: 44, titleSize: 14, titleLines: 2, lineGap: 4, showClock: true }));
+    right.addSpacer();
+  } else {
+    shown.forEach((it, i) => {
+      if (i > 0) right.addSpacer(5);
+      addItemCard(right, it, cardOpt);
+    });
+    if (overflow) {
+      right.addSpacer(6);
+      const more = right.addStack();
+      more.centerAlignContent();
+      more.addSpacer(11);
+      addText(more, `ほか ${items.length - shown.length} 件`, Font.semiboldSystemFont(11), col(C.sub));
+      more.addSpacer();
+    }
+    right.addSpacer();
+  }
+}
+
+// ---- レイアウト: 大サイズ ---------------------------------------------
+function buildLarge(widget, items, data, offline) {
+  const urgentCount = items.filter((i) => i.level === "urgent").length;
+  const accent = urgentCount > 0 ? C.red : C.amber;
+  widget.backgroundImage = backgroundImage(accent, 0.92, 0.0);
+  widget.setPadding(16, 16, 14, 16);
 
   // ヘッダー
   const head = widget.addStack();
   head.centerAlignContent();
-  const title = head.addText("あなたの番です");
-  title.textColor = Color.white();
-  title.font = Font.boldSystemFont(15);
+  const hl = head.addStack();
+  hl.layoutVertically();
+  addText(hl, "あなたの番です", Font.boldSystemFont(18), col(C.text), { lines: 1 });
+  hl.addSpacer(2);
+  const subline = hl.addStack();
+  subline.centerAlignContent();
+  addText(subline, "MUSEがあなたの判断を待っています", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.85 });
   head.addSpacer();
-  const count = head.addText(items.length === 0 ? "待ちなし" : `${items.length}件`);
-  count.textColor = items.length === 0 ? new Color("#9a9aa0") : new Color("#fbbf24");
-  count.font = Font.boldSystemFont(15);
-  widget.addSpacer(6);
 
-  if (items.length === 0) {
-    const ok = widget.addText("いま、MUSEはあなたの判断待ちをしていません。");
-    ok.textColor = new Color("#d4d4d8");
-    ok.font = Font.systemFont(12);
-    widget.addSpacer();
-    const upd = new Date(data.updated_at);
-    if (!isNaN(upd.getTime())) {
-      const u = widget.addText(`最終確認 ${upd.getMonth() + 1}/${upd.getDate()} ${String(upd.getHours()).padStart(2, "0")}:${String(upd.getMinutes()).padStart(2, "0")}`);
-      u.textColor = new Color("#9a9aa0");
-      u.font = Font.systemFont(10);
-    }
-    return widget;
+  const count = head.addStack();
+  count.bottomAlignContent();
+  addText(count, String(items.length), Font.heavySystemFont(36), col(accent), { lines: 1, scale: 0.6 });
+  count.addSpacer(2);
+  const cu = count.addStack();
+  cu.layoutVertically();
+  addText(cu, "件", Font.boldSystemFont(14), col(C.text));
+  cu.addSpacer(5);
+
+  widget.addSpacer(8);
+  if (urgentCount > 0) {
+    const ur = widget.addStack();
+    ur.centerAlignContent();
+    addPill(ur, `至急 ${urgentCount}件`, col("#ffffff"), col(C.red), 11);
+    ur.addSpacer(6);
+    addText(ur, "先に見てください", Font.semiboldSystemFont(11), col("#ffb3ad"));
+    widget.addSpacer(8);
+  } else {
+    const line = widget.addStack();
+    line.size = new Size(0, 1);
+    line.backgroundColor = col("#ffffff", 0.08);
+    widget.addSpacer(10);
   }
 
-  const maxRows = LARGE ? 8 : 4;
-  for (const item of items.slice(0, maxRows)) {
+  // 一目で読める量に絞る (残りは「ほか N 件」)
+  const MAX = 4;
+  const shown = items.slice(0, MAX);
+  const roomy = shown.length <= 3;
+  const cardOpt = {
+    radius: 12, padV: roomy ? 10 : 7, padH: 12, gap: 10, barH: roomy ? 46 : 30,
+    metaSize: 11, titleSize: roomy ? 15 : 14, titleLines: roomy ? 2 : 1, lineGap: roomy ? 4 : 2, showClock: true,
+  };
+  shown.forEach((it, i) => {
+    if (i > 0) widget.addSpacer(6);
+    addItemCard(widget, it, cardOpt);
+  });
+
+  widget.addSpacer();
+  const foot = widget.addStack();
+  foot.centerAlignContent();
+  if (items.length > shown.length) {
+    addText(foot, `ほか ${items.length - shown.length} 件`, Font.semiboldSystemFont(11), col(C.sub));
+  }
+  foot.addSpacer();
+  addText(foot, (offline ? "オフライン表示 · " : "最終確認 ") + clockText(data.updated_at, "--:--"), Font.systemFont(10), col(C.muted), { lines: 1 });
+}
+
+// ---- レイアウト: 待ちなし ---------------------------------------------
+function buildEmpty(widget, data, offline) {
+  widget.backgroundImage = backgroundImage(C.mint, LARGE ? 0.5 : 0.14, LARGE ? 0.42 : 0.5);
+  widget.setPadding(LARGE ? 16 : 14, LARGE ? 16 : 16, 14, 16);
+
+  const stamp = (offline ? "オフライン表示 · " : "最終確認 ") + clockText(data.updated_at, "--:--");
+
+  if (!LARGE) {
+    const head = widget.addStack();
+    head.centerAlignContent();
+    addText(head, "●", Font.systemFont(7), col(C.mint));
+    head.addSpacer(4);
+    addText(head, "あなたの番", Font.boldSystemFont(11), col(C.sub));
+    head.addSpacer();
+    addText(head, stamp, Font.systemFont(10), col(C.muted), { lines: 1 });
+
+    widget.addSpacer();
     const row = widget.addStack();
     row.centerAlignContent();
-    const urgent = item.level === "urgent";
-    const badge = row.addText(urgent ? "至急" : (item.source_label || "待ち"));
-    badge.textColor = urgent ? new Color("#f87171") : new Color("#fbbf24");
-    badge.font = Font.boldSystemFont(11);
-    row.addSpacer(6);
-    const body = row.addStack();
-    body.layoutVertically();
-    const ttl = body.addText(item.title || "");
-    ttl.textColor = Color.white();
-    ttl.font = Font.semiboldSystemFont(12);
-    ttl.lineLimit = 2;
-    const ago = agoText(item.since);
-    if (ago) {
-      const a = body.addText(ago);
-      a.textColor = new Color("#9a9aa0");
-      a.font = Font.systemFont(10);
-    }
-    widget.addSpacer(4);
+    const ring = row.addImage(checkRingImage());
+    ring.imageSize = new Size(62, 62);
+    row.addSpacer(16);
+    const txt = row.addStack();
+    txt.layoutVertically();
+    addText(txt, "いま待ちなし", Font.heavySystemFont(24), col(C.text), { lines: 1, scale: 0.8 });
+    txt.addSpacer(4);
+    addText(txt, "MUSEは自走中。判断が必要になったら", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.8 });
+    addText(txt, "ここにお知らせします。", Font.systemFont(11), col(C.sub), { lines: 1, scale: 0.8 });
+    row.addSpacer();
+    widget.addSpacer();
+    return;
   }
-  if (items.length > maxRows) {
-    const more = widget.addText(`…ほか ${items.length - maxRows} 件`);
-    more.textColor = new Color("#9a9aa0");
-    more.font = Font.systemFont(11);
+
+  const head = widget.addStack();
+  head.centerAlignContent();
+  addText(head, "あなたの番です", Font.boldSystemFont(18), col(C.text));
+  head.addSpacer();
+  addText(head, "0", Font.heavySystemFont(36), col(C.mint));
+  head.addSpacer(2);
+  addText(head, "件", Font.boldSystemFont(14), col(C.text));
+
+  widget.addSpacer();
+  const center = widget.addStack();
+  center.addSpacer();
+  const ring = center.addImage(checkRingImage());
+  ring.imageSize = new Size(96, 96);
+  center.addSpacer();
+  widget.addSpacer(16);
+
+  const t1 = widget.addStack();
+  t1.addSpacer();
+  addText(t1, "いま待ちなし", Font.heavySystemFont(28), col(C.text));
+  t1.addSpacer();
+  widget.addSpacer(6);
+  const t2 = widget.addStack();
+  t2.addSpacer();
+  addText(t2, "MUSEは自走中。ひと息どうぞ。", Font.systemFont(13), col(C.sub));
+  t2.addSpacer();
+  const t3 = widget.addStack();
+  t3.addSpacer();
+  addText(t3, "判断が必要になったらここにお知らせします。", Font.systemFont(12), col(C.muted));
+  t3.addSpacer();
+
+  widget.addSpacer();
+  const foot = widget.addStack();
+  foot.addSpacer();
+  addText(foot, stamp, Font.systemFont(10), col(C.muted));
+}
+
+// ---- エラー ------------------------------------------------------------
+function buildError(widget) {
+  widget.backgroundImage = backgroundImage(null, 0, 0);
+  widget.setPadding(14, 16, 14, 16);
+  const head = widget.addStack();
+  head.centerAlignContent();
+  addText(head, "●", Font.systemFont(7), col(C.muted));
+  head.addSpacer(4);
+  addText(head, "あなたの番", Font.boldSystemFont(11), col(C.sub));
+  widget.addSpacer();
+  addText(widget, "いまは確認できません", Font.boldSystemFont(LARGE ? 20 : 17), col(C.text));
+  widget.addSpacer(4);
+  addText(widget, "通信が戻ると自動で更新されます。", Font.systemFont(11), col(C.sub));
+  widget.addSpacer();
+}
+
+// ---- 本体 --------------------------------------------------------------
+async function buildWidget() {
+  const widget = new ListWidget();
+  widget.backgroundColor = new Color(C.bgBottom);
+  widget.refreshAfterDate = new Date(Date.now() + 10 * 60 * 1000);
+
+  const { data, offline } = await loadData();
+  if (!data) {
+    buildError(widget);
+    return widget;
   }
+  const items = normalizeItems(data);
+  if (items.length === 0) buildEmpty(widget, data, offline);
+  else if (LARGE) buildLarge(widget, items, data, offline);
+  else buildMedium(widget, items, data, offline);
   return widget;
 }
 
 const widget = await buildWidget();
 if (config.runsInWidget) {
   Script.setWidget(widget);
+} else if (LARGE) {
+  await widget.presentLarge();
 } else {
   await widget.presentMedium();
 }
