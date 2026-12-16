@@ -1,1 +1,1 @@
-{"items": [], "updated_at": "2026-12-16T09:48:00+09:00"}
+{"items":[{"id":"usage-alert-claude_session","source":"使用量アラート","source_label":"使用量アラート","title":"Claude セッション枠 使用量 100%","since":"2026-12-16T15:56:58+09:00","urgent":true,"level":"urgent"}],"updated_at":"2026-12-16T15:56:58+09:00"}
