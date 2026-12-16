@@ -1,6 +1,6 @@
 // AGENTS 発射台 (Scriptable)
 // 公式アプリのアイコンだけを大きく並べたランチャー。各セルのタップで、そのエージェント本人へ直接飛ぶ。
-// 中サイズは横1列、小・大サイズは 2x2。
+// どのサイズも見出しなし・名前なしの 2x2。
 // セルごとの url は WidgetStack.url を使う (中・大サイズで有効。小サイズはウィジェット全体で1つ)。
 // セル以外の余白をタップした場合や、Scriptable アプリ内で実行した場合は、
 // 4つから選ぶメニューを出してそこから開く (セル個別 url が効かない環境への保険)。
@@ -51,31 +51,28 @@ const FAMILY = String(config.widgetFamily || "systemMedium");
 const SMALL = FAMILY === "systemSmall";
 const LARGE = FAMILY === "systemLarge";
 
-// ウィジェットの横幅の見積もり (pt)。はみ出さないよう実際より少し小さめに出す
-function widgetWidth() {
+// iPhone の画面幅 (pt)。取れない・iPhone 以外なら 0
+function phoneWidth() {
   try {
     const size = Device.screenSize();
-    const screen = Math.min(Number(size.width), Number(size.height));
-    if (screen >= 320 && screen <= 500) return Math.floor(screen * 0.84);
+    const w = Math.min(Number(size.width), Number(size.height));
+    return w >= 320 && w <= 500 ? w : 0;
   } catch (e) {
-    // 取れなければ最小サイズで組む
+    return 0;
   }
-  return 292;
 }
 
-// icon は、余白と見出しを除いた領域に収まる最大の大きさ
-const W = widgetWidth();
-const S = LARGE
-  ? { pad: 16, head: 12, headGap: 12, perRow: 2, gap: 10, icon: Math.floor((W - 68) / 2) }
-  : SMALL
-    ? { pad: 8, head: 0, headGap: 0, perRow: 2, gap: 6, icon: Math.floor((W * 0.46 - 22) / 2) }
-    : { pad: 11, head: 10, headGap: 6, perRow: 4, gap: 7, icon: Math.floor((W - 43) / 4) };
+// 2x2 の1辺の長さの見積もり。はみ出さないよう実際より少し小さめに出す
+// 小・中サイズはウィジェットの高さ、大サイズは横幅で決まる
+const SIDE = LARGE
+  ? Math.max(292, Math.floor(phoneWidth() * 0.84))
+  : Math.max(141, Math.floor(phoneWidth() * 0.39));
+const PAD = LARGE ? 14 : SMALL ? 8 : 6;
+const GAP = LARGE ? 10 : 6;
+const ICON = Math.floor((SIDE - PAD * 2 - GAP) / 2);
 
 const BG = "#17171c";
 const TEXT = "#f5f5f7";
-const SUB = "#b4b4bb";
-const MUTED = "#85858d";
-const ACCENT = "#f6a54a";
 
 function color(hex, alpha) {
   return new Color(String(hex || TEXT), alpha === undefined ? 1 : alpha);
@@ -133,10 +130,10 @@ function addTextTile(line, agent) {
   const tile = line.addStack();
   tile.layoutHorizontally();
   tile.centerAlignContent();
-  tile.size = new Size(S.icon, S.icon);
+  tile.size = new Size(ICON, ICON);
   tile.backgroundColor = color(agent.tint, 0.25);
-  tile.cornerRadius = Math.round(S.icon * 0.22);
-  addText(tile, agent.name, Math.round(S.icon * 0.2), true, TEXT);
+  tile.cornerRadius = Math.round(ICON * 0.22);
+  addText(tile, agent.name, Math.round(ICON * 0.2), true, TEXT);
 }
 
 // タップ範囲はセル全体。スペーサーでアイコンを中央に置く
@@ -149,7 +146,7 @@ function addCell(row, agent, icon) {
   const line = cell.addStack();
   line.layoutHorizontally();
   line.addSpacer();
-  if (icon) line.addImage(icon).imageSize = new Size(S.icon, S.icon);
+  if (icon) line.addImage(icon).imageSize = new Size(ICON, ICON);
   else addTextTile(line, agent);
   line.addSpacer();
   cell.addSpacer();
@@ -158,27 +155,15 @@ function addCell(row, agent, icon) {
 function buildWidget(icons) {
   const widget = new ListWidget();
   widget.backgroundColor = color(BG);
-  widget.setPadding(S.pad, S.pad, S.pad, S.pad);
+  widget.setPadding(PAD, PAD, PAD, PAD);
   // widget.url は設定しない: セル外の余白タップは Scriptable を開き、選択メニューを出す
 
-  if (S.head) {
-    const head = widget.addStack();
-    head.layoutHorizontally();
-    head.centerAlignContent();
-    addText(head, "●", S.head - 4, false, ACCENT);
-    head.addSpacer(4);
-    addText(head, "AGENTS", S.head, true, SUB);
-    head.addSpacer();
-    addText(head, "TAP TO LAUNCH", S.head - 1, false, MUTED);
-    widget.addSpacer(S.headGap);
-  }
-
-  for (let i = 0; i < AGENTS.length; i += S.perRow) {
-    if (i > 0) widget.addSpacer(S.gap);
+  for (let i = 0; i < AGENTS.length; i += 2) {
+    if (i > 0) widget.addSpacer(GAP);
     const row = widget.addStack();
     row.layoutHorizontally();
-    AGENTS.slice(i, i + S.perRow).forEach(function (agent, n) {
-      if (n > 0) row.addSpacer(S.gap);
+    AGENTS.slice(i, i + 2).forEach(function (agent, n) {
+      if (n > 0) row.addSpacer(GAP);
       addCell(row, agent, icons[agent.key]);
     });
   }
