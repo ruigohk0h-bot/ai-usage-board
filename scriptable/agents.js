@@ -66,14 +66,19 @@ function phoneWidth() {
   }
 }
 
-// 2x2 の1辺の長さの見積もり。はみ出さないよう実際より少し小さめに出す
-// 小・中サイズはウィジェットの高さ、大サイズは横幅で決まる
-const SIDE = LARGE
-  ? Math.max(292, Math.floor(phoneWidth() * 0.84))
-  : Math.max(141, Math.floor(phoneWidth() * 0.39));
-const PAD = LARGE ? 14 : SMALL ? 14 : 6;
-const GAP = LARGE ? 10 : SMALL ? 10 : 6;
-const ICON = Math.floor((SIDE - PAD * 2 - GAP) / 2);
+// ウィジェットの縦横の見積もり。はみ出さないよう、実際の枠より必ず小さめに出す
+const SHORT = Math.max(136, Math.floor(phoneWidth() * 0.37)); // 小サイズの縦横、中サイズの高さ
+const WIDE = Math.max(284, Math.floor(phoneWidth() * 0.82)); // 中・大サイズの横幅
+const WIDTH = SMALL ? SHORT : WIDE;
+const HEIGHT = LARGE ? WIDE : SHORT;
+
+// 長さ指定なしの addSpacer() は、最小でも 8pt ほど場所を取ることがある。
+// その分 (FLEX) も必ず計算に入れる。入れないと実機で端が切れる
+const FLEX = 8;
+const MARGIN = 12; // 枠からアイコンまでの余白 (FLEX を含む)
+const GAP = LARGE ? 10 : 8;
+const ICON = Math.floor((HEIGHT - MARGIN * 2 - GAP) / 2);
+const CELL = Math.floor((WIDTH - MARGIN * 2 - GAP) / 2); // セル (タップ範囲) の幅
 
 const BG = "#17171c";
 const TEXT = "#f5f5f7";
@@ -140,37 +145,41 @@ function addTextTile(line, agent) {
   addText(tile, agent.name, Math.round(ICON * 0.2), true, TEXT);
 }
 
-// タップ範囲はセル全体。スペーサーでアイコンを中央に置く
+// セルは固定サイズ。幅に余裕がある中サイズだけ、左右のスペーサーでアイコンを中央に置く
 function addCell(row, agent, icon) {
   const cell = row.addStack();
-  cell.layoutVertically();
+  cell.layoutHorizontally();
+  cell.centerAlignContent();
+  cell.size = new Size(CELL, ICON);
   if (!SMALL) cell.url = agent.url;
 
-  cell.addSpacer();
-  const line = cell.addStack();
-  line.layoutHorizontally();
-  line.addSpacer();
-  if (icon) line.addImage(icon).imageSize = new Size(ICON, ICON);
-  else addTextTile(line, agent);
-  line.addSpacer();
-  cell.addSpacer();
+  const roomy = CELL >= ICON + FLEX * 2;
+  if (roomy) cell.addSpacer();
+  if (icon) cell.addImage(icon).imageSize = new Size(ICON, ICON);
+  else addTextTile(cell, agent);
+  if (roomy) cell.addSpacer();
 }
 
 function buildWidget(icons) {
   const widget = new ListWidget();
   widget.backgroundColor = color(BG);
-  widget.setPadding(PAD, PAD, PAD, PAD);
+  const pad = MARGIN - FLEX; // 残りは外周のスペーサーが受け持つ
+  widget.setPadding(pad, pad, pad, pad);
   // widget.url は設定しない: セル外の余白タップは Scriptable を開き、選択メニューを出す
 
+  widget.addSpacer();
   for (let i = 0; i < AGENTS.length; i += 2) {
     if (i > 0) widget.addSpacer(GAP);
     const row = widget.addStack();
     row.layoutHorizontally();
+    row.addSpacer();
     AGENTS.slice(i, i + 2).forEach(function (agent, n) {
       if (n > 0) row.addSpacer(GAP);
       addCell(row, agent, icons[agent.key]);
     });
+    row.addSpacer();
   }
+  widget.addSpacer();
   return widget;
 }
 
