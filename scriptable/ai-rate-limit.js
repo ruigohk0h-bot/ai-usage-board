@@ -332,7 +332,12 @@ function addSmallRow(parent, svc, L, offline) {
   const label = SMALL_LABELS[str(svc.id)] || (str(svc.name, str(svc.id, "--")) + " " + str(svc.note)).trim();
   addText(line, label, L.name, false, WHITE, alpha);
   line.addSpacer();
-  addText(line, used === null ? "--" : used + "%", L.big, true, hex, alpha);
+  // 使用率の幅は先に確保する。長い名前に押されて "100%" が欠けないように
+  const value = line.addStack();
+  value.layoutHorizontally();
+  value.size = new Size(L.big * 3.5, 0);
+  value.addSpacer();
+  addText(value, used === null ? "--" : used + "%", L.big, true, hex, alpha);
   parent.addSpacer(L.gap);
   addBar(parent, used, hex, alpha, L);
 }
