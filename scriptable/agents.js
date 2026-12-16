@@ -1,5 +1,5 @@
 // AGENTS 発射台 (Scriptable)
-// 公式アプリのアイコン + 名前のランチャー。各セルのタップで、そのエージェント本人へ直接飛ぶ。
+// 公式アプリのアイコンだけを大きく並べたランチャー。各セルのタップで、そのエージェント本人へ直接飛ぶ。
 // 中サイズは横1列、小・大サイズは 2x2。
 // セルごとの url は WidgetStack.url を使う (中・大サイズで有効。小サイズはウィジェット全体で1つ)。
 // セル以外の余白をタップした場合や、Scriptable アプリ内で実行した場合は、
@@ -7,7 +7,7 @@
 //
 // アイコンは assets/icons/{key}.png (App Store 公式アートワークを角丸に加工したもの)。
 // 一度読めたら端末に保存して使い回す。画像を差し替えたら ICON_VERSION を上げること。
-// 読めなかったセルは、頭文字のタイルで表示する。描画 API (DrawContext) は使わない。
+// 読めなかったセルだけ、名前を書いた文字セルで表示する。描画 API (DrawContext) は使わない。
 
 const AGENTS = [
   {
@@ -51,11 +51,25 @@ const FAMILY = String(config.widgetFamily || "systemMedium");
 const SMALL = FAMILY === "systemSmall";
 const LARGE = FAMILY === "systemLarge";
 
+// ウィジェットの横幅の見積もり (pt)。はみ出さないよう実際より少し小さめに出す
+function widgetWidth() {
+  try {
+    const size = Device.screenSize();
+    const screen = Math.min(Number(size.width), Number(size.height));
+    if (screen >= 320 && screen <= 500) return Math.floor(screen * 0.84);
+  } catch (e) {
+    // 取れなければ最小サイズで組む
+  }
+  return 292;
+}
+
+// icon は、余白と見出しを除いた領域に収まる最大の大きさ
+const W = widgetWidth();
 const S = LARGE
-  ? { pad: 16, head: 12, headGap: 12, perRow: 2, icon: 84, name: 17, nameGap: 6, radius: 18, gap: 10 }
+  ? { pad: 16, head: 12, headGap: 12, perRow: 2, gap: 10, icon: Math.floor((W - 68) / 2) }
   : SMALL
-    ? { pad: 10, head: 0, headGap: 0, perRow: 2, icon: 40, name: 10, nameGap: 2, radius: 12, gap: 6 }
-    : { pad: 11, head: 10, headGap: 6, perRow: 4, icon: 56, name: 12, nameGap: 5, radius: 14, gap: 7 };
+    ? { pad: 8, head: 0, headGap: 0, perRow: 2, gap: 6, icon: Math.floor((W * 0.46 - 22) / 2) }
+    : { pad: 11, head: 10, headGap: 6, perRow: 4, gap: 7, icon: Math.floor((W - 43) / 4) };
 
 const BG = "#17171c";
 const TEXT = "#f5f5f7";
@@ -81,7 +95,7 @@ function isImage(img) {
   return !!img && !!img.size && img.size.width > 0;
 }
 
-// 端末の保存分 → ネットワーク の順。どちらも駄目なら null (頭文字タイルになる)
+// 端末の保存分 → ネットワーク の順。どちらも駄目なら null (文字セルになる)
 async function loadIcon(key) {
   let fm = null, path = "";
   try {
@@ -114,39 +128,30 @@ async function loadIcons() {
 }
 
 // ---- 表示 --------------------------------------------------------------
-// 左右のスペーサーで中央に寄せた1行
-function centeredLine(parent, fill) {
-  const line = parent.addStack();
-  line.layoutHorizontally();
-  line.addSpacer();
-  fill(line);
-  line.addSpacer();
-}
-
-function addLetterTile(line, agent) {
+// 画像が読めなかったときの文字セル。アイコンと同じ大きさ
+function addTextTile(line, agent) {
   const tile = line.addStack();
   tile.layoutHorizontally();
   tile.centerAlignContent();
   tile.size = new Size(S.icon, S.icon);
   tile.backgroundColor = color(agent.tint, 0.25);
   tile.cornerRadius = Math.round(S.icon * 0.22);
-  addText(tile, agent.name.charAt(0), Math.round(S.icon * 0.5), true, agent.tint);
+  addText(tile, agent.name, Math.round(S.icon * 0.2), true, TEXT);
 }
 
+// タップ範囲はセル全体。スペーサーでアイコンを中央に置く
 function addCell(row, agent, icon) {
   const cell = row.addStack();
   cell.layoutVertically();
-  cell.backgroundColor = color(agent.tint, 0.11);
-  cell.cornerRadius = S.radius;
   if (!SMALL) cell.url = agent.url;
 
   cell.addSpacer();
-  centeredLine(cell, function (line) {
-    if (icon) line.addImage(icon).imageSize = new Size(S.icon, S.icon);
-    else addLetterTile(line, agent);
-  });
-  cell.addSpacer(S.nameGap);
-  centeredLine(cell, function (line) { addText(line, agent.name, S.name, true, TEXT); });
+  const line = cell.addStack();
+  line.layoutHorizontally();
+  line.addSpacer();
+  if (icon) line.addImage(icon).imageSize = new Size(S.icon, S.icon);
+  else addTextTile(line, agent);
+  line.addSpacer();
   cell.addSpacer();
 }
 
@@ -197,7 +202,7 @@ if (config.runsInWidget) {
     widget = buildWidget(await loadIcons());
   } catch (e) {
     console.log(String(e));
-    widget = buildWidget({}); // 画像まわりの想定外エラーでも、頭文字タイルで必ず出す
+    widget = buildWidget({}); // 画像まわりの想定外エラーでも、文字セルで必ず出す
   }
   Script.setWidget(widget);
 } else {
