@@ -146,6 +146,7 @@ function addTextTile(line, agent) {
   tile.layoutHorizontally();
   tile.centerAlignContent();
   tile.size = new Size(ICON, ICON);
+  tile.url = agent.url;
   tile.backgroundColor = color(agent.tint, 0.25);
   tile.cornerRadius = Math.round(ICON * 0.22);
   addText(tile, agent.name, Math.max(8, Math.round(ICON * 0.2)), true, TEXT);
@@ -155,6 +156,8 @@ function addTextTile(line, agent) {
 // アイコンは枠から EDGE の位置に留まる (横に長い中サイズだけは、セルの左右中央に置く)。
 // 背景色は、アイコンの周りもタップ範囲にするために付ける。必ずほぼ透明にする:
 // ホーム画面が「色合い調整」「クリア」のとき、iOS は不透明な色を白で塗り、全体が白くなるため
+// リンクはセル・内側の行・アイコンに同じものを重ね、タップの取りこぼしを防ぐ。
+// 左右2つのアプリにまたがる行と widget には付けない (外れたタップが別のアプリを開くため)
 function addCell(row, agent, icon, isTop, isLeft) {
   const centered = WIDTH > HEIGHT;
   const cell = row.addStack();
@@ -166,10 +169,16 @@ function addCell(row, agent, icon, isTop, isLeft) {
   else cell.addSpacer();
   const line = cell.addStack();
   line.layoutHorizontally();
+  line.url = agent.url;
   if (isLeft && !centered) line.addSpacer(EDGE);
   else line.addSpacer();
-  if (icon) line.addImage(icon).imageSize = new Size(ICON, ICON);
-  else addTextTile(line, agent);
+  if (icon) {
+    const image = line.addImage(icon);
+    image.imageSize = new Size(ICON, ICON);
+    image.url = agent.url;
+  } else {
+    addTextTile(line, agent);
+  }
   if (isLeft || centered) line.addSpacer();
   else line.addSpacer(EDGE);
   if (isTop) cell.addSpacer();
