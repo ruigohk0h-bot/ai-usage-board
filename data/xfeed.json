@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-17T06:55:01+09:00",
+  "updated_at": "2026-12-17T08:00:19+09:00",
   "stale": false,
   "items": [
     {
       "kind": "trend",
       "rank": 1,
-      "topic": "飛行機の日",
-      "metric": null,
-      "summary": "1903年12月17日にライト兄弟が動力飛行機の初飛行に成功したことにちなむ日として投稿が集まっている。",
-      "url": "https://x.com/search?q=%E9%A3%9B%E8%A1%8C%E6%A9%9F%E3%81%AE%E6%97%A5"
+      "topic": "傷害容疑",
+      "metric": "12.1K posts",
+      "summary": "長野県警が、私的訓練で20代の3等陸尉が死亡した件で、訓練を企画した陸自OBと現役隊員ら計5人を傷害容疑で逮捕する方針を固めたと報じられた。",
+      "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
     },
     {
       "kind": "trend",
       "rank": 2,
-      "topic": "河合郁人",
+      "topic": "飛行機の日",
       "metric": null,
-      "summary": "STARTO社が重大なコンプライアンス違反を確認したとして、12月16日付で河合郁人との専属契約解除を発表し衝撃が広がっている。",
-      "url": "https://x.com/search?q=%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA"
+      "summary": "1903年12月17日にライト兄弟が動力飛行機の初飛行に成功したことにちなむ記念日として投稿が集まっている。",
+      "url": "https://x.com/search?q=%E9%A3%9B%E8%A1%8C%E6%A9%9F%E3%81%AE%E6%97%A5"
     },
     {
       "kind": "trend",
       "rank": 3,
-      "topic": "傷害容疑",
-      "metric": null,
-      "summary": "私的な訓練に参加した陸自隊員が死亡した事件で、元隊員と隊員ら5人を傷害容疑で逮捕へと警察が発表したと報じられた。",
-      "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
+      "topic": "河合くん",
+      "metric": "10.1K posts",
+      "summary": "STARTO社が重大なコンプライアンス違反を確認したとして、12月16日付で河合郁人との専属契約を解除したと発表し話題になっている。",
+      "url": "https://x.com/search?q=%E6%B2%B3%E5%90%88%E3%81%8F%E3%82%93"
     },
     {
       "kind": "ai",
       "topic": "AIエージェント暴走への対策",
-      "metric": "36329 views",
+      "metric": "36704 views",
       "summary": "AIエージェントは報連相をしないものとして扱い、社員同様にIDを付けログを取るなどの対策が必要だと日経が報じた。",
       "url": "https://x.com/nikkei/status/2133109887139778702"
     },
     {
       "kind": "ai",
-      "topic": "ShopifyのAIエージェント体験",
-      "metric": "6586 views",
-      "summary": "ShopifyのAIエージェント体験が本当に良すぎるという投稿が共有された。",
-      "url": "https://x.com/hayakawagomi/status/2133192757892325711"
+      "topic": "AIモデルのBlender顔再現対決",
+      "metric": "6675 views",
+      "summary": "ChatGPT・Claude・Geminiに同じ自撮り写真からBlenderで顔を再現させる対決投稿で、投稿者はChatGPTのAstraが最も正確だったと評した。",
+      "url": "https://x.com/andreysuperior/status/2133233107809485207"
     }
   ]
 }
