@@ -2,8 +2,9 @@
 // 公式アプリのアイコンだけを大きく並べたランチャー。各セルのタップで、そのエージェント本人へ直接飛ぶ。
 // どのサイズも見出しなし・名前なしの 2x2。
 // セルごとの url は WidgetStack.url を使い、小サイズも含めて必ず付ける。
-// (公式ドキュメントでは小サイズは対象外。ただし全セルに付けていた版では、実機で4つとも開いたと報告あり)
-// セル以外の余白をタップした場合や、Scriptable アプリ内で実行した場合は、
+// (公式ドキュメントでは小サイズは対象外だが、実機では小サイズでも4セルとも開くことを確認済み 2026-12-16)
+// 4セルでウィジェット全面を覆う。隙間があると、そこを押したとき Scriptable が開いてしまう。
+// Scriptable アプリ内で実行した場合 (セルの url が効かなかったときも含む) は、
 // 4つから選ぶメニューを出してそこから開く (セル個別 url が効かない環境への保険)。
 //
 // 元のアイコンは assets/icons/{key}.png (App Store 公式アートワークを角丸に加工したもの)。
@@ -82,12 +83,8 @@ const FLEX = 8;
 const MARGIN = 16 + FLEX + 6;
 const GAP = 14;
 const ICON = Math.floor((HEIGHT - MARGIN * 2 - GAP) / 2);
-const COLUMN = Math.floor((WIDTH - MARGIN * 2 - GAP) / 2);
-
-// セル (タップ範囲) は外周の余白と間隔の半分まで広げ、隣のセルと隙間なく並べる
-const OUTER = MARGIN - FLEX;
-const INNER = GAP / 2;
-const SIDE = Math.floor((COLUMN - ICON) / 2); // 中サイズで余る横幅を左右に振り分ける
+// 枠からアイコンまでの距離。外側・アイコン間・外側がほぼ等間隔になる値
+const EDGE = Math.round((HEIGHT - ICON * 2) / 3) + 2;
 
 const BG = "#17171c";
 const TEXT = "#f5f5f7";
@@ -154,42 +151,43 @@ function addTextTile(line, agent) {
   addText(tile, agent.name, Math.max(8, Math.round(ICON * 0.2)), true, TEXT);
 }
 
-// 長さ固定のスペーサーだけで組む。背景色は、アイコンの周りもタップ範囲にするために付ける。
-// 必ずほぼ透明にする: ホーム画面が「色合い調整」「クリア」のとき、iOS は不透明な色を白で塗るため、
-// 不透明にするとウィジェット全体が白くなる
+// セルは上下左右に伸びて、ウィジェットをちょうど4等分する。伸びるのは内側のスペーサーだけなので、
+// アイコンは枠から EDGE の位置に留まる (横に長い中サイズだけは、セルの左右中央に置く)。
+// 背景色は、アイコンの周りもタップ範囲にするために付ける。必ずほぼ透明にする:
+// ホーム画面が「色合い調整」「クリア」のとき、iOS は不透明な色を白で塗り、全体が白くなるため
 function addCell(row, agent, icon, isTop, isLeft) {
+  const centered = WIDTH > HEIGHT;
   const cell = row.addStack();
   cell.layoutVertically();
-  cell.backgroundColor = color("#ffffff", 0.01);
+  cell.backgroundColor = color("#ffffff", 0.02);
   cell.url = agent.url;
 
-  cell.addSpacer(isTop ? OUTER : INNER);
+  if (isTop) cell.addSpacer(EDGE);
+  else cell.addSpacer();
   const line = cell.addStack();
   line.layoutHorizontally();
-  line.addSpacer(SIDE + (isLeft ? OUTER : INNER));
+  if (isLeft && !centered) line.addSpacer(EDGE);
+  else line.addSpacer();
   if (icon) line.addImage(icon).imageSize = new Size(ICON, ICON);
   else addTextTile(line, agent);
-  line.addSpacer(SIDE + (isLeft ? INNER : OUTER));
-  cell.addSpacer(isTop ? INNER : OUTER);
+  if (isLeft || centered) line.addSpacer();
+  else line.addSpacer(EDGE);
+  if (isTop) cell.addSpacer();
+  else cell.addSpacer(EDGE);
 }
 
 function buildWidget(icons) {
   const widget = new ListWidget();
   widget.backgroundColor = color(BG);
-  widget.setPadding(0, 0, 0, 0); // 余白は外周のスペーサーが受け持ち、全体を中央に置く
-  // widget.url は設定しない: セル外の余白タップは Scriptable を開き、選択メニューを出す
+  widget.setPadding(0, 0, 0, 0); // 余白もセルの一部にする
 
-  widget.addSpacer();
   for (let i = 0; i < AGENTS.length; i += 2) {
     const row = widget.addStack();
     row.layoutHorizontally();
-    row.addSpacer();
     AGENTS.slice(i, i + 2).forEach(function (agent, n) {
       addCell(row, agent, icons[agent.key], i === 0, n === 0);
     });
-    row.addSpacer();
   }
-  widget.addSpacer();
   return widget;
 }
 
