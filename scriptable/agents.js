@@ -7,6 +7,7 @@
 //
 // アイコンは assets/icons/{key}.png (App Store 公式アートワークを角丸に加工したもの)。
 // cue.png だけは「Cue!」の文字を外すため、顔の部分を切り抜いている。
+// dot.png は本人の Dot「わた」のアバター (本人提供のスクショから切り抜き)。
 // 一度読めたら端末に保存して使い回す。画像を差し替えたら ICON_VERSION を上げること。
 // 読めなかったセルだけ、名前を書いた文字セルで表示する。描画 API (DrawContext) は使わない。
 
@@ -46,7 +47,7 @@ const AGENTS = [
 ];
 
 const ICON_BASE = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/assets/icons/";
-const ICON_VERSION = 3;
+const ICON_VERSION = 4;
 
 // Scriptable の値は "small" / "medium" / "large" ("systemSmall" ではない)
 const FAMILY = String(config.widgetFamily || "medium");
