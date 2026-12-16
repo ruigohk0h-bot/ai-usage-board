@@ -9,6 +9,8 @@
 const DATA_URL = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/data/usage.json";
 const CACHE_NAME = "ai-usage-board-cache.json";
 const STALE_HOURS = 12;
+const REFRESH_MINUTES = 15; // iOS への希望値。実際の更新時刻は iOS が決める
+const RETRY_MINUTES = 5; // 取得に失敗したとき
 const MAX_ROWS = 3;
 const WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
@@ -68,6 +70,13 @@ function isToday(t) {
   return new Date(t).toDateString() === new Date().toDateString();
 }
 
+// 今日なら "15:56"、それ以外は "12/14 15:56"。読めなければ "--"
+function stamp(t) {
+  if (t === null) return "--";
+  const d = new Date(t);
+  return (isToday(t) ? "" : d.getMonth() + 1 + "/" + d.getDate() + " ") + clock(t);
+}
+
 function duration(ms) {
   const m = Math.max(0, Math.floor(ms / 60000));
   if (m < 60) return m + "m";
@@ -91,7 +100,8 @@ function freshness(v) {
   const age = Math.max(0, Date.now() - t);
   const h = Math.floor(age / 3600000);
   if (age > STALE_HOURS * 3600000) return { stale: true, label: "STALE " + (h < 24 ? h + "h" : Math.floor(h / 24) + "d") };
-  return { stale: false, label: "CHECKED " + (h < 1 ? Math.floor(age / 60000) + "m" : h + "h") };
+  // 「13分前」は描き直されるまで古いまま残るので、時刻で出す
+  return { stale: false, label: "CHECKED " + stamp(t) };
 }
 
 // ---- データ ------------------------------------------------------------
@@ -137,6 +147,9 @@ function writeCache(data) {
   }
 }
 
+// ウィジェットでもアプリ内でも、毎回ここでネットワークから取り直す。
+// 保存分を使うのは取得に失敗したときだけで、その場合は offline: true を返して画面に明示する。
+// 保存分を上書きするのは、正しい形のデータを受け取れたときだけ
 async function loadFeed() {
   try {
     const req = new Request(DATA_URL + "?t=" + Date.now());
@@ -180,10 +193,12 @@ function addBar(parent, used, hex, alpha, L) {
   if (restWidth > 0) track.addSpacer(restWidth);
 }
 
-function addRow(widget, svc, L) {
+function addRow(widget, svc, L, offline) {
   const used = usedPercent(svc);
   const fresh = freshness(svc.checked_at);
-  const alpha = fresh.stale ? 0.5 : 1;
+  const dim = fresh.stale || offline;
+  const alpha = dim ? 0.5 : 1;
+  const checked = offline ? fresh.label.replace("CHECKED", "SAVED") : fresh.label;
   const hex = levelColor(used);
 
   const row = widget.addStack();
@@ -220,7 +235,7 @@ function addRow(widget, svc, L) {
   meta.size = new Size(L.barW, 0);
   addText(meta, resetLabel(svc.reset_at), L.small, false, GRAY, alpha);
   meta.addSpacer();
-  addText(meta, fresh.label, L.small, fresh.stale, fresh.stale ? WHITE : GRAY, fresh.stale ? 0.7 : 1);
+  addText(meta, checked, L.small, dim, dim ? WHITE : GRAY, dim ? 0.7 : 1);
 
   // 補足は余裕のある大サイズだけ
   if (L.large && str(svc.extra)) {
@@ -229,16 +244,23 @@ function addRow(widget, svc, L) {
   }
 }
 
-function newWidget(L) {
+function newWidget(L, offline) {
   const widget = new ListWidget();
   widget.backgroundColor = color(BG);
   widget.setPadding(L.pad, L.side, L.pad, L.side);
-  widget.refreshAfterDate = new Date(Date.now() + 30 * 60 * 1000);
+  widget.refreshAfterDate = new Date(Date.now() + (offline ? RETRY_MINUTES : REFRESH_MINUTES) * 60 * 1000);
+  // タップしたら必ずこのスクリプトを実行し、取り直した最新を表示する
+  try {
+    const url = str(URLScheme.forRunningScript());
+    if (url) widget.url = url;
+  } catch (e) {
+    // 取れなければウィジェット側の設定に従う
+  }
   return widget;
 }
 
 function messageWidget(L, title, detail) {
-  const widget = newWidget(L);
+  const widget = newWidget(L, true);
   addText(widget, "USAGE", L.head, true, GRAY);
   widget.addSpacer();
   addText(widget, title, 20, true, WHITE);
@@ -254,18 +276,20 @@ async function buildWidget(L) {
   const rows = feed.data.services.filter(function (s) { return !!s && typeof s === "object"; }).slice(0, MAX_ROWS);
   if (rows.length === 0) return messageWidget(L, "NO DATA", "The usage feed is empty.");
 
-  const widget = newWidget(L);
+  const widget = newWidget(L, feed.offline);
   const head = widget.addStack();
   head.layoutHorizontally();
   addText(head, "USAGE", L.head, true, WHITE);
   head.addSpacer(5);
-  addText(head, "% USED", L.head, false, GRAY);
+  if (feed.offline) addText(head, "OFFLINE", L.head, true, AMBER);
+  else addText(head, "% USED", L.head, false, GRAY);
   head.addSpacer();
-  if (feed.offline) addText(head, "OFFLINE", L.head, true, WHITE);
+  // FEED = データの更新時刻、RUN = この画面を作った時刻。RUN が古ければ iOS がまだ描き直していない
+  addText(head, "FEED " + stamp(parseTime(feed.data.updated_at)) + " / RUN " + stamp(Date.now()), L.small, false, GRAY);
 
   for (const svc of rows) {
     widget.addSpacer();
-    addRow(widget, svc, L);
+    addRow(widget, svc, L, feed.offline);
   }
   if (L.large) widget.addSpacer();
   return widget;
