@@ -7,6 +7,7 @@
 // - Scriptable の API に渡す値は、必ず下の str() / num() / color() / addText() を通す
 
 const DATA_URL = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/data/usage.json";
+const VERSION = "v7"; // 画面右上に出す。どのコードで描かれたかを実機で見分けるため
 const CACHE_NAME = "ai-usage-board-cache.json";
 const STALE_HOURS = 12;
 const REFRESH_MINUTES = 15; // iOS への希望値。実際の更新時刻は iOS が決める
@@ -15,7 +16,10 @@ const MAX_ROWS = 3;
 const WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
 const BG = "#17171c";
-const TRACK = "#34343b";
+// バーのトラックは必ず半透明にする。ホーム画面が「色合い調整」「クリア」のとき、iOS は不透明な色を
+// すべて同じ白で塗る (透明度だけは残る)。不透明だと fill と区別がつかず、全部 100% に見える
+const TRACK_HEX = "#ffffff";
+const TRACK_ALPHA = 0.13;
 const WHITE = "#f5f5f7";
 const SAND = "#e6dccd";
 const GRAY = "#a5a5ad";
@@ -179,7 +183,7 @@ function addBar(parent, used, hex, alpha, L) {
   const track = parent.addStack();
   track.layoutHorizontally();
   track.size = new Size(L.barW, L.barH);
-  track.backgroundColor = color(TRACK);
+  track.backgroundColor = color(TRACK_HEX, TRACK_ALPHA);
   track.cornerRadius = L.barH / 2;
 
   if (fillWidth > 0) {
@@ -285,7 +289,7 @@ async function buildWidget(L) {
   else addText(head, "% USED", L.head, false, GRAY);
   head.addSpacer();
   // FEED = データの更新時刻、RUN = この画面を作った時刻。RUN が古ければ iOS がまだ描き直していない
-  addText(head, "FEED " + stamp(parseTime(feed.data.updated_at)) + " / RUN " + stamp(Date.now()), L.small, false, GRAY);
+  addText(head, VERSION + " FEED " + stamp(parseTime(feed.data.updated_at)) + " / RUN " + stamp(Date.now()), L.small, false, GRAY);
 
   for (const svc of rows) {
     widget.addSpacer();
@@ -302,7 +306,7 @@ async function show(widget, L) {
 }
 
 async function main() {
-  const L = str(config.widgetFamily) === "systemLarge" ? LARGE : MEDIUM;
+  const L = str(config.widgetFamily) === "large" ? LARGE : MEDIUM;
   try {
     await show(await buildWidget(L), L);
   } catch (e) {
