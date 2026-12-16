@@ -47,7 +47,7 @@ const AGENTS = [
 ];
 
 const ICON_BASE = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/assets/icons/";
-const ICON_VERSION = 1;
+const ICON_VERSION = 2;
 
 // Scriptable の値は "small" / "medium" / "large" ("systemSmall" ではない)
 const FAMILY = String(config.widgetFamily || "medium");
