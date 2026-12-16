@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T08:00:19+09:00",
+  "updated_at": "2026-12-17T08:56:16+09:00",
   "stale": false,
   "items": [
     {
       "kind": "trend",
       "rank": 1,
       "topic": "傷害容疑",
-      "metric": "12.1K posts",
-      "summary": "長野県警が、私的訓練で20代の3等陸尉が死亡した件で、訓練を企画した陸自OBと現役隊員ら計5人を傷害容疑で逮捕する方針を固めたと報じられた。",
+      "metric": "17.3K posts",
+      "summary": "私的な訓練後に20代の3等陸尉が死亡した事件で、陸自OBや参加した隊員の計5人が傷害容疑で逮捕されたと毎日新聞が報じた。",
       "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
     },
     {
@@ -21,23 +21,23 @@
     {
       "kind": "trend",
       "rank": 3,
-      "topic": "河合くん",
-      "metric": "10.1K posts",
-      "summary": "STARTO社が重大なコンプライアンス違反を確認したとして、12月16日付で河合郁人との専属契約を解除したと発表し話題になっている。",
-      "url": "https://x.com/search?q=%E6%B2%B3%E5%90%88%E3%81%8F%E3%82%93"
+      "topic": "#師走も味方ブランパン",
+      "metric": null,
+      "summary": "ローソンが、フォローして「師走も味方ブランパン」とコメントし引用ポストすると抽選で1名にQUOカードPay1万円分が当たるキャンペーンを実施している。",
+      "url": "https://x.com/search?q=%23%E5%B8%AB%E8%B5%B0%E3%82%82%E5%91%B3%E6%96%B9%E3%83%96%E3%83%A9%E3%83%B3%E3%83%91%E3%83%B3"
     },
     {
       "kind": "ai",
       "topic": "AIエージェント暴走への対策",
-      "metric": "36704 views",
+      "metric": "37147 views",
       "summary": "AIエージェントは報連相をしないものとして扱い、社員同様にIDを付けログを取るなどの対策が必要だと日経が報じた。",
       "url": "https://x.com/nikkei/status/2133109887139778702"
     },
     {
       "kind": "ai",
       "topic": "AIモデルのBlender顔再現対決",
-      "metric": "6675 views",
-      "summary": "ChatGPT・Claude・Geminiに同じ自撮り写真からBlenderで顔を再現させる対決投稿で、投稿者はChatGPTのAstraが最も正確だったと評した。",
+      "metric": "7378 views",
+      "summary": "ChatGPT・Claude・Geminiに同じ自撮り写真からBlenderで顔を再現させる対決投稿で、投稿者はChatGPTがClaudeを圧倒したと評した。",
       "url": "https://x.com/andreysuperior/status/2133233107809485207"
     }
   ]
