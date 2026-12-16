@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-17T02:56:35+09:00",
+  "updated_at": "2026-12-17T03:55:36+09:00",
   "stale": false,
   "items": [
     {
       "kind": "trend",
       "rank": 1,
-      "topic": "#ポリティカルパン",
-      "summary": "最終話が放送されXトレンド1位を獲得し、Blu-ray＆DVD BOXの発売決定も発表された",
-      "metric": "124.4K posts",
-      "url": "https://x.com/search?q=%23%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3"
+      "topic": "#CrackTheEgg",
+      "metric": null,
+      "summary": "Roobetがユーザー名と #CrackTheEgg の投稿で参加できる企画を告知し、NYやLAで目撃された巨大な謎の卵も話題になっている。",
+      "url": "https://x.com/search?q=%23CrackTheEgg"
     },
     {
       "kind": "trend",
       "rank": 2,
-      "topic": "名探偵津田",
-      "summary": "水曜日のダウンタウンで第5話が放送され、解決編は来週23日の2時間SPと発表された",
-      "metric": "68K posts",
-      "url": "https://x.com/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E6%B4%A5%E7%94%B0"
+      "topic": "#ポリティカルパン",
+      "metric": "127.1K posts",
+      "summary": "ドラマ『ポリティカルパン』が最終話を迎え、公式がXトレンド1位獲得とBlu-ray＆DVD BOX発売決定を発表した。",
+      "url": "https://x.com/search?q=%23%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3"
     },
     {
       "kind": "trend",
       "rank": 3,
-      "topic": "河合くん",
-      "summary": "STARTO社が河合郁人との専属契約を重大なコンプライアンス違反で解除したと発表された",
-      "metric": null,
-      "url": "https://x.com/search?q=%E6%B2%B3%E5%90%88%E3%81%8F%E3%82%93"
+      "topic": "名探偵津田",
+      "metric": "68.8K posts",
+      "summary": "『水曜日のダウンタウン』の名探偵津田第5話が放送され、解決編が来週23日の2時間SPで放送されることが告知された。",
+      "url": "https://x.com/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E6%B4%A5%E7%94%B0"
     },
     {
       "kind": "ai",
-      "topic": "NECのAIエージェント論争",
-      "summary": "NECの自社開発LLMによるAIエージェントソリューションへの低評価に、具体的な説明を求める投稿",
-      "metric": "27,045 views",
+      "topic": "AIエージェントの暴走対策",
+      "metric": "35809 views",
+      "summary": "日経が、AIエージェントの暴走など企業で起こる想定外と、ID付与やログ取得などの対策を紹介した。",
+      "url": "https://x.com/nikkei/status/2133109887139778702"
+    },
+    {
+      "kind": "ai",
+      "topic": "NECのAIエージェント",
+      "metric": "27734 views",
+      "summary": "NECが自社開発LLMでAIエージェントソリューションを開発し、実証実験済みの実績があることが紹介された。",
       "url": "https://x.com/tommy_love123/status/2133166478396670179"
-    },
-    {
-      "kind": "ai",
-      "topic": "AIラボの発表まとめ",
-      "summary": "OpenAIのSkydiveなど、月曜以降のAIラボ31件の発表をまとめた投稿",
-      "metric": "9,808 views",
-      "url": "https://x.com/DataChaz/status/2133144806360813571"
     }
   ]
 }
