@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-17T04:56:49+09:00",
+  "updated_at": "2026-12-17T06:00:34+09:00",
   "stale": false,
   "items": [
     {
       "kind": "trend",
       "rank": 1,
-      "topic": "#CrackTheEgg",
+      "topic": "河合くん",
       "metric": null,
-      "summary": "Roobetが謎の卵をめぐる企画で、コメント投稿者に残高を配るキャンペーンを実施している。",
-      "url": "https://x.com/search?q=%23CrackTheEgg"
+      "summary": "STARTO社が重大なコンプライアンス違反を確認したとして、12月16日付で河合郁人との専属契約解除を発表したことが話題になっている。",
+      "url": "https://x.com/search?q=%E6%B2%B3%E5%90%88%E3%81%8F%E3%82%93"
     },
     {
       "kind": "trend",
       "rank": 2,
-      "topic": "#ポリティカルパン",
-      "metric": "128.9K tweets",
-      "summary": "フジテレビ水10ドラマの最終話が放送されXトレンド1位を獲得し、Blu-ray＆DVD BOXの発売も発表された。",
-      "url": "https://x.com/search?q=%23%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3"
+      "topic": "河合郁人",
+      "metric": null,
+      "summary": "河合郁人との専属契約をSTARTO社が解除したと報じられ、詳細は関係者のプライバシー保護のため公表を差し控えるとされた。",
+      "url": "https://x.com/search?q=%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA"
     },
     {
       "kind": "trend",
       "rank": 3,
       "topic": "コンプラ違反",
       "metric": null,
-      "summary": "STARTO社が重大なコンプライアンス違反を確認したとして、12月16日付で河合郁人との専属契約解除を発表した。",
+      "summary": "河合郁人の契約解除の理由とされた重大なコンプライアンス違反について、内容を問う投稿など関心が集まっている。",
       "url": "https://x.com/search?q=%E3%82%B3%E3%83%B3%E3%83%97%E3%83%A9%E9%81%95%E5%8F%8D"
     },
     {
       "kind": "ai",
-      "topic": "AIエージェント暴走対策",
-      "metric": "35915 views",
-      "summary": "日経が、AIエージェントは報連相しない前提でID付与やログ取得などの制限・対策が必要だと伝えた。",
-      "url": "https://x.com/nikkei/status/2133109887139778702"
+      "topic": "AIエージェントの判断待ちを見える化するSticker",
+      "metric": "2363 views",
+      "summary": "長時間働くAIエージェントが人間の判断を待つ場面を付箋のように画面前面に出す仕組みStickerが紹介された。",
+      "url": "https://x.com/shutoito/status/2133135944345624920"
     },
     {
       "kind": "ai",
-      "topic": "AIモデルで顔をBlender再現比較",
-      "metric": "5750 views",
-      "summary": "ChatGPT、Gemini、Claudeが同じ写真からBlenderで顔を再現し、投稿者はAstraが最も優れていたと評価した。",
-      "url": "https://x.com/charliejhills/status/2133221091065970768"
+      "topic": "AIモデルで顔をBlender再現対決",
+      "metric": "5021 views",
+      "summary": "ChatGPT、Gemini、Claudeが同じ自撮りから顔を3D再現する対決で、投稿者はAstraが大きくリードしたと評価した。",
+      "url": "https://x.com/andreysuperior/status/2133233107809485207"
     }
   ]
 }
