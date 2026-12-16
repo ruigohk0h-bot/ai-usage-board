@@ -32,10 +32,8 @@ const AGENTS = [
     name: "CUE",
     sub: "Cue by Manus",
     tint: "#e6dccd",
-    // Cue (ai.manus.agents) は直起動リンクを確認できていないため、公式ページ経由。
-    // cue.im の apple-app-site-association は /s/* /u/* /g/* /template/* /invite/chat/* のみが
-    // アプリ対象で、ルート "/" は含まれない = https://cue.im は Web(ダウンロード案内)ページとして開く。
-    url: "https://cue.im",
+    // Cue (ai.manus.agents) のアプリ用スキーム。実機で直起動を確認済み (2026-12-16)
+    url: "manusagents://",
   },
   {
     key: "gemini",
