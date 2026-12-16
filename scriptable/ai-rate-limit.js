@@ -39,7 +39,7 @@ const SMALL_MARGIN = 11;
 // 実際の枠より広く見積もると、左右がはみ出して切れるため
 const SMALL_SIDES = [[320, 141], [360, 148], [390, 158], [430, 170], [441, 141]];
 const SMALL_LABELS = {
-  muse_weekly: "Muse",
+  muse_weekly: "Muse 7d",
   claude_session: "Claude 5h",
   claude_weekly: "Claude 7d",
   chatgpt_session: "GPT 5h",
