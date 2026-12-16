@@ -49,9 +49,10 @@ const AGENTS = [
 const ICON_BASE = "https://raw.githubusercontent.com/ruigohk0h-bot/ai-usage-board/main/assets/icons/";
 const ICON_VERSION = 1;
 
-const FAMILY = String(config.widgetFamily || "systemMedium");
-const SMALL = FAMILY === "systemSmall";
-const LARGE = FAMILY === "systemLarge";
+// Scriptable の値は "small" / "medium" / "large" ("systemSmall" ではない)
+const FAMILY = String(config.widgetFamily || "medium");
+const SMALL = FAMILY === "small";
+const LARGE = FAMILY === "large";
 
 // iPhone の画面幅 (pt)。取れない・iPhone 以外なら 0
 function phoneWidth() {
@@ -69,8 +70,8 @@ function phoneWidth() {
 const SIDE = LARGE
   ? Math.max(292, Math.floor(phoneWidth() * 0.84))
   : Math.max(141, Math.floor(phoneWidth() * 0.39));
-const PAD = LARGE ? 14 : SMALL ? 8 : 6;
-const GAP = LARGE ? 10 : 6;
+const PAD = LARGE ? 14 : SMALL ? 14 : 6;
+const GAP = LARGE ? 10 : SMALL ? 10 : 6;
 const ICON = Math.floor((SIDE - PAD * 2 - GAP) / 2);
 
 const BG = "#17171c";
