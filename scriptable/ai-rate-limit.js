@@ -32,6 +32,32 @@ const LARGE = { large: true, pad: 18, side: 16, head: 13, big: 28, bigW: 76, nam
 const MEDIUM_MANY = { large: false, compact: true, pad: 10, side: 14, head: 10, big: 16, bigW: 46, name: 11, small: 9, barW: 238, barH: 4, gap: 1 };
 const LARGE_MANY = { large: true, pad: 14, side: 16, head: 12, big: 26, bigW: 76, name: 14, small: 10, barW: 208, barH: 6, gap: 3 };
 
+// 小サイズ: 5行を「短いラベル + 使用率」と細いバーに凝縮する。barW と高さは smallLayout() で入れる
+const SMALL = { mini: true, pad: 9, side: 12, head: 10, big: 12, name: 11, barH: 3, gap: 1 };
+const SMALL_MARGIN = 11;
+// [画面幅, 小サイズの一辺] (pt)。表より広い画面 (iPhone Duo など) は実寸が分からないので、一番小さい値にする。
+// 実際の枠より広く見積もると、左右がはみ出して切れるため
+const SMALL_SIDES = [[320, 141], [360, 148], [390, 158], [430, 170], [441, 141]];
+const SMALL_LABELS = {
+  muse_weekly: "Muse",
+  claude_session: "Claude 5h",
+  claude_weekly: "Claude 7d",
+  chatgpt_session: "GPT 5h",
+  chatgpt_weekly: "GPT 7d",
+};
+
+function smallLayout() {
+  let side = SMALL_SIDES[0][1];
+  try {
+    const screen = Device.screenSize();
+    const width = Math.min(screen.width, screen.height);
+    for (const row of SMALL_SIDES) if (width >= row[0]) side = row[1];
+  } catch (e) {
+    // 一番小さい値のまま
+  }
+  return Object.assign({}, SMALL, { height: side, barW: side - SMALL_MARGIN * 2 });
+}
+
 function layoutFor(L, count) {
   if (count <= 3) return L;
   return L.large ? LARGE_MANY : MEDIUM_MANY;
@@ -293,6 +319,57 @@ function addRow(widget, svc, L, offline) {
   }
 }
 
+// 小サイズの1行。リセット時刻などは出さない。古い・オフラインのときは他のサイズと同じく薄くする
+function addSmallRow(parent, svc, L, offline) {
+  const used = usedPercent(svc);
+  const alpha = freshness(svc.checked_at).stale || offline ? 0.5 : 1;
+  const hex = levelColor(used);
+
+  const line = parent.addStack();
+  line.layoutHorizontally();
+  line.size = new Size(L.barW, 0);
+  line.centerAlignContent();
+  const label = SMALL_LABELS[str(svc.id)] || (str(svc.name, str(svc.id, "--")) + " " + str(svc.note)).trim();
+  addText(line, label, L.name, false, WHITE, alpha);
+  line.addSpacer();
+  addText(line, used === null ? "--" : used + "%", L.big, true, hex, alpha);
+  parent.addSpacer(L.gap);
+  addBar(parent, used, hex, alpha, L);
+}
+
+function smallWidget(L, feed, rows, hidden) {
+  const widget = newWidget(L, feed.offline);
+  widget.setPadding(L.pad, 0, L.pad, 0); // 左右は下のスペーサーで中央に寄せる
+  const outer = widget.addStack();
+  outer.layoutHorizontally();
+  outer.addSpacer();
+  const column = outer.addStack();
+  column.layoutVertically();
+  column.size = new Size(L.barW, 0);
+  outer.addSpacer();
+
+  const head = column.addStack();
+  head.layoutHorizontally();
+  head.size = new Size(L.barW, 0);
+  head.centerAlignContent();
+  addText(head, feed.offline ? "OFFLINE" : "USAGE", L.head, true, feed.offline ? AMBER : GRAY);
+  if (hidden > 0) {
+    head.addSpacer(4);
+    addText(head, "+" + hidden, L.head, true, AMBER);
+  }
+  head.addSpacer();
+  addText(head, stamp(parseTime(feed.data.updated_at)), L.head - 1, false, GRAY);
+
+  // 残った高さを行間に等分する (1行の高さは文字サイズの 1.25 倍で見積もる)
+  const content = L.head * 1.25 + rows.length * (L.big * 1.25 + L.gap + L.barH);
+  const space = Math.max(1, Math.min(12, Math.floor(((L.height - L.pad * 2 - content) / rows.length) * 2) / 2));
+  for (const svc of rows) {
+    column.addSpacer(space);
+    addSmallRow(column, svc, L, feed.offline);
+  }
+  return widget;
+}
+
 function newWidget(L, offline) {
   const widget = new ListWidget();
   widget.backgroundColor = color(BG);
@@ -326,6 +403,7 @@ async function buildWidget(L) {
   const rows = all.slice(0, MAX_ROWS);
   if (rows.length === 0) return messageWidget(L, "NO DATA", "The usage feed is empty.");
 
+  if (L.mini) return smallWidget(L, feed, rows, all.length - rows.length);
   L = layoutFor(L, rows.length);
   const widget = newWidget(L, feed.offline);
   const head = widget.addStack();
@@ -352,12 +430,14 @@ async function buildWidget(L) {
 
 async function show(widget, L) {
   if (config.runsInWidget) Script.setWidget(widget);
+  else if (L.mini) await widget.presentSmall();
   else if (L.large) await widget.presentLarge();
   else await widget.presentMedium();
 }
 
 async function main() {
-  const L = str(config.widgetFamily) === "large" ? LARGE : MEDIUM;
+  const family = str(config.widgetFamily);
+  const L = family === "small" ? smallLayout() : family === "large" ? LARGE : MEDIUM;
   try {
     await show(await buildWidget(L), L);
   } catch (e) {
