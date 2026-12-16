@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:55:36+09:00",
+  "updated_at": "2026-12-17T04:56:49+09:00",
   "stale": false,
   "items": [
     {
@@ -7,38 +7,38 @@
       "rank": 1,
       "topic": "#CrackTheEgg",
       "metric": null,
-      "summary": "Roobetがユーザー名と #CrackTheEgg の投稿で参加できる企画を告知し、NYやLAで目撃された巨大な謎の卵も話題になっている。",
+      "summary": "Roobetが謎の卵をめぐる企画で、コメント投稿者に残高を配るキャンペーンを実施している。",
       "url": "https://x.com/search?q=%23CrackTheEgg"
     },
     {
       "kind": "trend",
       "rank": 2,
       "topic": "#ポリティカルパン",
-      "metric": "127.1K posts",
-      "summary": "ドラマ『ポリティカルパン』が最終話を迎え、公式がXトレンド1位獲得とBlu-ray＆DVD BOX発売決定を発表した。",
+      "metric": "128.9K tweets",
+      "summary": "フジテレビ水10ドラマの最終話が放送されXトレンド1位を獲得し、Blu-ray＆DVD BOXの発売も発表された。",
       "url": "https://x.com/search?q=%23%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3"
     },
     {
       "kind": "trend",
       "rank": 3,
-      "topic": "名探偵津田",
-      "metric": "68.8K posts",
-      "summary": "『水曜日のダウンタウン』の名探偵津田第5話が放送され、解決編が来週23日の2時間SPで放送されることが告知された。",
-      "url": "https://x.com/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E6%B4%A5%E7%94%B0"
+      "topic": "コンプラ違反",
+      "metric": null,
+      "summary": "STARTO社が重大なコンプライアンス違反を確認したとして、12月16日付で河合郁人との専属契約解除を発表した。",
+      "url": "https://x.com/search?q=%E3%82%B3%E3%83%B3%E3%83%97%E3%83%A9%E9%81%95%E5%8F%8D"
     },
     {
       "kind": "ai",
-      "topic": "AIエージェントの暴走対策",
-      "metric": "35809 views",
-      "summary": "日経が、AIエージェントの暴走など企業で起こる想定外と、ID付与やログ取得などの対策を紹介した。",
+      "topic": "AIエージェント暴走対策",
+      "metric": "35915 views",
+      "summary": "日経が、AIエージェントは報連相しない前提でID付与やログ取得などの制限・対策が必要だと伝えた。",
       "url": "https://x.com/nikkei/status/2133109887139778702"
     },
     {
       "kind": "ai",
-      "topic": "NECのAIエージェント",
-      "metric": "27734 views",
-      "summary": "NECが自社開発LLMでAIエージェントソリューションを開発し、実証実験済みの実績があることが紹介された。",
-      "url": "https://x.com/tommy_love123/status/2133166478396670179"
+      "topic": "AIモデルで顔をBlender再現比較",
+      "metric": "5750 views",
+      "summary": "ChatGPT、Gemini、Claudeが同じ写真からBlenderで顔を再現し、投稿者はAstraが最も優れていたと評価した。",
+      "url": "https://x.com/charliejhills/status/2133221091065970768"
     }
   ]
 }
