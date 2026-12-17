@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:55:17+09:00",
+  "updated_at": "2026-12-17T12:55:03+09:00",
   "stale": false,
   "items": [
     {
@@ -7,38 +7,38 @@
       "rank": 1,
       "topic": "#auPAYで超チャンス",
       "metric": null,
-      "summary": "",
+      "summary": "au PAY公式が、フォローとリポストとコメントでau PAYギフトカード1,000円分がその場で当たるキャンペーンを12月18日まで開催している。",
       "url": "https://x.com/search?q=%23auPAY%E3%81%A7%E8%B6%85%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9"
     },
     {
       "kind": "trend",
       "rank": 2,
-      "topic": "#平塚競輪で大連鎖",
+      "topic": "ヤスミン",
       "metric": null,
-      "summary": "平塚競輪とぷよぷよのコラボで、限定コラボグッズが抽選で当たるキャンペーンが告知されている。",
-      "url": "https://x.com/search?q=%23%E5%B9%B3%E5%A1%9A%E7%AB%B6%E8%BC%AA%E3%81%A7%E5%A4%A7%E9%80%A3%E9%8E%96"
+      "summary": "ストリートファイター6のヤスミンについて、2026年12月17日アップデートのバトル変更リストや強化への反応が投稿されている。",
+      "url": "https://x.com/search?q=%E3%83%A4%E3%82%B9%E3%83%9F%E3%83%B3"
     },
     {
       "kind": "trend",
       "rank": 3,
-      "topic": "傷害容疑",
-      "metric": "27.5K posts",
-      "summary": "私的な訓練後に陸自隊員が死亡した事件で、元陸自隊員の社長と現役隊員4人の計5人が傷害容疑で逮捕されたと報じられている。",
-      "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
+      "topic": "#どっさりおやつが届く",
+      "metric": null,
+      "summary": "",
+      "url": "https://x.com/search?q=%23%E3%81%A9%E3%81%A3%E3%81%95%E3%82%8A%E3%81%8A%E3%82%84%E3%81%A4%E3%81%8C%E5%B1%8A%E3%81%8F"
     },
     {
       "kind": "ai",
-      "topic": "AIモデルのBlender顔再現対決",
-      "metric": "7105 views",
-      "summary": "ChatGPT・Gemini・Claudeが同じ写真からBlenderで顔を再現し、投稿者はAstraが圧勝したと述べている。",
-      "url": "https://x.com/charliejhills/status/2133221091065970768"
+      "topic": "ChatGPT・Claude・GeminiのBlender対決",
+      "metric": "10402 views",
+      "summary": "1枚の自撮りから3Dキャラクターを再現する対決で、ChatGPT Astra 6.3がClaudeやGeminiより精細だったとする投稿。",
+      "url": "https://x.com/andreysuperior/status/2133233107809485207"
     },
     {
       "kind": "ai",
-      "topic": "AIエージェントの判断待ちを出すSticker",
-      "metric": "3448 views",
-      "summary": "長時間働くAIエージェントの判断が必要な点を付箋として画面前面に出す「Sticker」の仕組みを作ったという投稿。",
-      "url": "https://x.com/shutoito/status/2133135944345624920"
+      "topic": "Anthropic社内でClaudeエージェント43,000体が稼働",
+      "metric": "4098 views",
+      "summary": "Anthropicが社員5,300人に対し43,000体のClaudeエージェントが稼働していると公表し、1人あたり約8体が実務を分担しているという投稿。",
+      "url": "https://x.com/horiemonai/status/2133345630512640301"
     }
   ]
 }
