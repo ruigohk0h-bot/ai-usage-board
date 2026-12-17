@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:57:44+09:00",
+  "updated_at": "2026-12-17T11:55:17+09:00",
   "stale": false,
   "items": [
     {
@@ -13,31 +13,31 @@
     {
       "kind": "trend",
       "rank": 2,
-      "topic": "傷害容疑",
-      "metric": "24.5K tweets",
-      "summary": "陸自3尉死亡事件で、私的訓練を企画したOBや現役隊員ら5人が傷害容疑で長野県警に逮捕されたと報じられた。",
-      "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
+      "topic": "#平塚競輪で大連鎖",
+      "metric": null,
+      "summary": "平塚競輪とぷよぷよのコラボで、限定コラボグッズが抽選で当たるキャンペーンが告知されている。",
+      "url": "https://x.com/search?q=%23%E5%B9%B3%E5%A1%9A%E7%AB%B6%E8%BC%AA%E3%81%A7%E5%A4%A7%E9%80%A3%E9%8E%96"
     },
     {
       "kind": "trend",
       "rank": 3,
-      "topic": "#師走も味方ブランパン",
-      "metric": null,
-      "summary": "ローソンのキャンペーンで、フォローとコメント引用ポストで抽選でQUOカードPay1万円分が当たると案内された。",
-      "url": "https://x.com/search?q=%23%E5%B8%AB%E8%B5%B0%E3%82%82%E5%91%B3%E6%96%B9%E3%83%96%E3%83%A9%E3%83%B3%E3%83%91%E3%83%B3"
+      "topic": "傷害容疑",
+      "metric": "27.5K posts",
+      "summary": "私的な訓練後に陸自隊員が死亡した事件で、元陸自隊員の社長と現役隊員4人の計5人が傷害容疑で逮捕されたと報じられている。",
+      "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
     },
     {
       "kind": "ai",
-      "topic": "AIモデル対決：自撮りから3D顔再現",
-      "metric": "9,322 views",
-      "summary": "ChatGPT、Gemini、Claudeで同じ自撮りから3Dキャラクターを再現する対決投稿が投稿され、Astraの再現度が高いと評された。",
-      "url": "https://x.com/andreysuperior/status/2133233107809485207"
+      "topic": "AIモデルのBlender顔再現対決",
+      "metric": "7105 views",
+      "summary": "ChatGPT・Gemini・Claudeが同じ写真からBlenderで顔を再現し、投稿者はAstraが圧勝したと述べている。",
+      "url": "https://x.com/charliejhills/status/2133221091065970768"
     },
     {
       "kind": "ai",
-      "topic": "AIエージェントの判断待ちを前面に出す「Sticker」",
-      "metric": "3,372 views",
-      "summary": "長時間働くAIエージェントの判断が必要な点を付箋として画面前面に出す「Sticker」という仕組みが紹介された。",
+      "topic": "AIエージェントの判断待ちを出すSticker",
+      "metric": "3448 views",
+      "summary": "長時間働くAIエージェントの判断が必要な点を付箋として画面前面に出す「Sticker」の仕組みを作ったという投稿。",
       "url": "https://x.com/shutoito/status/2133135944345624920"
     }
   ]
