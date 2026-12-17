@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-17T08:56:16+09:00",
+  "updated_at": "2026-12-17T09:54:33+09:00",
   "stale": false,
   "items": [
     {
       "kind": "trend",
       "rank": 1,
       "topic": "傷害容疑",
-      "metric": "17.3K posts",
-      "summary": "私的な訓練後に20代の3等陸尉が死亡した事件で、陸自OBや参加した隊員の計5人が傷害容疑で逮捕されたと毎日新聞が報じた。",
+      "metric": "21.3K posts",
+      "summary": "陸自隊員の私的訓練死亡事件で、元隊員の社長と現役隊員ら5人が傷害容疑で逮捕された。",
       "url": "https://x.com/search?q=%E5%82%B7%E5%AE%B3%E5%AE%B9%E7%96%91"
     },
     {
       "kind": "trend",
       "rank": 2,
       "topic": "飛行機の日",
-      "metric": null,
-      "summary": "1903年12月17日にライト兄弟が動力飛行機の初飛行に成功したことにちなむ記念日として投稿が集まっている。",
+      "metric": "13K posts",
+      "summary": "12月17日は1903年にライト兄弟が世界初の有人動力飛行に成功した「飛行機の日」。",
       "url": "https://x.com/search?q=%E9%A3%9B%E8%A1%8C%E6%A9%9F%E3%81%AE%E6%97%A5"
     },
     {
       "kind": "trend",
       "rank": 3,
       "topic": "#師走も味方ブランパン",
-      "metric": null,
-      "summary": "ローソンが、フォローして「師走も味方ブランパン」とコメントし引用ポストすると抽選で1名にQUOカードPay1万円分が当たるキャンペーンを実施している。",
+      "metric": "12.3K posts",
+      "summary": "ローソンがブランパンのキャンペーンを実施し、引用ポストでQUOカードPay1万円分が抽選で当たる。",
       "url": "https://x.com/search?q=%23%E5%B8%AB%E8%B5%B0%E3%82%82%E5%91%B3%E6%96%B9%E3%83%96%E3%83%A9%E3%83%B3%E3%83%91%E3%83%B3"
     },
     {
       "kind": "ai",
       "topic": "AIエージェント暴走への対策",
-      "metric": "37147 views",
-      "summary": "AIエージェントは報連相をしないものとして扱い、社員同様にIDを付けログを取るなどの対策が必要だと日経が報じた。",
+      "metric": "37,433 views",
+      "summary": "日経がAIエージェント暴走など企業で起こる想定外を報じ、権限の制限やID・ログ管理が対策になると伝えた。",
       "url": "https://x.com/nikkei/status/2133109887139778702"
     },
     {
       "kind": "ai",
-      "topic": "AIモデルのBlender顔再現対決",
-      "metric": "7378 views",
-      "summary": "ChatGPT・Claude・Geminiに同じ自撮り写真からBlenderで顔を再現させる対決投稿で、投稿者はChatGPTがClaudeを圧倒したと評した。",
-      "url": "https://x.com/andreysuperior/status/2133233107809485207"
+      "topic": "AIエージェントの判断待ちを可視化するSticker",
+      "metric": "3,218 views",
+      "summary": "長時間働くAIエージェントの判断が必要な点を付箋として画面前面に出す仕組み「Sticker」が紹介された。",
+      "url": "https://x.com/shutoito/status/2133135944345624920"
     }
   ]
 }
