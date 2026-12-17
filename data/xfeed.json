@@ -1,1 +1,44 @@
-{"items":[{"kind":"trend","metric":"31.5K tweets","rank":1,"summary":"マーベル公式が、フォローして公開日までの時間をハッシュタグ付きで投稿するとキャストサイン入りポスターが当たるキャンペーンを実施し、終了を告知している。","topic":"#集結せよ滅亡の日を前にキャンペーン","url":"https://x.com/search?q=%23%E9%9B%86%E7%B5%90%E3%81%9B%E3%82%88%E6%BB%85%E4%BA%A1%E3%81%AE%E6%97%A5%E3%82%92%E5%89%8D%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3"},{"kind":"trend","metric":"56.3K tweets","rank":2,"summary":"マーベル公式が公開日まであと数時間とカウントダウンしながら、ヒーローたちの場面写真を相次いで公開している。","topic":"アベンジャーズ/ドゥームズデイ","url":"https://x.com/search?q=%E3%82%A2%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA%2F%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4"},{"kind":"trend","metric":"35.9K tweets","rank":3,"summary":"M!LK吉田仁人のレコメン！で、スペシャルウィークとしてM!LKが2026年にリリースした楽曲を全曲かける企画が生放送されている。","topic":"#レコメン","url":"https://x.com/search?q=%23%E3%83%AC%E3%82%B3%E3%83%A1%E3%83%B3"},{"kind":"ai","metric":"6401 views","summary":"ChatGPTやClaudeがGmailから学んだ利用者の記憶をGoogleが30日以内に消去させる一方、自社のGeminiはその対象外になるという投稿が注目を集めている。","topic":"Gmailを読むAIの記憶を30日で消去、Geminiは例外","url":"https://x.com/aakashgupta/status/2133523854601724052"},{"kind":"ai","metric":"3126 views","summary":"AIエージェントに仕事を任せる時代は人間の価値は指示の質で決まるのではないか、という投稿が議論を呼んでいる。","topic":"AIエージェント時代は指示の質で価値が決まる","url":"https://x.com/BrandonKHill/status/2133503068784239085"}],"stale":false,"updated_at":"2026-12-18T01:33:18+09:00"}
+{
+  "updated_at": "2026-12-18T05:34:39+09:00",
+  "stale": false,
+  "items": [
+    {
+      "kind": "trend",
+      "rank": 1,
+      "topic": "#集結せよ滅亡の日を前にキャンペーン",
+      "metric": "31.3K tweets",
+      "summary": "マーベル公式のキャンペーンが終了し、『アベンジャーズ／ドゥームズデイ』の公開日到来を伝える投稿が上がった。",
+      "url": "https://x.com/search?q=%23%E9%9B%86%E7%B5%90%E3%81%9B%E3%82%88%E6%BB%85%E4%BA%A1%E3%81%AE%E6%97%A5%E3%82%92%E5%89%8D%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3"
+    },
+    {
+      "kind": "trend",
+      "rank": 2,
+      "topic": "#普通の人しか生き残れない",
+      "metric": null,
+      "summary": "『普通の人しか生き残れないゲーム』で10問すべて生き残り「完全に普通の人」と判定されたという投稿が相次いだ。",
+      "url": "https://x.com/search?q=%23%E6%99%AE%E9%80%9A%E3%81%AE%E4%BA%BA%E3%81%97%E3%81%8B%E7%94%9F%E3%81%8D%E6%AE%8B%E3%82%8C%E3%81%AA%E3%81%84"
+    },
+    {
+      "kind": "trend",
+      "rank": 3,
+      "topic": "#songofjapan",
+      "metric": null,
+      "summary": "昭和歌謡を中心に冬の名曲特集を届ける4時間の生放送が始まったという投稿があった。",
+      "url": "https://x.com/search?q=%23songofjapan"
+    },
+    {
+      "kind": "ai",
+      "topic": "Hermes Agent 公式スマホアプリ登場",
+      "metric": "10445 views",
+      "summary": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場したという投稿。",
+      "url": "https://x.com/gigazine/status/2133494233054969994"
+    },
+    {
+      "kind": "ai",
+      "topic": "Transformer後継「Falcon」論文",
+      "metric": "3932 views",
+      "summary": "Transformerの後継候補とされる「Falcon（Fast Weight Attention）」に関する研究を紹介する投稿。",
+      "url": "https://x.com/thesupermannx/status/2133594250239742442"
+    }
+  ]
+}
