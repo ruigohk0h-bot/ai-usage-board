@@ -1,1 +1,1 @@
-{"items":[],"updated_at":"2026-12-16T19:54:17+09:00"}
+{"items":[{"id":"usage-alert-muse_weekly","source":"使用量アラート","source_label":"使用量アラート","title":"Muse 週間枠 使用量 90%","since":"2026-12-17T21:35:07+09:00","urgent":true,"level":"urgent"}],"updated_at":"2026-12-17T21:35:07+09:00"}
