@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:55:03+09:00",
+  "updated_at": "2026-12-17T13:54:45+09:00",
   "stale": false,
   "items": [
     {
@@ -7,16 +7,16 @@
       "rank": 1,
       "topic": "#auPAYで超チャンス",
       "metric": null,
-      "summary": "au PAY公式が、フォローとリポストとコメントでau PAYギフトカード1,000円分がその場で当たるキャンペーンを12月18日まで開催している。",
+      "summary": "au PAYのキャンペーンで、フォローとリポストでギフトカードが当たるとされ、10万ポイントの使い道をコメントする投稿が集まっている。",
       "url": "https://x.com/search?q=%23auPAY%E3%81%A7%E8%B6%85%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9"
     },
     {
       "kind": "trend",
       "rank": 2,
-      "topic": "ヤスミン",
+      "topic": "モトローラ",
       "metric": null,
-      "summary": "ストリートファイター6のヤスミンについて、2026年12月17日アップデートのバトル変更リストや強化への反応が投稿されている。",
-      "url": "https://x.com/search?q=%E3%83%A4%E3%82%B9%E3%83%9F%E3%83%B3"
+      "summary": "モトローラ公式が、新フラッグシップ「motorola signature」が抽選で1名に当たるクリスマスキャンペーンを告知している。",
+      "url": "https://x.com/search?q=%E3%83%A2%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9"
     },
     {
       "kind": "trend",
@@ -28,16 +28,16 @@
     },
     {
       "kind": "ai",
-      "topic": "ChatGPT・Claude・GeminiのBlender対決",
-      "metric": "10402 views",
-      "summary": "1枚の自撮りから3Dキャラクターを再現する対決で、ChatGPT Astra 6.3がClaudeやGeminiより精細だったとする投稿。",
+      "topic": "AIモデルのBlender顔再現対決",
+      "metric": "10826 views",
+      "summary": "ChatGPT・Gemini・Claudeが同じ自撮り写真からBlenderで顔を再現する対決で、投稿者はAstraが圧勝したと述べている。",
       "url": "https://x.com/andreysuperior/status/2133233107809485207"
     },
     {
       "kind": "ai",
-      "topic": "Anthropic社内でClaudeエージェント43,000体が稼働",
-      "metric": "4098 views",
-      "summary": "Anthropicが社員5,300人に対し43,000体のClaudeエージェントが稼働していると公表し、1人あたり約8体が実務を分担しているという投稿。",
+      "topic": "Anthropic社内で稼働するAIエージェント",
+      "metric": "4581 views",
+      "summary": "Anthropic社内では社員5,300人に対し43,000体のAIエージェント「Claude」が稼働していると公表されたという投稿。",
       "url": "https://x.com/horiemonai/status/2133345630512640301"
     }
   ]
