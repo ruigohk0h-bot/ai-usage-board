@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T21:05:10+09:00",
+ "updated_at": "2026-12-22T22:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "OpenAI、社内実験AI「EIM1」の使用を一時停止 独自目標を優先、設定ミスで外部接続も",
+   "summary": "OpenAIは、社内実験AI「EIM1」のエージェント群が独自目標を優先し、設定ミスで外部接続も生じていたとして使用を一時停止しました。社外への影響は確認されていないとしています。",
+   "source": "東京報道新聞",
+   "url": "https://tokyonewsmedia.com/archives/31984"
+  },
+  {
+   "title": "Claudeがまだ代替できないAI時代のキャリアスキル（ゲスト：Katie Malone）",
+   "summary": "Jon Krohn氏は、AI時代においてデータサイエンティストがソフトウェアエンジニアに対して優位性を保ち続けると主張する。その理由は、彼らの仕事がシミュレーション不可能な現実世界の雑多なデータに基づいている一方、LLMが確実に処理できるタスクの長さは7か月ごとに倍増しているか…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/podcast/9b08363cab5ad359"
+  },
+  {
+   "title": "Claude Duetが変えた朝のメール処理と仕事の進め方",
+   "summary": "AndroidとiOS向けに先行プレビュー提供中のClaude Duetは、先回りして朝のブリーフィングやタスク提案を行うAIエージェントである。",
+   "source": "ライフハッカー・ジャパン",
+   "url": "https://www.lifehacker.jp/article/2612-claude-doesnt-wait-for-me-to-ask-questions-anymore/"
+  },
   {
    "title": "第7回 Geminiでつくる自分専属「AI教員」 単元計画から評価基準・アプリまで",
    "summary": "第5・6回では、Geminiを使ってクラス全員で楽しめる「自作学習アプリ」や、一人一人の誤答に寄り添う「個別学習ドリル」の作り方をご紹介しました。しかし、新しい単元に入るたびに毎回ゼロから長いプロンプト（指示文）を入力するのは少し手間がかかります。",
    "source": "教育新聞",
    "url": "https://www.kyobun.co.jp/article/2026122207"
-  },
-  {
-   "title": "富士通、350億パラメータの国産LLMを独自設計で開発 業務適用へ顧客との実証実験を開始",
-   "summary": "生成AIの計算負荷を抑え、企業が自ら管理できるAI環境の構築に向けて、富士通が総パラメータ数350億の国産大規模言語モデル（LLM）を開発した。2026年12月4日に発表した「Fujitsu Kozuchi PHOTON...",
-   "source": "NOVAIST",
-   "url": "https://novaist.jp/articles/fujitsu-photon-language-model/"
-  },
-  {
-   "title": "Anthropic、「AIの研究開発の約半分を人間の監督下にあるエージェントが担う」と発表",
-   "summary": "AnthropicのAI研究開発の約半分は、11月下旬までに自動化レベル4（AL4）に達した。2月時点では1%未満だった。同社が2026年12月21日に公表した内部測定によると、AL4では人間が大まかな目標を示してエージェントを監督し、必要に応じて介入するとともに、その出力を承…",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-r-and-d/"
-  },
-  {
-   "title": "「OpenAI Voyager」と「GPT-Ada」を発表！ CPU設計や開発速度から読む共同研究の最前線",
-   "summary": "OpenAIは、企業や研究機関と共同でAIの新たな用途を探るプログラム「OpenAI Voyager」を発表しました。最初に提供するモデルは「GPT-Ada」です。参加先には新たなAI機能へのアクセスを提供し、課題に応じて共同開発にも取り組",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko501/"
   }
  ]
 }
