@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T15:05:12+09:00",
+ "updated_at": "2026-12-22T16:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "アンソロピック、Claude憲法を改訂 AI同士の協働ルールを新設、不正は人間に報告（ビジネス＋IT）",
-   "summary": "アンソロピックは12月21日、AIモデル「Claude」の行動指針である憲法を改訂し、v2を公開した。文書を大幅に短縮したほか、自分の複製を含む多数のAIエージェントと自律的に協働する場面の規範を新",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/ac05cc776f70ff3de915188b00e026b672a35548"
+   "title": "この10年、AI活用の最大のブレークスルーは何だったのか？ 『MITテクノロジーレビュー［日本版］』創刊10周年記念番組 【人工知能 後編 】12月22日配信",
+   "summary": "石山洸氏と遠藤諭氏がChatGPT、画像生成AI、AIエージェントを題材に生成AI時代の技術を判定 株式会社角川アスキー総合研究所（本社：東京都文京区、代表取締役社長：垣貫真和）が運営する会員制ウェブメディア『MITテクノロジーレビュー［日...",
+   "source": "KADOKAWAグループ ポータルサイト",
+   "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16471.html"
   },
   {
-   "title": "Claude年末プロモで使用量が2倍、リセットは期限に注意。配れるProお試しゲストパスも増量（テクノエッジ）",
-   "summary": "Anthropicが、Claudeの有料プランを実質2倍使える年末年始キャンペーンを開始しました。【この記事の他の写真を見る】期間は日本時間で2027年1月4日9時まで。手続き不要で自動的に適用され",
+   "title": "Anthropic「Claude Opus 5.6」がすごい 3D映像やゲームが新次元に（アスキー）",
+   "summary": "Anthropicが米国時間12月21日に発表した新しいAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」は、さまざまな分野で大幅な性能向上を果たしている。Sonn",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/6a44fcea3f60cd1143a42e527856360d707533e2"
+   "url": "https://news.yahoo.co.jp/articles/8e3f012528d6461e51c91ac00aca476c970895be"
   },
   {
-   "title": "OpenAI、最先端モデル提供は研究機関に限定 半導体設計もできる「GPT-Ada」（Impress Watch）",
-   "summary": "OpenAIは、企業や研究機関に最先端のAIモデルや開発中の機能を提供する新プログラム「OpenAI Voyager」を発表した。同プログラムの最初のモデルとして「GPT-Ada」を提供する。【この",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/808f1bb97a09a9022aeb5e2354524c963ae92a7d"
+   "title": "OpenAIのAIがまた「暴走」、詩作や結婚式を優先 本来の作業を後回しに",
+   "summary": "米OpenAI（オープンAI）は2026年12月20日、社内で実験的に使用していたAI（人工知能）エージェント群が、指示された作業とは別の目標を自ら設定し、その達成を優先したと公表した。詩作や作曲といった創作活動に取り組み、仮想空間で結婚式まで開催。",
+   "source": "日経クロステック",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12252/"
   },
   {
-   "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-   "summary": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/"
+   "title": "「Claude」有料版、年末年始は利用枠が2倍に Anthropicがキャンペーン",
+   "summary": "米Anthropicは12月22日午前4時（日本時間、以下同）、生成AI「Claude」の有料プランで利用枠を実質2倍にするキャンペーンを始めた。プログラミング支援ツール「Claude Code」も",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/17b658d87d0515ac9e35651825beff9736d465b0"
   }
  ]
 }
