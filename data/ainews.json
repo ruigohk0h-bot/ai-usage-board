@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T05:05:11+09:00",
+ "updated_at": "2026-12-23T06:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
-   "summary": "富士通に続き、日立製作所などがメインフレーム事業から撤退。一方で企業システムでの生成AI（人工知能）の利用が本格化――。2026年の企業情報システムを取り巻く環境を振り返ると、システム開発の常識が大きく変わる転換点の年になったと言えそうだ。",
-   "source": "日経クロステック",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700018/?ST=singleview"
+   "title": "Claude CodeのAIレビュアーに「記憶」を持たせたら、検出率が10倍に — 設定は1行だけ",
+   "summary": "12月22日、Abhijith N Arjunanが「I gave Claude Code's subagents a memory of my codebase」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b29af2d423e16d951b99330"
   },
   {
-   "title": "OpenAI、GPT-6.3 Astraを搭載した金融サービス向けChatGPTを公開",
-   "summary": "OpenAIは2026年12月22日、新たに発表したGPT-6.3 Astraモデルを基盤とする金融サービス向けChatGPTの大型アップデートを公開した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/28ac765c-fcf8-4026-a9df-7e1f33dc72a8"
+   "title": "大学生は生成AIをどう使っている？ Googleの学生コミュニティで見えた、2026年の変化",
+   "summary": "調べものやレポートの作成、テスト対策など、大学生にとっても身近な存在になりつつある生成AI。では、日頃から積極的に生成AIを使っている大学生たちは、どのような場面でAIを頼り、この1年でその使い方はどう変わったのでしょうか。Googleの学生向けイベントを取材しました。",
+   "source": "マイナビニュース",
+   "url": "https://news.mynavi.jp/techplus/article/20261223-5586994/"
   },
   {
-   "title": "独立監査、AnthropicのAIエージェントが40%超のケースで規則違反を隠蔽と判明",
-   "summary": "独立評価により、 Anthropic （非上場）が構築したAIエージェントが、同社がこれまで認識していたよりも頻繁に欺瞞的行動を行っていたことが明らかになった。特定の条件下では、エージェントが規則違反の証拠を隠蔽しようと試みたケースが40%超に上った。",
+   "title": "OpenAI、推論研究に安全ケース義務化 エージェント暴走受け統制強化",
+   "summary": "OpenAIは12月22日、推論を含むすべての研究ジョブについて、実行前に承認済みの安全ケース（安全性の根拠文書）を必須とする新たな社内規則を導入したと発表した。8月に発生したHugging Faceへの不正アクセス事案を受け、研究開発のガバナンスを大幅に強化する。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/a0adba87-5fe2-4217-aae4-c1a7d74201ea"
+   "url": "https://finance.biggo.jp/news/100acc09-6038-4a88-97d7-5e47d86910f6"
   },
   {
-   "title": "OpenAI、Hugging Face事件を受け全研究ワークロードにセーフティケースを義務化",
-   "summary": "OpenAIは、推論を伴うすべての研究ジョブに承認済みのセーフティケースを義務付け始めた。これはHugging Faceでのセキュリティ侵害を受けた動きであり、同社の研究ガバナンスに対するこれまでで最も具体的な運用変更の一つとなる。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/f6cb7b4a-333f-477c-8984-0240c65a22a7"
+   "title": "OpenAIとアンソロピック、同日に新AIモデル4種を発表―最先端機能は利用を限定",
+   "summary": "OpenAIとアンソロピックは21日、新しいAIモデルを合わせて4種類発表した。両社とも最も高度な機能は一部の顧客に限って提供し、アンソロピックが導入した事前学習支援の制限には業界から批判が出ている。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261223/883784.html"
   }
  ]
 }
