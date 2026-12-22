@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T07:05:11+09:00",
+ "updated_at": "2026-12-23T08:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "ChatGPT・Claude・Gemini… 1人月約1000円で最新3モデル全部が使える方法とは",
-   "summary": "生成AIの開発競争の軸は、「性能の高さ」から、「安さと軽さ」を競う段階へと移りつつある。ところが、社員に使わせて業績向上や新しいビジネスにつなげようとすると、多くの企業が壁にぶつかる。放っておけば社員が勝手にAIを使い始め、情報漏えいを恐れて規則で縛れば使われなくなる。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/sp/188827"
+   "title": "Google「Geminiエージェント」は何が違う？ Muse、dots、Claude Duetとの比較で見える“プラットフォームの圧倒的優位性”",
+   "summary": "2026年は、Metaの「Muse（ミューズ）」、OpenAIの「dots（ドッツ）」、Anthropicの「Claude Duet（クロード・デュエット）」など、AIエージェントが相次いで登場した。",
+   "source": "リアルサウンド",
+   "url": "https://realsound.jp/tech/2026/12/post-2624754.html"
   },
   {
-   "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー）",
-   "summary": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリ",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/58701ac7-a3d1-44da-89c8-dc2e0668e748"
+   "title": "「人類のかなりの部分を殺害・無力化しない」――Claudeの新憲法、日常の挙動は変えないとAnthropic",
+   "summary": "「人類のかなりの部分を殺したり、力を奪ったりすることに手を貸してはならない」。 AIの行動指針にこう書かれていると知ったら、多くの人はまず身構えるはずです。 Anthropicが2026年12月21日、AIモデル「Cla […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/16778/"
   },
   {
-   "title": "OpenAI、金融向けChatGPTを更新 社内の投資銀行評価でGPT-6.3 Astraが競合上回る ｜FinTech Journal",
-   "summary": "OpenAIは12月22日（米国時間）、金融機関向けの「ChatGPT for Financial Services」を更新したと発表した。新モデル「GPT-6.3 Astra」の金融推論を強化し、企業スクリーナーや金融検索の精度向上、LSEGの市場予想データ、Grata In…",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/fj/189579"
+   "title": "ビットコイン4.8万ドル突破、Claudeの暗号技術研究ノート公開後に買い（NADA NEWS）",
+   "summary": "ビットコイン（BTC）は12月23日午前7時ごろ（日本時間）、CoinMarketCapで約4万8283ドルと、過去24時間で7.42％上昇した。米国時間22日のCoinDesk速報によれば、AI開",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/9de80101abff9b07629a01f1e3c66404d14e10f6"
   },
   {
-   "title": "OpenAIとAnthropicが未公開AIモデルへの独占アクセスを1億ドル規模で売り始めた — 「断れない構造」への懸念とAI業界の寡占リスク",
-   "summary": "12月22日、The Decoderが「OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b29aa95423e16d951b98fee"
+   "title": "首都圏の中学入試実施校、授業での生成AI活用が72％に 4年間で3倍超、校務活用は86.7％〜ONETES調査から",
+   "summary": "ONETES（旧・首都圏模試センター）は12月18日、首都圏で中学入試を実施する学校を対象に2023年から毎年行っている「首都圏の中学入試実施校 生成AI意識調査」の4年分の推移を公表した。 ■授業・校務で […]",
+   "source": "教育家庭新聞社",
+   "url": "https://www.kknews.co.jp/news/20261223o01"
   }
  ]
 }
