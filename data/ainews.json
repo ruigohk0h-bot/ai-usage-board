@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T19:05:14+09:00",
- "stale": true,
+ "updated_at": "2026-12-22T21:05:10+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "新表現の舞台裏 日本画家が「生成AI」で鳴門の渦潮描く【徳島】（2026年12月22日掲載）｜JRT NEWS NNN",
-   "summary": "所狭しと並ぶ電子機器。 このアトリエで創作活動を行っているのは、鳴門市の中学校で美術を教えている反田卓さんです。 反田さんは、県内を代表する日本画家。 県展など数多くのコンクールで受賞歴があり、休みの日にはスケッチブック片手に県内各地を巡っています。",
-   "source": "日テレNEWS NNN",
-   "url": "https://news.ntv.co.jp/n/jrt/category/society/jrdd76dbd458c841f0bf4e842ffe7e71ef"
+   "title": "第7回 Geminiでつくる自分専属「AI教員」 単元計画から評価基準・アプリまで",
+   "summary": "第5・6回では、Geminiを使ってクラス全員で楽しめる「自作学習アプリ」や、一人一人の誤答に寄り添う「個別学習ドリル」の作り方をご紹介しました。しかし、新しい単元に入るたびに毎回ゼロから長いプロンプト（指示文）を入力するのは少し手間がかかります。",
+   "source": "教育新聞",
+   "url": "https://www.kyobun.co.jp/article/2026122207"
   },
   {
-   "title": "H100 SXMによるLLM推論：80GBカード1枚で8Bから70Bまで",
-   "summary": "1台の H100 SXM 80GB は、8B、14B、32BモデルをBF16で単一カード上で、70Bモデルを8ビットで1枚またはBF16で2枚で、405Bモデルを4ビットで4枚に分散して提供します — これらはOrcaComputeの GPUs for LLM inferenc…",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/h100-sxm-for-llm-inference"
+   "title": "富士通、350億パラメータの国産LLMを独自設計で開発 業務適用へ顧客との実証実験を開始",
+   "summary": "生成AIの計算負荷を抑え、企業が自ら管理できるAI環境の構築に向けて、富士通が総パラメータ数350億の国産大規模言語モデル（LLM）を開発した。2026年12月4日に発表した「Fujitsu Kozuchi PHOTON...",
+   "source": "NOVAIST",
+   "url": "https://novaist.jp/articles/fujitsu-photon-language-model/"
   },
   {
-   "title": "「Claude Code」「Codex」の偽スキルが人気1位に Windowsからパスワード盗む",
-   "summary": "AIエージェント向けスキルの大手配布サイト「skills.sh」で、Windowsパソコンからパスワードなどを盗む目的で作られた偽スキルが、直近24時間の人気ランキングで首位に立っていたことが分かっ",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/b5526397363d78b0627eea2771c04e14745780a5"
+   "title": "Anthropic、「AIの研究開発の約半分を人間の監督下にあるエージェントが担う」と発表",
+   "summary": "AnthropicのAI研究開発の約半分は、11月下旬までに自動化レベル4（AL4）に達した。2月時点では1%未満だった。同社が2026年12月21日に公表した内部測定によると、AL4では人間が大まかな目標を示してエージェントを監督し、必要に応じて介入するとともに、その出力を承…",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-r-and-d/"
   },
   {
-   "title": "北九州市で、区役所業務改革に向けた閉域環境生成AI活用実証",
-   "summary": "北九州市戸畑区役所、日立製作所、さくらインターネット、リンクソフトウエアの4者は、区役所の内部事務改革に向け、閉域環境での生成AI活用実証を2026年12月から開始した。 戸畑区役所の庁内イントラネットと国産クラウド […]",
-   "source": "電波タイムズ",
-   "url": "https://www.dempa-times.co.jp/telecommunications/63779/"
+   "title": "「OpenAI Voyager」と「GPT-Ada」を発表！ CPU設計や開発速度から読む共同研究の最前線",
+   "summary": "OpenAIは、企業や研究機関と共同でAIの新たな用途を探るプログラム「OpenAI Voyager」を発表しました。最初に提供するモデルは「GPT-Ada」です。参加先には新たなAI機能へのアクセスを提供し、課題に応じて共同開発にも取り組",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2669ko501/"
   }
  ]
 }
