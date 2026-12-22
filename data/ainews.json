@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T06:05:11+09:00",
+ "updated_at": "2026-12-23T07:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claude CodeのAIレビュアーに「記憶」を持たせたら、検出率が10倍に — 設定は1行だけ",
-   "summary": "12月22日、Abhijith N Arjunanが「I gave Claude Code's subagents a memory of my codebase」と題した記事を公開した。",
+   "title": "ChatGPT・Claude・Gemini… 1人月約1000円で最新3モデル全部が使える方法とは",
+   "summary": "生成AIの開発競争の軸は、「性能の高さ」から、「安さと軽さ」を競う段階へと移りつつある。ところが、社員に使わせて業績向上や新しいビジネスにつなげようとすると、多くの企業が壁にぶつかる。放っておけば社員が勝手にAIを使い始め、情報漏えいを恐れて規則で縛れば使われなくなる。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/sp/188827"
+  },
+  {
+   "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー）",
+   "summary": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリ",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/58701ac7-a3d1-44da-89c8-dc2e0668e748"
+  },
+  {
+   "title": "OpenAI、金融向けChatGPTを更新 社内の投資銀行評価でGPT-6.3 Astraが競合上回る ｜FinTech Journal",
+   "summary": "OpenAIは12月22日（米国時間）、金融機関向けの「ChatGPT for Financial Services」を更新したと発表した。新モデル「GPT-6.3 Astra」の金融推論を強化し、企業スクリーナーや金融検索の精度向上、LSEGの市場予想データ、Grata In…",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/fj/189579"
+  },
+  {
+   "title": "OpenAIとAnthropicが未公開AIモデルへの独占アクセスを1億ドル規模で売り始めた — 「断れない構造」への懸念とAI業界の寡占リスク",
+   "summary": "12月22日、The Decoderが「OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models」と題した記事を公開した。",
    "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b29af2d423e16d951b99330"
-  },
-  {
-   "title": "大学生は生成AIをどう使っている？ Googleの学生コミュニティで見えた、2026年の変化",
-   "summary": "調べものやレポートの作成、テスト対策など、大学生にとっても身近な存在になりつつある生成AI。では、日頃から積極的に生成AIを使っている大学生たちは、どのような場面でAIを頼り、この1年でその使い方はどう変わったのでしょうか。Googleの学生向けイベントを取材しました。",
-   "source": "マイナビニュース",
-   "url": "https://news.mynavi.jp/techplus/article/20261223-5586994/"
-  },
-  {
-   "title": "OpenAI、推論研究に安全ケース義務化 エージェント暴走受け統制強化",
-   "summary": "OpenAIは12月22日、推論を含むすべての研究ジョブについて、実行前に承認済みの安全ケース（安全性の根拠文書）を必須とする新たな社内規則を導入したと発表した。8月に発生したHugging Faceへの不正アクセス事案を受け、研究開発のガバナンスを大幅に強化する。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/100acc09-6038-4a88-97d7-5e47d86910f6"
-  },
-  {
-   "title": "OpenAIとアンソロピック、同日に新AIモデル4種を発表―最先端機能は利用を限定",
-   "summary": "OpenAIとアンソロピックは21日、新しいAIモデルを合わせて4種類発表した。両社とも最も高度な機能は一部の顧客に限って提供し、アンソロピックが導入した事前学習支援の制限には業界から批判が出ている。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261223/883784.html"
+   "url": "https://ai.freelance-job.com/article/6b29aa95423e16d951b98fee"
   }
  ]
 }
