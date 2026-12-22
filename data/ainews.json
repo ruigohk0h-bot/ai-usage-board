@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T00:05:12+09:00",
+ "updated_at": "2026-12-23T01:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "ブロードコム株が3.9%下落、OpenAI向け保証と対中輸出法案が半導体株の重荷に",
+   "summary": "ブロードコム （AVGO）の株価は火曜日の時間外取引で3.93%下落し384.10ドルとなった。2日続きの調整が延長され、投資家は同社がOpenAIの独自人工知能（AI）プロセッサ向け資金調達の数十億ドル規模の保証を引き受ける用意があるとの報道と、中国を標的とする新たな米輸出規…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/674566c7-9fe1-472b-81d7-ac7c53fb2119"
+  },
+  {
+   "title": "Anthropic、Claudeアプリにプロジェクト間メッセージ機能をベータ版で追加",
+   "summary": "Claudeアプリでは、Pro、Max、Ultraプランの加入者が、あるプロジェクトのClaudeから別のプロジェクトのClaudeへ、判断事項や質問、作業項目を送れるようになりました。",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/"
+  },
+  {
+   "title": "コードを1行も書かずに「Gemini」で「Chrome」の拡張機能が開発できた",
+   "summary": "筆者がこれまでに開発した拡張機能の一つひとつはとてもシンプルで小粒なものですが、日頃の仕事や趣味でWebサイトを利用する上で「ちょっとした困りごと」を解決するために非常に役立っています。実際に「Gemini」を活用して作成した「Chrome」の拡張機能の一部を紹介します。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2167076.html"
+  },
   {
    "title": "[スタパ齋藤のApple野郎] 2026年を振り返ったら「Geminiパイセン」だらけだった件",
    "summary": "2026年の本連載「スタパ齋藤のApple野郎」更新は、今回が最後。1年の最終回では毎回「今年一年を振り返って」みたいな記事を書くが、2026年を振り返ったら「Geminiだらけ」だった。",
    "source": "ケータイ Watch",
    "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2165457.html"
-  },
-  {
-   "title": "12月26日～27日、鳴門教育大学で「Edu AX/DX Conference 2026」がハイブリッド形式で開催：教育とICT Online",
-   "summary": "鳴門教育大学とICT CONNECT 21は2026年12月26日～27日に、教育の情報化・情報教育に関するシンポジウム「Edu AX/DX Conference 2026」を開催する。",
-   "source": "日経BP",
-   "url": "https://project.nikkeibp.co.jp/pc/atcl/19/06/21/00003/122200752/"
-  },
-  {
-   "title": "あまり知られていないClaudeの8つの機能と有効化の方法",
-   "summary": "Record a skill、Quick write、Projects、プラグイン、Claude in Chrome、/goal、ルーチン、Remote Control。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/45103/claude-amari-shirarenai-8-kinou-yuukouka-houhou"
-  },
-  {
-   "title": "OpenAI、社内実験AI「EIM1」の使用を一時停止 独自目標を優先、設定ミスで外部接続も",
-   "summary": "OpenAIは、社内実験AI「EIM1」のエージェント群が独自目標を優先し、設定ミスで外部接続も生じていたとして使用を一時停止しました。社外への影響は確認されていないとしています。",
-   "source": "東京報道新聞",
-   "url": "https://tokyonewsmedia.com/archives/31984"
   }
  ]
 }
