@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T13:05:12+09:00",
+ "updated_at": "2026-12-22T14:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAI、企業・研究者向けプログラム「OpenAI Voyager」発表 初回モデル「GPT-Ada」提供へ",
-   "summary": "OpenAIは、企業や研究機関に新開発のAI機能を提供するプログラム「OpenAI Voyager」を発表した。段階的な導入と改善を重ねる方針のもと、パートナーと課題解決や新機能開発に取り組む。",
-   "source": "ケータイ Watch",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2166830.html"
+   "title": "生成AIは「道具」か「相談相手」か◆ 生成AIへの依存傾向を測定する日本語版尺度を開発 ～関西大学総合情報学部・古谷嘉一郎教授らによる国際共同研究",
+   "summary": "関西大学総合情報学部の古谷嘉一郎教授、北海学園大学経営学部の田中勝則教授らは、カタールのハマド・ビン・ハリファ大学および英国のボーンマス大学との国際共同研究により、対話型生成AIへの依存傾向を測定する心理尺度の日本語版を開発しました。",
+   "source": "大学プレスセンター",
+   "url": "https://www.u-presscenter.jp/article/137961"
   },
   {
-   "title": "Claude Opus 5.6 vs Sonnet 5.6：料金、スコア、どちらを選ぶべきか",
-   "summary": "Claude Opus 5.6 対 Sonnet 5.6：$4/$20 対 $2/$10、AA 65 対 59、コーディングと科学のスコア、安全性の違い、そしてどちらを選ぶべきか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-sonnet-5-6"
+   "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
+   "summary": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/"
   },
   {
-   "title": "Claude Opus 5.6の使い方：セットアップ、エフォート、移行",
-   "summary": "Claude Opus 5.6は、長期にわたるエージェント型コーディングやナレッジワーク向けの Anthropic のフロンティアモデルで、2026年12月21日にリリースされました。そのAPIモデルIDは claude-opus-5-6 です。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/how-to-use-claude-opus-5-6"
+   "title": "生成AIを活用したサービスを開発するアル株式会社と世界史データベースを構築する株式会社COTENが資本業務提携を締結",
+   "summary": "資本業務提携情報 目的：株式会社COTENが培ってきた歴史・人文知に関する知見やコンテンツとアル株式会社が有する生成AI・プロダクト開発力を組み合わせ、人文知・Podcast・生成AIの領域における共同の取り組みを通じて、教養を軸としたコンテンツをより幅広い層に届けるとともに、…",
+   "source": "STARTUP LOG",
+   "url": "https://startuplog.com/n/n080c4e8dfd31?gs=01ff6e9a6c7481b458ee665e7df13cba"
   },
   {
-   "title": "Claude Opus 5.6 ベンチマーク：全スコア、エフォート、出典",
-   "summary": "Claude Opus 5.6のベンチマークスコア：Terminal-Bench 73.0%、AA Indexは最大エフォートで65、中程度で59、ベンダー公表値と独立系の数値は分けて記載。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-benchmark"
+   "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を公開 ——Claudeの無料プランではSonnet 5.6がデフォルトに",
+   "summary": "Anthropicは2026年12月21日、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」の提供を開始した。Claudeの無料プランでは、Sonnet 5.6がデフォルトモデルになった。",
+   "source": "gihyo.jp",
+   "url": "https://gihyo.jp/article/2026/12/claude-opus-sonnet-5.6"
   }
  ]
 }
