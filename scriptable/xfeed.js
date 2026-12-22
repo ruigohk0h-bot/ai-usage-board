@@ -1,5 +1,6 @@
 // X ミニフィード (Scriptable)
-// data/xfeed.json を読んで、日本のトレンドと AI の話題を並べるだけ。データの更新は別の担当が行う。
+// data/xfeed.json を読んで、日本のトレンド上位 (最大6件) を並べるだけ。データの更新は別の担当が行う。
+// AI の話題は別ウィジェット (ainews.js) に分けた。
 //
 // 守ること:
 // - Scriptable の API に渡す文字は、必ず str() / addText() を通す (null や数値を渡すと実機で落ちる)
@@ -25,8 +26,9 @@ const AMBER = "#f6a54a";
 const FRAMES = [[320, 141, 311], [360, 155, 345], [375, 148, 324], [390, 158, 354], [414, 169, 379], [430, 170, 382]];
 
 // rows = 最大行数。行が少なく高さに余裕があれば、summary は maxLines 行まで使う
+// 中サイズはトレンド6件を全部出すため、上の余白・順位の幅・行間を詰めている
 const SMALL = { small: true, rows: 3, maxLines: 2, pad: 10, side: 12, head: 11, topic: 12, summary: 9, metric: 8, lead: 18, gap: 5 };
-const MEDIUM = { rows: 5, maxLines: 2, pad: 9, side: 14, head: 11, topic: 11, summary: 9, metric: 9, lead: 20, gap: 7 };
+const MEDIUM = { rows: 6, maxLines: 2, pad: 8, side: 14, head: 11, topic: 11, summary: 9, metric: 9, lead: 18, gap: 6 };
 const MEDIUM_FEW = { rows: 3, maxLines: 2, pad: 11, side: 14, head: 12, topic: 13, summary: 10, metric: 10, lead: 22, gap: 8 };
 const LARGE = { rows: 7, maxLines: 2, pad: 15, side: 16, head: 14, topic: 14, summary: 11, metric: 10, lead: 24, gap: 9 };
 
@@ -104,13 +106,9 @@ function readItems(data) {
     });
 }
 
-// 入りきらないときも、AI 枠が1件は残るように選ぶ。並び順は変えない
+// 先頭から max 件。並び順 (順位) は変えない
 function pickItems(items, max) {
-  if (items.length <= max) return items;
-  const shown = items.slice(0, max);
-  const ai = items.find(function (it) { return it.ai; });
-  if (ai && shown.indexOf(ai) < 0) shown[max - 1] = ai;
-  return shown;
+  return items.slice(0, max);
 }
 
 // ---- 寸法 --------------------------------------------------------------
@@ -231,7 +229,12 @@ function feedWidget(data, family) {
   const stale = data.stale === true;
   const headH = L.pad + L.head * LINE + (stale && L.small ? L.metric * LINE : 0);
   const room = frameHeight(family) - headH - FLEX; // 行に使える高さ
-  const rowHeight = function (lines) { return (L.topic + L.summary * lines) * LINE; };
+  // summary のない行 (トレンド) は1行分だけで数える。数え過ぎると6件が5件に削られる
+  // そのときの行の高さは、左の順位の数字 (topic + 2) で決まる
+  const hasSummary = all.some(function (it) { return it.summary !== ""; });
+  const rowHeight = function (lines) {
+    return (hasSummary ? L.topic + L.summary * lines : L.topic + 2) * LINE;
+  };
 
   const max = Math.max(1, Math.min(L.rows, Math.floor(room / rowHeight(1))));
   const items = pickItems(all, max);
