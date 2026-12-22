@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T11:05:10+09:00",
+ "updated_at": "2026-12-22T12:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
-   "summary": "Anthropicが新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を2026年12月21日に発表しました。コーディングや分析、デザインなどの能力が向上したほ",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/a3240fab-e65b-4bef-aa53-947162330ffe"
+   "title": "チャッピー（ChatGPT）が厳しくなったと感じたら｜断られたか、上限かを見る｜淵之上政俊",
+   "summary": "仮に、同じ日に社員が2人、「チャッピーが厳しくなった」と言ってきたとします。1人は、前は書いてくれた文を断られました。もう1人は、画像を作る途中で、また使える時刻の知らせが出て止まりました。同じ「厳しくなった」でも、断られたのか、...",
+   "source": "mbp-japan.com",
+   "url": "https://mbp-japan.com/miyazaki/maifylab/column/5249710/"
   },
   {
-   "title": "GPT-6.3 Astra 対 Gemini 4 Argon：Argon、Carbonとして回答",
-   "summary": "Gemini 4 Argon へのリクエストは現在 Gemini 4 Carbon にルーティングされます。Argon の直近のスコアは 50.4、Carbon は AA v5.1 で 55、GPT-6.3 Astra は 1 タスクあたり $8.06 で 61 です。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-6-3-vs-gemini-4-argon"
+   "title": "Claude Opus 5.6／Sonnet 5.6発表！3D性能が大幅向上＆「3D Builds」公開",
+   "summary": "2026年12月21日（現地時間）- Anthropicは、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表しました。どちらも画像の理解と空間の把握が向上しており、特にOpus 5.6は、3Dモデル",
+   "source": "CGinterest",
+   "url": "https://cginterest.com/2026/12/22/claude-opus-sonnet-5-6/"
   },
   {
-   "title": "GPT-6.3 Astra vs Claude Fable 5.2：タスクあたり追加の25ドルで何が得られるか",
-   "summary": "Claude Fable 5.2はAA v5.1の全6ドメインでGPT-6.3 Astraを上回るが、1タスクあたり$32.63かかり、$8.06のGPT-6.3 Astraに対して割高だ。その$24.57の追加コストが実際に見合うのはどこか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-6-3-vs-claude-fable-5-2"
+   "title": "仕事の効率が上がるなんてレベルじゃない OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力",
+   "summary": "仕様書を渡すだけでCPUを設計し、映画の映像を見せれば登場人物や世界観を再現した3Dゲームを作れる。OpenAIが12月21日に発表した新しいAIモデル「GPT-Ada」が、信じられないような作業を次々とこなし、コミュニティを驚かせている。",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/463/4463031/?rss"
   },
   {
-   "title": "OpenAI、最先端AI「GPT-Ada」を限定提供 アニメ映画「CRITTERZ」を約2週間でゲーム化",
-   "summary": "OpenAIは、一般公開前のAIモデルを企業や研究機関に先行提供する「Voyager」プログラムを発表した。第1弾AIモデルの「GPT-Ada」は半導体設計やソフトウェア開発で成果を上げ、ゲーム開発では複数のアイデアを数時間でプレイできる形にした。",
-   "source": "マイナビニュース",
-   "url": "https://news.mynavi.jp/article/20261222-5583977/"
+   "title": "年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け（ITmedia NEWS）",
+   "summary": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。2027年1月4日午前9時（日本時間、以下同）まで、5時間および1週間ごとの利用上限に対し、使",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/ddccecd694bf42b81fdf16a7f160fc1aebe2738a"
   }
  ]
 }
