@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T12:05:10+09:00",
+ "updated_at": "2026-12-22T13:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "チャッピー（ChatGPT）が厳しくなったと感じたら｜断られたか、上限かを見る｜淵之上政俊",
-   "summary": "仮に、同じ日に社員が2人、「チャッピーが厳しくなった」と言ってきたとします。1人は、前は書いてくれた文を断られました。もう1人は、画像を作る途中で、また使える時刻の知らせが出て止まりました。同じ「厳しくなった」でも、断られたのか、...",
-   "source": "mbp-japan.com",
-   "url": "https://mbp-japan.com/miyazaki/maifylab/column/5249710/"
+   "title": "OpenAI、企業・研究者向けプログラム「OpenAI Voyager」発表 初回モデル「GPT-Ada」提供へ",
+   "summary": "OpenAIは、企業や研究機関に新開発のAI機能を提供するプログラム「OpenAI Voyager」を発表した。段階的な導入と改善を重ねる方針のもと、パートナーと課題解決や新機能開発に取り組む。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2166830.html"
   },
   {
-   "title": "Claude Opus 5.6／Sonnet 5.6発表！3D性能が大幅向上＆「3D Builds」公開",
-   "summary": "2026年12月21日（現地時間）- Anthropicは、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表しました。どちらも画像の理解と空間の把握が向上しており、特にOpus 5.6は、3Dモデル",
-   "source": "CGinterest",
-   "url": "https://cginterest.com/2026/12/22/claude-opus-sonnet-5-6/"
+   "title": "Claude Opus 5.6 vs Sonnet 5.6：料金、スコア、どちらを選ぶべきか",
+   "summary": "Claude Opus 5.6 対 Sonnet 5.6：$4/$20 対 $2/$10、AA 65 対 59、コーディングと科学のスコア、安全性の違い、そしてどちらを選ぶべきか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-sonnet-5-6"
   },
   {
-   "title": "仕事の効率が上がるなんてレベルじゃない OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力",
-   "summary": "仕様書を渡すだけでCPUを設計し、映画の映像を見せれば登場人物や世界観を再現した3Dゲームを作れる。OpenAIが12月21日に発表した新しいAIモデル「GPT-Ada」が、信じられないような作業を次々とこなし、コミュニティを驚かせている。",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/463/4463031/?rss"
+   "title": "Claude Opus 5.6の使い方：セットアップ、エフォート、移行",
+   "summary": "Claude Opus 5.6は、長期にわたるエージェント型コーディングやナレッジワーク向けの Anthropic のフロンティアモデルで、2026年12月21日にリリースされました。そのAPIモデルIDは claude-opus-5-6 です。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/how-to-use-claude-opus-5-6"
   },
   {
-   "title": "年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け（ITmedia NEWS）",
-   "summary": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。2027年1月4日午前9時（日本時間、以下同）まで、5時間および1週間ごとの利用上限に対し、使",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/ddccecd694bf42b81fdf16a7f160fc1aebe2738a"
+   "title": "Claude Opus 5.6 ベンチマーク：全スコア、エフォート、出典",
+   "summary": "Claude Opus 5.6のベンチマークスコア：Terminal-Bench 73.0%、AA Indexは最大エフォートで65、中程度で59、ベンダー公表値と独立系の数値は分けて記載。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-benchmark"
   }
  ]
 }
