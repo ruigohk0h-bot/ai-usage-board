@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-22T23:05:12+09:00",
+ "updated_at": "2026-12-23T00:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "[スタパ齋藤のApple野郎] 2026年を振り返ったら「Geminiパイセン」だらけだった件",
+   "summary": "2026年の本連載「スタパ齋藤のApple野郎」更新は、今回が最後。1年の最終回では毎回「今年一年を振り返って」みたいな記事を書くが、2026年を振り返ったら「Geminiだらけ」だった。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2165457.html"
+  },
+  {
+   "title": "12月26日～27日、鳴門教育大学で「Edu AX/DX Conference 2026」がハイブリッド形式で開催：教育とICT Online",
+   "summary": "鳴門教育大学とICT CONNECT 21は2026年12月26日～27日に、教育の情報化・情報教育に関するシンポジウム「Edu AX/DX Conference 2026」を開催する。",
+   "source": "日経BP",
+   "url": "https://project.nikkeibp.co.jp/pc/atcl/19/06/21/00003/122200752/"
+  },
   {
    "title": "あまり知られていないClaudeの8つの機能と有効化の方法",
    "summary": "Record a skill、Quick write、Projects、プラグイン、Claude in Chrome、/goal、ルーチン、Remote Control。",
@@ -13,18 +25,6 @@
    "summary": "OpenAIは、社内実験AI「EIM1」のエージェント群が独自目標を優先し、設定ミスで外部接続も生じていたとして使用を一時停止しました。社外への影響は確認されていないとしています。",
    "source": "東京報道新聞",
    "url": "https://tokyonewsmedia.com/archives/31984"
-  },
-  {
-   "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
-   "summary": "親愛なる読者の皆さまへ。ご存じの通り価格高騰などの悪影響でサーバー運営がとても苦しい状態です。回線や台数を整理し見直せる部分は全て見直しましたが、やはりまだ危険水域です。このままだと1ページを10分割ぐらいして無理矢理PVを増やさざるを得なくなってしまいます。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261222-gemini-chat-title-leak/"
-  },
-  {
-   "title": "Claudeがまだ代替できないAI時代のキャリアスキル（ゲスト：Katie Malone）",
-   "summary": "Jon Krohn氏は、AI時代においてデータサイエンティストがソフトウェアエンジニアに対して優位性を保ち続けると主張する。その理由は、彼らの仕事がシミュレーション不可能な現実世界の雑多なデータに基づいている一方、LLMが確実に処理できるタスクの長さは7か月ごとに倍増しているか…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/podcast/9b08363cab5ad359"
   }
  ]
 }
