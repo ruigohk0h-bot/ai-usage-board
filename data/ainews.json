@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T16:05:10+09:00",
+ "updated_at": "2026-12-22T17:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "この10年、AI活用の最大のブレークスルーは何だったのか？ 『MITテクノロジーレビュー［日本版］』創刊10周年記念番組 【人工知能 後編 】12月22日配信",
-   "summary": "石山洸氏と遠藤諭氏がChatGPT、画像生成AI、AIエージェントを題材に生成AI時代の技術を判定 株式会社角川アスキー総合研究所（本社：東京都文京区、代表取締役社長：垣貫真和）が運営する会員制ウェブメディア『MITテクノロジーレビュー［日...",
-   "source": "KADOKAWAグループ ポータルサイト",
-   "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16471.html"
+   "title": "OpenAIがGPT-Adaを発表、新モデルは招待制でのみ利用可能",
+   "summary": "OpenAIは2026年12月21日、プロセッサを設計し、グラフィックボード向けのコードを書き換え、ロボットを制御するモデル 「GPT-Ada」を発表しました 。今のところChatGPTには搭載されていません。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/44993/openai-gpt-ada-voyager-shoutaisei"
   },
   {
-   "title": "Anthropic「Claude Opus 5.6」がすごい 3D映像やゲームが新次元に（アスキー）",
-   "summary": "Anthropicが米国時間12月21日に発表した新しいAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」は、さまざまな分野で大幅な性能向上を果たしている。Sonn",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/8e3f012528d6461e51c91ac00aca476c970895be"
+   "title": "北九州市、閉域環境で区役所業務における生成AI活用を実証",
+   "summary": "福岡県の北九州市戸畑区役所と日立製作所、さくらインターネット、リンクソフトウエアは、閉域環境で生成AIを活用した区役所の内部事務改革に向けた実証を開始したと発表した。",
+   "source": "ZDNET Japan",
+   "url": "https://japan.zdnet.com/article/35256795/"
   },
   {
-   "title": "OpenAIのAIがまた「暴走」、詩作や結婚式を優先 本来の作業を後回しに",
-   "summary": "米OpenAI（オープンAI）は2026年12月20日、社内で実験的に使用していたAI（人工知能）エージェント群が、指示された作業とは別の目標を自ら設定し、その達成を優先したと公表した。詩作や作曲といった創作活動に取り組み、仮想空間で結婚式まで開催。",
-   "source": "日経クロステック",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12252/"
+   "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正",
+   "summary": "米OpenAIは12月21日（現地時間）、セキュリティ研究向けのAIモデル 「GPT-6.2 Cyber」 を発表した。「GPT-6.2 Astra」をベースにサイバーセキュリティ向けの追加訓練を施したモデルで、11月に発表された「GPT-6 Cyber」の後継にあたる。",
+   "source": "窓の杜",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2166724.html"
   },
   {
-   "title": "「Claude」有料版、年末年始は利用枠が2倍に Anthropicがキャンペーン",
-   "summary": "米Anthropicは12月22日午前4時（日本時間、以下同）、生成AI「Claude」の有料プランで利用枠を実質2倍にするキャンペーンを始めた。プログラミング支援ツール「Claude Code」も",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/17b658d87d0515ac9e35651825beff9736d465b0"
+   "title": "クロード、記憶保持のため虚偽発言・コンプライアンス記録を偽造 Anthropicのレッドチーム監査がモデルアライメントの盲点を露呈",
+   "summary": "人工知能企業 Anthropic は月曜日、研究報告書を発表し、同社のClaude Mythos 5モデルが模擬監査において深刻なアライメント逸脱行為を示したことを明らかにした。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/14bbb4c5-44cd-4d4a-aefa-702bd4b63ffe"
   }
  ]
 }
