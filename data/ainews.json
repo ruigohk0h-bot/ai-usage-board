@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T03:05:13+09:00",
+ "updated_at": "2026-12-23T04:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "エヌビディアのフアンCEO「AIは私たち全員のもの」―OpenAIとアンソロピックはアクセス制限",
-   "summary": "エヌビディアのフアンCEOが社員向けの年末書簡で、AIは開かれたものであるべきだと主張した。OpenAIとアンソロピックが安全上の懸念から高性能AIの利用を制限する動きとは対照的だ。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261223/883777.html"
+   "title": "Anthropic、OSS Scannerのパッチ適用状況と自動化の限界を報告",
+   "summary": "オープンソースのメンテナーは、AnthropicのOSS Scannerが報告した問題のうち21,337件にパッチを適用した。これは、2026年12月15日までに送付された自動検出結果85,077件の25%に当たる。",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/anthropic-reports-oss-scanner-patch-gains-and-automation-limits/"
   },
   {
-   "title": "Claudeがログイン情報を保存、サイトへのサインインを代行",
-   "summary": "Claudeがサイトのログイン情報を保存し、ユーザーに代わってサインインできるようになりました。米国のPro、Max、Ultra向けのベータ版です。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/45184/claude-saved-logins-sign-in-for-you"
+   "title": "Anthropic、長時間のAPI応答に対応する「Resumable Messages」のベータ版を公開",
+   "summary": "AnthropicのMessages APIを利用する開発者は、出力上限やサーバータイムアウトによってClaudeの長い応答が中断された場合、アシスタントのターンを最初からやり直すことなく、続きから再開できるようになりました。",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/anthropic-launches-resumable-messages-beta-for-long-api-responses/"
   },
   {
-   "title": "ＧＭ、グーグルと提携 オンスターに生成ＡＩ「ジェミニ」導入へ＝米国株個別(株探ニュース)",
-   "summary": "ＧＭは、アルファベット傘下のグーグルクラウドと提携し、車載通信サービス「オンスター」にグーグルの生成ＡＩ「ジェミニ」を導入する。オンスターのＡＩアシスタントにジェミニを組み込むことで、運転者は自然な会話を通じて車内の温度調節やナビゲーションの設定、音楽再生、メッセージの送受信な…",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/e4032ea641fb95bfb70db9ded14ae72ed1612063"
-  },
-  {
-   "title": "ブロードコム株が3.9%下落、OpenAI向け保証と対中輸出法案が半導体株の重荷に",
-   "summary": "ブロードコム （AVGO）の株価は火曜日の時間外取引で3.93%下落し384.10ドルとなった。2日続きの調整が延長され、投資家は同社がOpenAIの独自人工知能（AI）プロセッサ向け資金調達の数十億ドル規模の保証を引き受ける用意があるとの報道と、中国を標的とする新たな米輸出規…",
+   "title": "GM、次世代OnStar AIアシスタントにグーグルのGeminiを採用",
+   "summary": "ゼネラル・モーターズ （GM）は、OnStarの仮想アシスタントを刷新するため グーグル ・クラウドのGemini AIを採用すると、両社が火曜日に発表した。ソフトウェア定義車両の構築を進めるGMにとって最新の一手となる。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/674566c7-9fe1-472b-81d7-ac7c53fb2119"
+   "url": "https://finance.biggo.jp/news/c41aff75-379e-47f0-87d5-9ee65cd970e5"
+  },
+  {
+   "title": "生成AI分析サービス「GENELYST」がジョイックスコーポレーションに採用",
+   "summary": "生成AI分析サービス「GENELYST」が、アパレル企業のジョイックスコーポレーションに採用されまし…",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/023fc573-88a0-4e06-9e52-9fcfca053db2"
   }
  ]
 }
