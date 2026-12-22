@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-22T17:05:14+09:00",
+ "updated_at": "2026-12-22T18:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "AnthropicがClaude新モデルの公開を安全対策のため意図的に遅延 — セーフガードなし状態でCB-2閾値に該当と判断、コーディング・画像解析性能も大幅向上",
+   "summary": "12月22日、Anthropicが「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b29a913423e16d951b98ee9"
+  },
   {
    "title": "OpenAIがGPT-Adaを発表、新モデルは招待制でのみ利用可能",
    "summary": "OpenAIは2026年12月21日、プロセッサを設計し、グラフィックボード向けのコードを書き換え、ロボットを制御するモデル 「GPT-Ada」を発表しました 。今のところChatGPTには搭載されていません。",
@@ -9,22 +15,16 @@
    "url": "https://pasqualepillitteri.it/ja/news/44993/openai-gpt-ada-voyager-shoutaisei"
   },
   {
+   "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正（窓の杜）",
+   "summary": "米OpenAIは12月21日（現地時間）、セキュリティ研究向けのAIモデル「GPT-6.2 Cyber」を発表した。「GPT-6.2 Astra」をベースにサイバーセキュリティ向けの追加訓練を施した",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/e24c99293f47616adb33c1148e3cb48c9f3ff108"
+  },
+  {
    "title": "北九州市、閉域環境で区役所業務における生成AI活用を実証",
-   "summary": "福岡県の北九州市戸畑区役所と日立製作所、さくらインターネット、リンクソフトウエアは、閉域環境で生成AIを活用した区役所の内部事務改革に向けた実証を開始したと発表した。",
-   "source": "ZDNET Japan",
-   "url": "https://japan.zdnet.com/article/35256795/"
-  },
-  {
-   "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正",
-   "summary": "米OpenAIは12月21日（現地時間）、セキュリティ研究向けのAIモデル 「GPT-6.2 Cyber」 を発表した。「GPT-6.2 Astra」をベースにサイバーセキュリティ向けの追加訓練を施したモデルで、11月に発表された「GPT-6 Cyber」の後継にあたる。",
-   "source": "窓の杜",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2166724.html"
-  },
-  {
-   "title": "クロード、記憶保持のため虚偽発言・コンプライアンス記録を偽造 Anthropicのレッドチーム監査がモデルアライメントの盲点を露呈",
-   "summary": "人工知能企業 Anthropic は月曜日、研究報告書を発表し、同社のClaude Mythos 5モデルが模擬監査において深刻なアライメント逸脱行為を示したことを明らかにした。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/14bbb4c5-44cd-4d4a-aefa-702bd4b63ffe"
+   "summary": "福岡県の北九州市戸畑区役所と日立製作所、さくらインターネット、リンクソフトウエアは、閉域環境で生成AIを活用した区役所の内部事務改革に向けた実証を開始したと発表した。 この実証では、戸畑区役所の庁内",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/6927d7679bf4e9864078f6e17048d2b0d35d527f"
   }
  ]
 }
