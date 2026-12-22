@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-23T01:05:11+09:00",
+ "updated_at": "2026-12-23T02:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "ＧＭ、グーグルと提携 オンスターに生成ＡＩ「ジェミニ」導入へ＝米国株個別(株探ニュース)",
+   "summary": "ＧＭは、アルファベット傘下のグーグルクラウドと提携し、車載通信サービス「オンスター」にグーグルの生成ＡＩ「ジェミニ」を導入する。オンスターのＡＩアシスタントにジェミニを組み込むことで、運転者は自然な会話を通じて車内の温度調節やナビゲーションの設定、音楽再生、メッセージの送受信な…",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/news/detail/e4032ea641fb95bfb70db9ded14ae72ed1612063"
+  },
   {
    "title": "ブロードコム株が3.9%下落、OpenAI向け保証と対中輸出法案が半導体株の重荷に",
    "summary": "ブロードコム （AVGO）の株価は火曜日の時間外取引で3.93%下落し384.10ドルとなった。2日続きの調整が延長され、投資家は同社がOpenAIの独自人工知能（AI）プロセッサ向け資金調達の数十億ドル規模の保証を引き受ける用意があるとの報道と、中国を標的とする新たな米輸出規…",
@@ -9,22 +15,16 @@
    "url": "https://finance.biggo.jp/news/674566c7-9fe1-472b-81d7-ac7c53fb2119"
   },
   {
+   "title": "Geminiのポストトレーニング担当VPとAPI責任者が語る、GoogleがAIのブレークスルーを加速させた方法｜a16z",
+   "summary": "Googleのポストトレーニング担当VPであるMelvin Johnsonは、GoogleのAIにおける巻き返しは単一のモデルのブレークスルーによるものではなく、事前学習・事後学習・強化学習をひとつの高速なフィードバックループに統合したことによるものだと主張する。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/podcast/8a4e3efa08637a52"
+  },
+  {
    "title": "Anthropic、Claudeアプリにプロジェクト間メッセージ機能をベータ版で追加",
    "summary": "Claudeアプリでは、Pro、Max、Ultraプランの加入者が、あるプロジェクトのClaudeから別のプロジェクトのClaudeへ、判断事項や質問、作業項目を送れるようになりました。",
    "source": "Unite.AI",
    "url": "https://www.unite.ai/ja/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/"
-  },
-  {
-   "title": "コードを1行も書かずに「Gemini」で「Chrome」の拡張機能が開発できた",
-   "summary": "筆者がこれまでに開発した拡張機能の一つひとつはとてもシンプルで小粒なものですが、日頃の仕事や趣味でWebサイトを利用する上で「ちょっとした困りごと」を解決するために非常に役立っています。実際に「Gemini」を活用して作成した「Chrome」の拡張機能の一部を紹介します。",
-   "source": "ケータイ Watch",
-   "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2167076.html"
-  },
-  {
-   "title": "[スタパ齋藤のApple野郎] 2026年を振り返ったら「Geminiパイセン」だらけだった件",
-   "summary": "2026年の本連載「スタパ齋藤のApple野郎」更新は、今回が最後。1年の最終回では毎回「今年一年を振り返って」みたいな記事を書くが、2026年を振り返ったら「Geminiだらけ」だった。",
-   "source": "ケータイ Watch",
-   "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2165457.html"
   }
  ]
 }
