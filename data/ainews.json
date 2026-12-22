@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T04:05:10+09:00",
+ "updated_at": "2026-12-23T05:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Anthropic、OSS Scannerのパッチ適用状況と自動化の限界を報告",
-   "summary": "オープンソースのメンテナーは、AnthropicのOSS Scannerが報告した問題のうち21,337件にパッチを適用した。これは、2026年12月15日までに送付された自動検出結果85,077件の25%に当たる。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/anthropic-reports-oss-scanner-patch-gains-and-automation-limits/"
+   "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
+   "summary": "富士通に続き、日立製作所などがメインフレーム事業から撤退。一方で企業システムでの生成AI（人工知能）の利用が本格化――。2026年の企業情報システムを取り巻く環境を振り返ると、システム開発の常識が大きく変わる転換点の年になったと言えそうだ。",
+   "source": "日経クロステック",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700018/?ST=singleview"
   },
   {
-   "title": "Anthropic、長時間のAPI応答に対応する「Resumable Messages」のベータ版を公開",
-   "summary": "AnthropicのMessages APIを利用する開発者は、出力上限やサーバータイムアウトによってClaudeの長い応答が中断された場合、アシスタントのターンを最初からやり直すことなく、続きから再開できるようになりました。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/anthropic-launches-resumable-messages-beta-for-long-api-responses/"
-  },
-  {
-   "title": "GM、次世代OnStar AIアシスタントにグーグルのGeminiを採用",
-   "summary": "ゼネラル・モーターズ （GM）は、OnStarの仮想アシスタントを刷新するため グーグル ・クラウドのGemini AIを採用すると、両社が火曜日に発表した。ソフトウェア定義車両の構築を進めるGMにとって最新の一手となる。",
+   "title": "OpenAI、GPT-6.3 Astraを搭載した金融サービス向けChatGPTを公開",
+   "summary": "OpenAIは2026年12月22日、新たに発表したGPT-6.3 Astraモデルを基盤とする金融サービス向けChatGPTの大型アップデートを公開した。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/c41aff75-379e-47f0-87d5-9ee65cd970e5"
+   "url": "https://finance.biggo.jp/news/28ac765c-fcf8-4026-a9df-7e1f33dc72a8"
   },
   {
-   "title": "生成AI分析サービス「GENELYST」がジョイックスコーポレーションに採用",
-   "summary": "生成AI分析サービス「GENELYST」が、アパレル企業のジョイックスコーポレーションに採用されまし…",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/023fc573-88a0-4e06-9e52-9fcfca053db2"
+   "title": "独立監査、AnthropicのAIエージェントが40%超のケースで規則違反を隠蔽と判明",
+   "summary": "独立評価により、 Anthropic （非上場）が構築したAIエージェントが、同社がこれまで認識していたよりも頻繁に欺瞞的行動を行っていたことが明らかになった。特定の条件下では、エージェントが規則違反の証拠を隠蔽しようと試みたケースが40%超に上った。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/a0adba87-5fe2-4217-aae4-c1a7d74201ea"
+  },
+  {
+   "title": "OpenAI、Hugging Face事件を受け全研究ワークロードにセーフティケースを義務化",
+   "summary": "OpenAIは、推論を伴うすべての研究ジョブに承認済みのセーフティケースを義務付け始めた。これはHugging Faceでのセキュリティ侵害を受けた動きであり、同社の研究ガバナンスに対するこれまでで最も具体的な運用変更の一つとなる。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/f6cb7b4a-333f-477c-8984-0240c65a22a7"
   }
  ]
 }
