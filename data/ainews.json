@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T12:05:10+09:00",
+ "updated_at": "2026-12-23T13:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "米「クーリエ」が初の労働協約締結 生成AI利用開示とAIだけを理由とする解雇禁止を明記",
-   "summary": "・米ニュースメディア「COURIER」とWGA Eastが初の労働協約を批准し、66人を対象に2026年11月30日から2030年3月31日まで適用 ・生成AIの利用開示義務とAIだけを理由とする解雇禁止を明記し、四半期ごとの労使合同委員会も新設 ・2027年1月から5%の賃上…",
-   "source": "media-innovation.jp",
-   "url": "https://media-innovation.jp/article/2026/12/23/144275.html"
+   "title": "「Claude Opus 5.6」「Sonnet 5.6」が登場！ 3D制作対応と価格据え置きが変える開発現場",
+   "summary": "Anthropicは、コーディングや分析、設計に対応するAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表しました。両モデルの価格は、それぞれ従来モデルと同じです。Opus 5.6は視覚認識や空間把握",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2669ko206/"
   },
   {
-   "title": "OpenAIの財務悪化が深刻化 — 損失45億ドル・収益目標20%未達でIPO前に貸し手が返済条件を厳格化",
-   "summary": "12月22日、Futurismが「OpenAI's Lenders Are Asking Tough Questions as Its Financial Situation Deteriorates」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2afbe2f2b4affbc2f58378"
+   "title": "Yahoo!ショッピング、生成AIを活用し、2026年のお買い物を振り返る 「Yahoo!ショッピング お買い物ハイライト」を期間限定で提供開始｜LINEヤフー株式会社",
+   "summary": "LINEヤフー株式会社（以下、LINEヤフー）が運営する「Yahoo!ショッピング」は、生成AIを活用し、ユーザーが2026年のお買い物を振り返ることができる機能「Yahoo!ショッピング お買い物ハイライト」（以下、本機能）を、本日提供開始しました。",
+   "source": "LY Corporation",
+   "url": "https://www.lycorp.co.jp/ja/news/release/021090/"
   },
   {
-   "title": "【Reライフ白書】生成AI、50歳以上の7割に利用経験 便利さに期待も信頼性に不安",
-   "summary": "朝日新聞Reライフプロジェクトが読者会議メンバーを対象に実施した「スマホやAI、どう使ってる？ Reライフ デジタル活用アンケート2026」（有効回答2,480人）では、50歳以上の回答者2,308人の70.0％が生成AIを使った経験があると答えました。",
-   "source": "朝日新聞",
-   "url": "https://www.asahi.com/relife/article/17139504"
+   "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
+   "summary": "AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/"
   },
   {
-   "title": "アンソロピックがClaudeを囲い込む理由、300兆円規模の時価総額を左右する技術的優位",
-   "summary": "米AI開発企業アンソロピックのIPO（新規株式公開）目論見書を読んだ人なら、米国時間2026年12月19日から20日にかけて起きたClaudeの研究利用制限をめぐる騒動は予見できたはずだ。アンソロピ",
+   "title": "2027年は「諦めていたことが可能」に OpenAI Japan長﨑代表が語る日本のAIの現在地とその先（Forbes JAPAN）",
+   "summary": "生成AIサービスの「ChatGPT」が登場してから4年。米OpenAIは、AIと人間の関係を大きく変えながら、世界のテクノロジー産業を牽引する企業へと成長した。2026年はAIが人間の指示を受けて自",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/05c8c2e292a27975e2f8db9d5a612c4c4518e5d5"
+   "url": "https://news.yahoo.co.jp/articles/7edbd7b67e0d9ee0b615c2daaf56ca94c26471ac"
   }
  ]
 }
