@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T18:05:12+09:00",
+ "updated_at": "2026-12-23T19:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AIを開発した企業だけが賢くなる？ Claudeの研究制限に潜む「知の独占」リスク",
-   "summary": "AnthropicはClaudeの新モデルで、暗号や生物学など一部の研究に利用制限を設けた。悪用を防ぐための措置が、一般の研究者とAI企業の間に格差を生み、「知」を生み出す力の集中を招く恐れはないか。",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/463/4463601/"
+   "title": "技術的特異点はすでに始まったとの見方 Anthropic共同創業者がAIの数学研究への貢献に言及",
+   "summary": "Anthropic共同創業者のジャック・クラーク氏は、2026年12月15日（現地時間）にロンドンで開かれた同社の会議で、技術的特異点は2026年夏に始まったとの見方を示した。YourStoryによると、同氏は数学などの...",
+   "source": "NOVAIST",
+   "url": "https://novaist.jp/articles/anthropic-ai-singularity/"
   },
   {
-   "title": "AIの利用上限を明示せよ。Googleの生成AI利用制限を巡り、イタリア当局が調査（アスキー）",
-   "summary": "Googleは今年、プロンプトの回数に基づく利用制限から、消費する計算リソースの量に基づく利用制限への移行を発表しているが、利用上限に関する説明が不十分である可能性や、利用上限の算定方法を一方的に変更したことなどが問題視された。",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/1df5f8397e02e5b65307a6251051fc1a156f086a"
+   "title": "Claude Sonnet 5.6の使い方：セットアップ、エフォート、フォールバック",
+   "summary": "Claude Sonnet 5.6の使い方：モデルID、100万トークンのコンテキスト、エフォートレベル、Sonnet 5.5からの9つの破壊的変更、拒否とフォールバック、さらにコストの例まで。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/how-to-use-claude-sonnet-5-6"
   },
   {
-   "title": "AnthropicのAI研究開発、業務の半数で「人間はマネージャー、AIが実行」に — コード変更のほぼ全量をエージェントが書く現実をデータで示す",
-   "summary": "12月21日、Anthropicが「How AI is changing AI research」と題した記事を公開した。AIが自社のAI研究開発プロセスをどのように変えているかについて、具体的な計測データとともに詳しく紹介している。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2afaa2f2b4affbc2f582e8"
+   "title": "Claude Sonnet 5.6のベンチマーク：AAで59、Terminalで67.9%",
+   "summary": "Claude Sonnet 5.6のベンチマークスコア：AA Indexは最大エフォートで59、デフォルトのmediumで49、Terminal-Benchは67.9%。ベンダー公表値と独立系の数値は分けて記載。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-sonnet-5-6-benchmark"
   },
   {
-   "title": "アンソロピック上場後、OpenAIの流通市場で需要が急減 売り注文が買い注文の30倍に",
-   "summary": "かつてOpenAI株を追い求めていた投資家たちが、今や一斉に出口へと向かっている。非上場企業の取引を追跡するプラットフォーム、Caplightのデータによると、競合の アンソロピック が ナスダック に上場して以降、ChatGPTを開発するOpenAIの私募流通市場では、売り注…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/b6f3e023-e7ae-4410-b0a3-8ba94b721208"
+   "title": "Claude Sonnet 5.6 レビュー：$2/$10、AA 59、21ポイント上昇",
+   "summary": "Claude Sonnet 5.6 レビュー：100万トークンあたり$2/$10、AA Indexは最大設定で59、新デフォルトで49、9つの破壊的変更、そして誰が乗り換えるべきか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-sonnet-5-6-review"
   }
  ]
 }
