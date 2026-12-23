@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T09:05:11+09:00",
+ "updated_at": "2026-12-23T10:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "GeminiはなぜライバルAIに遅れをとったのか — Googleが語る「後期トレーニングの品質設計」という地味で本質的な戦い",
-   "summary": "12月23日、Googleが「How we got Gemini back to the frontier」と題した記事を公開した。一時期ライバルモデルに水をあけられたGeminiが、後期トレーニング（post-training）の抜本的な見直しによってフロンティアレベルに回復…",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2afacef2b4affbc2f5830a"
+   "title": "日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
+   "summary": "概要イメージ図 北九州市戸畑区役所（以下、戸畑区役所）、株式会社日立製作所（以下、日立）、さくらインターネット株式会社、リンクソフトウエア株式会社の4者は22日、生成AIを活用した区役所の内部事務改革に向けた実証を12月に開始したと発表した。",
+   "source": "クラウド Watch",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2166955.html"
   },
   {
-   "title": "OpenAIが映像も同時に処理する音声モデル「GPT-Live-1.2」発表、カメラ映像と画面共有の全二重ビデオに対応",
-   "summary": "OpenAIは、音声の入出力と映像の入力を同時に処理する音声モデル「GPT-Live-1.2」を発表しました。ChatGPTの音声会話でカメラ映像やスマートフォンの画面を共有でき、有料プランの標準モデルになります。APIでも提供します。",
-   "source": "Brand New Creativity",
-   "url": "https://branc.jp/article/2026/12/23/3415.html"
+   "title": "「調べる・理解する・出力する」をAIでスムーズに！「サテライトAI」の「レポートボード」＆「ディープリサーチボード」",
+   "summary": "日常業務で繰り返されるWeb検索や社内情報の確認。さらに、専門資料の読み込みや情報収集・分析、レポート作成には多くの時間と労力がかかる。こうした作業を生成AIで効率化するのが、サテライトオフィスの「サテライトAI・AIボード」だ。",
+   "source": "マイナビニュース",
+   "url": "https://news.mynavi.jp/techplus/kikaku/sateraito_AI_guide-4/"
   },
   {
-   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-   "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9～11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も…",
-   "source": "ITmedia",
-   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/"
+   "title": "OpenAI、推論を伴う研究ジョブすべてにセーフティケースを義務化 承認なしは実行不可",
+   "summary": "OpenAIは12月22日、研究で推論を伴うジョブすべてに、承認済みの「セーフティケース」を義務づけたと発表した。Control Roomが自動で強制し、新規ケースの審査には数週間かかることもある。大規模なエージェント実験は一時停止した。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189583"
   },
   {
-   "title": "AnthropicがClaude Opus 5.6とSonnet 5.6をリリース、最上位モデルにだけAIプレトレーニング支援をブロックする制限を新設 — MuskやHugging Face CEOらが即座に批判",
-   "summary": "12月21日、CNBCが「Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2afadaf2b4affbc2f5830e"
+   "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を京都府福知山市で実施",
+   "summary": "Polimillは22日日、京都府福知山市の職員を対象に、自治体向け生成AI「QommonsAI（コモンズAI）」の活用研修（中級編）を実施したと発表した。 本研修には現地で12名 […]",
+   "source": "ICT教育ニュース",
+   "url": "https://ict-enews.net/2026/12/23polimill-4/"
   }
  ]
 }
