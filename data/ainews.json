@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-23T23:05:11+09:00",
+ "updated_at": "2026-12-24T00:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "グーグル、AIエージェントの操作をリアルタイムで監視 「Gemini」アプリなどに導入",
+   "summary": "グーグル（Google）は、AIエージェントによる操作を実行前に検査し、不正な操作を防ぐセキュリティ機能の初期評価結果を公式ブログで紹介した。生成AIサービス「Gemini」アプリなどへの段階的な導入を開始している。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167359.html"
+  },
+  {
+   "title": "Google Gemini完全ガイド、モデル・料金プラン・アプリの使い方",
+   "summary": "GeminiはGoogleのAIアシスタントで、2026年12月現在、Googleアカウントがあればウェブ、Android、iPhone、Windows、Macで無料で使えます。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/45686/google-gemini-kanzen-guide"
+  },
   {
    "title": "英FTの今年の人物にAnthropic創業の兄妹",
    "summary": "人工知能（AI）企業Anthropicの創業者の兄妹が、英フィナンシャル・タイムズ（FT）の「今年の人物」に選ばれた。米時事週刊誌タイムが10日、ダリオ・アモデイ最高経営責任者（CEO）1人を選んだのに対し、FTは妹のダニエラ・アモデイ社長も合わせて選出した。",
@@ -13,18 +25,6 @@
    "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
    "source": "Publickey",
    "url": "https://www.publickey1.jp/blog/26/ai3040.html"
-  },
-  {
-   "title": "OpenAI月額最大500ドルの「Skydive」に無料オープンソース代替「Dive Makeup」登場",
-   "summary": "OpenAIがChatGPTに搭載したリアルタイム音声・映像ベースの画面操作機能「Skydive」に対し、無料のオープンソース代替「Dive Makeup」が登場した。開発者のAlan…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/40fd2fab-1743-4b57-8a90-acb25b86f319"
-  },
-  {
-   "title": "2026年の技術業界10大ニュース 〜 人工知能から史上最大のIPO、システム障害、フアン騒動まで",
-   "summary": "テックリパブリック誌は先日、2026年の10大技術業界ニュースをまとめた。下記の記述順番は重大さの順位を示すものではない。",
-   "source": "U.S. FrontLine",
-   "url": "https://usfl.com/news/140377"
   }
  ]
 }
