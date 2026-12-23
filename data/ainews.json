@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T17:05:14+09:00",
+ "updated_at": "2026-12-23T18:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "内田洋行、1月に仙台と京都で教育ICTイベントを開催 生成AI活用や校務DXの先進事例を紹介",
-   "summary": "株式会社内田洋行は2027年1月、教育委員会・学校関係者を対象とした2つの無料イベントを仙台と京都で開催する。学校現場の校務DX推進や生成AIの適切な利活用、GIGAスクール構想のさらなる進展に向け",
-   "source": "日本教育新聞電子版 NIKKYOWEB",
-   "url": "https://www.kyoiku-press.com/post-319880/"
+   "title": "AIを開発した企業だけが賢くなる？ Claudeの研究制限に潜む「知の独占」リスク",
+   "summary": "AnthropicはClaudeの新モデルで、暗号や生物学など一部の研究に利用制限を設けた。悪用を防ぐための措置が、一般の研究者とAI企業の間に格差を生み、「知」を生み出す力の集中を招く恐れはないか。",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/463/4463601/"
   },
   {
-   "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
-   "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/"
-  },
-  {
-   "title": "OpenAIのGPT-Adaが物理学の研究を支援―素粒子の格子理論とM理論のプレプリント2本",
-   "summary": "OpenAIは2026年12月21日、開発中のAIモデル「GPT-Ada」が作成を支援した物理学のプレプリント2本を紹介した。1本は、空間を格子に置き換えて素粒子の時間変化を計算するための定式化を提案し、もう1本は、11次元のM理論から加速膨張する宇宙のモデルを組み立てた。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261223/884015.html"
-  },
-  {
-   "title": "「VIVANT」で動画生成AI「Veo」活用 グーグルが国内事例を紹介（ケータイ Watch）",
-   "summary": "グーグル（Google）は23日、日本国内の映像制作やゲーム、芸術分野における生成AIの活用事例を公式ブログで公開した。あわせて、クリエイターの権利保護に向けた取り組みも紹介した。 TBSでは、ドラ",
+   "title": "AIの利用上限を明示せよ。Googleの生成AI利用制限を巡り、イタリア当局が調査（アスキー）",
+   "summary": "Googleは今年、プロンプトの回数に基づく利用制限から、消費する計算リソースの量に基づく利用制限への移行を発表しているが、利用上限に関する説明が不十分である可能性や、利用上限の算定方法を一方的に変更したことなどが問題視された。",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/207eb97c5ca1d85350043d3e0d6e46f4eb3c9226"
+   "url": "https://news.yahoo.co.jp/articles/1df5f8397e02e5b65307a6251051fc1a156f086a"
+  },
+  {
+   "title": "AnthropicのAI研究開発、業務の半数で「人間はマネージャー、AIが実行」に — コード変更のほぼ全量をエージェントが書く現実をデータで示す",
+   "summary": "12月21日、Anthropicが「How AI is changing AI research」と題した記事を公開した。AIが自社のAI研究開発プロセスをどのように変えているかについて、具体的な計測データとともに詳しく紹介している。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2afaa2f2b4affbc2f582e8"
+  },
+  {
+   "title": "アンソロピック上場後、OpenAIの流通市場で需要が急減 売り注文が買い注文の30倍に",
+   "summary": "かつてOpenAI株を追い求めていた投資家たちが、今や一斉に出口へと向かっている。非上場企業の取引を追跡するプラットフォーム、Caplightのデータによると、競合の アンソロピック が ナスダック に上場して以降、ChatGPTを開発するOpenAIの私募流通市場では、売り注…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/b6f3e023-e7ae-4410-b0a3-8ba94b721208"
   }
  ]
 }
