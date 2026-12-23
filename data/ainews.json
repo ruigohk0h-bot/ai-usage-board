@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-24T02:05:14+09:00",
+ "updated_at": "2026-12-24T03:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "Gemini 4 Neon 2がリーク、Vertex AIの割り当てにモデルIDが出現",
+   "summary": "識別子 gemini-4-neon-2-qcd が、Google CloudのAI基盤Vertex AIの割り当て（クォータ）一覧に現れた。だがGoogleはNeon 2を未発表だ。 Stats Wire によると、この行は12月18日から存在する。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/45780/gemini-4-neon-2-riku-vertex-ai"
+  },
   {
    "title": "アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始",
    "summary": "アマゾン の音声アシスタントはホリデーシーズンに本格的に注力しており、生成AIを搭載した新型の「アレクサ」が日本の家庭にも届き始めた。家族が1台のデバイスでクリスマスツリーの照明、夕食のタイマー、音楽、さらにはサンタの移動ルートまで調整できるようになる。",
@@ -19,12 +25,6 @@
    "summary": "アンソロピックは12月21日、対話型AI「Claude」で3Dオブジェクトを設計できる新機能「Claude 3D Builds」のベータ提供を始めた。作りたいものを言葉で説明すると3Dモデルを作り、物理シミュレーションと強度試験を経て、3Dプリント用のファイルを出力できる。",
    "source": "ビジネス+IT",
    "url": "https://www.sbbit.jp/article/cont1/189613"
-  },
-  {
-   "title": "Anthropic向けNscaleデータセンター、強風で鉄骨構造物の一部が崩落",
-   "summary": "英国のNscaleが米ウェストバージニア州で建設中のAnthropic向けキャンパスMonarch Compute Campusで、12月初旬に強風のため建設途中の鉄骨構造物が倒壊した。負傷者はなく、敷地の他の部分に影響は確認されていない。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/45728/anthropic-data-center-hit-as-wind-topples-nscale-steel-ja"
   }
  ]
 }
