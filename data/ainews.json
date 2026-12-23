@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T16:05:11+09:00",
+ "updated_at": "2026-12-23T17:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
-   "summary": "AIの進化によってソフトウェアの開発速度が飛躍的に向上しています。AnthropicのAIコーディングツール「Claude Code」の生みの親であるボリス・チェルニー氏は2026年12月21日に公開したブログ記事で、ソフトウェアを開発する速度が開発計画を立てる速度を上回る「ソ…",
+   "title": "内田洋行、1月に仙台と京都で教育ICTイベントを開催 生成AI活用や校務DXの先進事例を紹介",
+   "summary": "株式会社内田洋行は2027年1月、教育委員会・学校関係者を対象とした2つの無料イベントを仙台と京都で開催する。学校現場の校務DX推進や生成AIの適切な利活用、GIGAスクール構想のさらなる進展に向け",
+   "source": "日本教育新聞電子版 NIKKYOWEB",
+   "url": "https://www.kyoiku-press.com/post-319880/"
+  },
+  {
+   "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+   "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。",
    "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261223-software-singularity/"
+   "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/"
   },
   {
-   "title": "Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に",
-   "summary": "米グーグルの「Google Search Console」から、AIと外部サービスをつなぐ共通規格「MCP」を通じて検索実績を取得できることが分かった。CNET Japan編集部が12月23日、グーグルのMCPサーバーに接続して確認した。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35256859/"
+   "title": "OpenAIのGPT-Adaが物理学の研究を支援―素粒子の格子理論とM理論のプレプリント2本",
+   "summary": "OpenAIは2026年12月21日、開発中のAIモデル「GPT-Ada」が作成を支援した物理学のプレプリント2本を紹介した。1本は、空間を格子に置き換えて素粒子の時間変化を計算するための定式化を提案し、もう1本は、11次元のM理論から加速膨張する宇宙のモデルを組み立てた。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261223/884015.html"
   },
   {
-   "title": "オープンAI、金融機関向けChatGPTの分析・検索を強化。GPT-6.3 Astra活用で",
-   "summary": "金融文書を横断した分析や注記の検索を改善 米オープンAI（OpenAI）が、AIモデル「GPT-6.3 Astra」を活用することで、金融機関向けサービス「ChatGPT for Financial Services」の金融分析や検索の性能を強化したと12月22日に発表した。",
-   "source": "あたらしい経済",
-   "url": "https://www.neweconomy.jp/posts/636608"
-  },
-  {
-   "title": "プレスリリース：AI映像制作プラットフォーム「Newtake」、Metaの画像生成AI「Muse Image 2」と動画生成AI「Muse Video 2」を新たに搭載（PR TIMES）",
-   "summary": "画像生成から動画生成、映像編集までを一つのプラットフォームで。複数のAIモデルを組み合わせ、クリエイターの表現の幅を広げる Resonate AI株式会社（所在地：東京都台東区）は、プロフェッショナルな映像制作を支援するAI映像制作プラットフォーム「Newtake（ニューテイク…",
-   "source": "毎日新聞",
-   "url": "https://mainichi.jp/articles/20261223/pr2/00m/020/607000c"
+   "title": "「VIVANT」で動画生成AI「Veo」活用 グーグルが国内事例を紹介（ケータイ Watch）",
+   "summary": "グーグル（Google）は23日、日本国内の映像制作やゲーム、芸術分野における生成AIの活用事例を公式ブログで公開した。あわせて、クリエイターの権利保護に向けた取り組みも紹介した。 TBSでは、ドラ",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/207eb97c5ca1d85350043d3e0d6e46f4eb3c9226"
   }
  ]
 }
