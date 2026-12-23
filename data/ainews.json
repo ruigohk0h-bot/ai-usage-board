@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-24T01:05:16+09:00",
+ "updated_at": "2026-12-24T02:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始",
+   "summary": "アマゾン の音声アシスタントはホリデーシーズンに本格的に注力しており、生成AIを搭載した新型の「アレクサ」が日本の家庭にも届き始めた。家族が1台のデバイスでクリスマスツリーの照明、夕食のタイマー、音楽、さらにはサンタの移動ルートまで調整できるようになる。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/cadb676f-a51d-44c9-8ebc-0e473bb8bbe9"
+  },
+  {
+   "title": "米国株、寄り付きで主要3指数がそろって上昇 Anthropicは9%超反発、レアアース株が一斉高、半導体株は軟調",
+   "summary": "北京時間12月23日の米国株市場は寄り付きで主要3指数がそろって上昇し、S&P500種指数は0.34%高、ダウ平均は0.38%高、ナスダック総合指数は0.47%高となった。Anth…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/01292670-004e-47d7-b6f9-ea797e00a545"
+  },
   {
    "title": "アンソロピック、Claudeに3D設計機能 会話で作り、試験を経て印刷用ファイルを出力",
    "summary": "アンソロピックは12月21日、対話型AI「Claude」で3Dオブジェクトを設計できる新機能「Claude 3D Builds」のベータ提供を始めた。作りたいものを言葉で説明すると3Dモデルを作り、物理シミュレーションと強度試験を経て、3Dプリント用のファイルを出力できる。",
@@ -13,18 +25,6 @@
    "summary": "英国のNscaleが米ウェストバージニア州で建設中のAnthropic向けキャンパスMonarch Compute Campusで、12月初旬に強風のため建設途中の鉄骨構造物が倒壊した。負傷者はなく、敷地の他の部分に影響は確認されていない。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/45728/anthropic-data-center-hit-as-wind-topples-nscale-steel-ja"
-  },
-  {
-   "title": "グーグル、AIエージェントの操作をリアルタイムで監視 「Gemini」アプリなどに導入",
-   "summary": "グーグル（Google）は、AIエージェントによる操作を実行前に検査し、不正な操作を防ぐセキュリティ機能の初期評価結果を公式ブログで紹介した。生成AIサービス「Gemini」アプリなどへの段階的な導入を開始している。",
-   "source": "ケータイ Watch",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167359.html"
-  },
-  {
-   "title": "Google Gemini完全ガイド、モデル・料金プラン・アプリの使い方",
-   "summary": "GeminiはGoogleのAIアシスタントで、2026年12月現在、Googleアカウントがあればウェブ、Android、iPhone、Windows、Macで無料で使えます。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/45686/google-gemini-kanzen-guide"
   }
  ]
 }
