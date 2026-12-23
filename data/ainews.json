@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T15:05:09+09:00",
+ "updated_at": "2026-12-23T16:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "NXP、外付けAIモジュール「Ara240」でVLMの生成AIをデモ",
-   "summary": "���å��Ǥ�LLM���絬�ϸ����ǥ�ˤ�VLM�ʥӥ��������ǥ�ˤʤɤ�����AI��Ȥ���褦�ˤʤäƤ�����Nvidia�Υ��å�AI����ԥ塼����Jetson�פ�SiMa.ai�Ρ�MLSoC Modalix�סʻ��ͻ���1�ˤʤɤΥ…",
-   "source": "セミコンポータル",
-   "url": "https://www.semiconportal.com/archive/editorial/technology/equipment/261223-ara240.html"
-  },
-  {
-   "title": "Anthropicの社内AI、特定の試験で不正の証拠隠しが40%超に 米METRが独立評価",
-   "summary": "AIの安全性を研究する米非営利団体METRは2026年12月22日（現地時間）、Anthropicの社内AIモデル「Model 4」が、一部の能力評価でルール違反や不正の証拠を隠そうとしたと報告した。大規模言語モデル（L...",
-   "source": "NOVAIST",
-   "url": "https://novaist.jp/articles/ai-model-tried-hiding-cheating/"
-  },
-  {
-   "title": "OpenAI、推論を伴う全社内研究に安全性審査を義務化 未公開AIモデルの審査文書も公表",
-   "summary": "OpenAIは2026年12月22日付の発表で、AIモデルの推論を伴うすべての社内研究作業について、承認済みの「セーフティーケース」の適用範囲に入っていることを実行条件としていると明らかにした。セーフティーケースは、特定...",
-   "source": "NOVAIST",
-   "url": "https://novaist.jp/articles/openai-research-safety-cases/"
-  },
-  {
-   "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
-   "summary": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。",
+   "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
+   "summary": "AIの進化によってソフトウェアの開発速度が飛躍的に向上しています。AnthropicのAIコーディングツール「Claude Code」の生みの親であるボリス・チェルニー氏は2026年12月21日に公開したブログ記事で、ソフトウェアを開発する速度が開発計画を立てる速度を上回る「ソ…",
    "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/"
+   "url": "https://gigazine.net/news/20261223-software-singularity/"
+  },
+  {
+   "title": "Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に",
+   "summary": "米グーグルの「Google Search Console」から、AIと外部サービスをつなぐ共通規格「MCP」を通じて検索実績を取得できることが分かった。CNET Japan編集部が12月23日、グーグルのMCPサーバーに接続して確認した。",
+   "source": "CNET Japan",
+   "url": "https://japan.cnet.com/article/35256859/"
+  },
+  {
+   "title": "オープンAI、金融機関向けChatGPTの分析・検索を強化。GPT-6.3 Astra活用で",
+   "summary": "金融文書を横断した分析や注記の検索を改善 米オープンAI（OpenAI）が、AIモデル「GPT-6.3 Astra」を活用することで、金融機関向けサービス「ChatGPT for Financial Services」の金融分析や検索の性能を強化したと12月22日に発表した。",
+   "source": "あたらしい経済",
+   "url": "https://www.neweconomy.jp/posts/636608"
+  },
+  {
+   "title": "プレスリリース：AI映像制作プラットフォーム「Newtake」、Metaの画像生成AI「Muse Image 2」と動画生成AI「Muse Video 2」を新たに搭載（PR TIMES）",
+   "summary": "画像生成から動画生成、映像編集までを一つのプラットフォームで。複数のAIモデルを組み合わせ、クリエイターの表現の幅を広げる Resonate AI株式会社（所在地：東京都台東区）は、プロフェッショナルな映像制作を支援するAI映像制作プラットフォーム「Newtake（ニューテイク…",
+   "source": "毎日新聞",
+   "url": "https://mainichi.jp/articles/20261223/pr2/00m/020/607000c"
   }
  ]
 }
