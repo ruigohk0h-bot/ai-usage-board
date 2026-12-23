@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T05:05:12+09:00",
+ "updated_at": "2026-12-24T06:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "創業30年の軌跡を生成AIで映像化、記録と記憶がブランドフィルムを公開",
-   "summary": "ブランドフィルム「物語のはじまり～The Origin Story」が、12月23日に公開されました…",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/4535e091-60d2-41db-a6b7-637128d68065"
+   "title": "2027年、リテールメディアはどう変わる？ 生成AI時代の4つの変化",
+   "summary": "本連載ではこれまで、リテールメディアについて事例を交えながら、その活用方法や可能性などを解説してきた。2026年は生成AIの急速な進化と普及により、リテールメデ _ 2027年、リテールメディアはどう変わる？",
+   "source": "ダイヤモンド・チェーンストアオンライン",
+   "url": "https://diamond-rm.net/management/567552/"
   },
   {
-   "title": "Gemini 4 Neon 2がリーク、Vertex AIの割り当てにモデルIDが出現",
-   "summary": "識別子 gemini-4-neon-2-qcd が、Google CloudのAI基盤Vertex AIの割り当て（クォータ）一覧に現れた。だがGoogleはNeon 2を未発表だ。 Stats Wire によると、この行は12月18日から存在する。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/45780/gemini-4-neon-2-riku-vertex-ai"
+   "title": "Claude Code、Codexに入れたそのスキルは本物か 人気1位が“偽物”だった：不正プログラムを実行",
+   "summary": "Claude Codeなどに対応する人気首位のAIスキルが、実は認証情報を盗む偽物だった。検査をすり抜けた例もあり、自動削除もされない脅威から開発端末を守るため、情シスが急ぎ確認すべき見分け方と対処法に迫る。",
+   "source": "TechTargetジャパン",
+   "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004338/"
   },
   {
-   "title": "アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始",
-   "summary": "アマゾン の音声アシスタントはホリデーシーズンに本格的に注力しており、生成AIを搭載した新型の「アレクサ」が日本の家庭にも届き始めた。家族が1台のデバイスでクリスマスツリーの照明、夕食のタイマー、音楽、さらにはサンタの移動ルートまで調整できるようになる。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/cadb676f-a51d-44c9-8ebc-0e473bb8bbe9"
+   "title": "「AIは制御しにくくなっている」のに新モデル続々 企業がAIに渡してはいけない権限とは：AIの暴走リスクに企業はどう備えるか",
+   "summary": "AI開発の速さに安全対策が追い付いていない――。こうした懸念から、2026年12月にGoogleの研究者やエンジニアが相次いで職を辞した。一方、新モデルの投入は続いている。業界が抱えるジレンマと、企業がAIの制御を保つための対策を探る。",
+   "source": "TechTargetジャパン",
+   "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004350/"
   },
   {
-   "title": "米国株、寄り付きで主要3指数がそろって上昇 Anthropicは9%超反発、レアアース株が一斉高、半導体株は軟調",
-   "summary": "北京時間12月23日の米国株式市場は寄り付きで主要3指数がそろって上昇し、S&P500指数は0.34%高、ダウ平均は0.38%高、ナスダック総合指数は0.47%高となった。Anth…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/01292670-004e-47d7-b6f9-ea797e00a545"
+   "title": "FastMetal、Google社「Gemini Helium」と動画生成AI「Seedance 2.6」を提供開始",
+   "summary": "少ない出力で答える高速モデルと、音声付き動画の生成モデルを円建て・前払いで 株式会社国際調達情報（本社：東京都千代田区、代表取締役：ダーシャン・ナドー、以下「当社」）は、当社が運営するAIゲートウェイ「FastMetal（ファストメタル）」において、Google社が開発した大規…",
+   "source": "Infoseek",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000035_000190886/"
   }
  ]
 }
