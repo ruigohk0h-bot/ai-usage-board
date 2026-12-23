@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T08:05:12+09:00",
+ "updated_at": "2026-12-23T09:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Google「Geminiエージェント」は何が違う？ Muse、dots、Claude Duetとの比較で見える“プラットフォームの圧倒的優位性”",
-   "summary": "2026年は、Metaの「Muse（ミューズ）」、OpenAIの「dots（ドッツ）」、Anthropicの「Claude Duet（クロード・デュエット）」など、AIエージェントが相次いで登場した。",
-   "source": "リアルサウンド",
-   "url": "https://realsound.jp/tech/2026/12/post-2624754.html"
+   "title": "GeminiはなぜライバルAIに遅れをとったのか — Googleが語る「後期トレーニングの品質設計」という地味で本質的な戦い",
+   "summary": "12月23日、Googleが「How we got Gemini back to the frontier」と題した記事を公開した。一時期ライバルモデルに水をあけられたGeminiが、後期トレーニング（post-training）の抜本的な見直しによってフロンティアレベルに回復…",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2afacef2b4affbc2f5830a"
   },
   {
-   "title": "「人類のかなりの部分を殺害・無力化しない」――Claudeの新憲法、日常の挙動は変えないとAnthropic",
-   "summary": "「人類のかなりの部分を殺したり、力を奪ったりすることに手を貸してはならない」。 AIの行動指針にこう書かれていると知ったら、多くの人はまず身構えるはずです。 Anthropicが2026年12月21日、AIモデル「Cla […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/16778/"
+   "title": "OpenAIが映像も同時に処理する音声モデル「GPT-Live-1.2」発表、カメラ映像と画面共有の全二重ビデオに対応",
+   "summary": "OpenAIは、音声の入出力と映像の入力を同時に処理する音声モデル「GPT-Live-1.2」を発表しました。ChatGPTの音声会話でカメラ映像やスマートフォンの画面を共有でき、有料プランの標準モデルになります。APIでも提供します。",
+   "source": "Brand New Creativity",
+   "url": "https://branc.jp/article/2026/12/23/3415.html"
   },
   {
-   "title": "ビットコイン4.8万ドル突破、Claudeの暗号技術研究ノート公開後に買い（NADA NEWS）",
-   "summary": "ビットコイン（BTC）は12月23日午前7時ごろ（日本時間）、CoinMarketCapで約4万8283ドルと、過去24時間で7.42％上昇した。米国時間22日のCoinDesk速報によれば、AI開",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/9de80101abff9b07629a01f1e3c66404d14e10f6"
+   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+   "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9～11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も…",
+   "source": "ITmedia",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/"
   },
   {
-   "title": "首都圏の中学入試実施校、授業での生成AI活用が72％に 4年間で3倍超、校務活用は86.7％〜ONETES調査から",
-   "summary": "ONETES（旧・首都圏模試センター）は12月18日、首都圏で中学入試を実施する学校を対象に2023年から毎年行っている「首都圏の中学入試実施校 生成AI意識調査」の4年分の推移を公表した。 ■授業・校務で […]",
-   "source": "教育家庭新聞社",
-   "url": "https://www.kknews.co.jp/news/20261223o01"
+   "title": "AnthropicがClaude Opus 5.6とSonnet 5.6をリリース、最上位モデルにだけAIプレトレーニング支援をブロックする制限を新設 — MuskやHugging Face CEOらが即座に批判",
+   "summary": "12月21日、CNBCが「Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2afadaf2b4affbc2f5830e"
   }
  ]
 }
