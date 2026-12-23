@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-23T20:05:12+09:00",
+ "updated_at": "2026-12-23T21:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "マイクロソフト、OpenAIの「GPT-6.3 Astra」を一般提供 大型の「GPT-Ada」は限定公開",
+   "summary": "マイクロソフトは12月21日（米国時間）、AI開発基盤「Microsoft Foundry」でOpenAIの「GPT-6.3 Astra」を一般提供（GA）にしたと発表した。あわせて、より大型の「GPT-Ada」を一部の顧客向けにプライベートプレビューで提供し始めた。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189609"
+  },
   {
    "title": "Claude Sonnet 5.6とOpus 5.6がGitLab Duo Agent Platform に登場",
    "summary": "日常のコーディングにはSonnet 5.6、複数ファイルにまたがる複雑な作業にはOpus 5.6。タスクに合わせて最適なモデルを選べます。",
@@ -9,22 +15,16 @@
    "url": "https://about.gitlab.com/ja-jp/blog/claude-opus-and-sonnet-5-6-on-gitlab/"
   },
   {
+   "title": "AIクリエイター認定機構、生成AI利用確認書とチェックシート公開",
+   "summary": "一般社団法人AIクリエイター認定機構は2026年12月22日、生成AIを活用したコンテンツ制作における発注者とAIクリエイター間のトラブル防止を目的とした「生成AI利用に関する確認書（ひな形）」と「生成AI利用確認チェックシート」を無料公開した。",
+   "source": "PRONEWS",
+   "url": "https://jp.pronews.com/news/202612231908811166.html"
+  },
+  {
    "title": "Claude Opus 5.6 vs MiMo-V2.6-Pro 比較：ベンチマーク・料金・速度（2026年12月）",
-   "summary": "Claude Opus 5.6 と MiMo-V2.6-Pro を徹底比較。 入力 100 万トークンあたり $4.00 対 $0.43。 コンテキスト 1M 対 1M。 p50 レイテンシ 3500ms 対 4142ms。",
+   "summary": "Claude Opus 5.6 と MiMo-V2.6-Pro を徹底比較。 入力 100 万トークンあたり $4.00 対 $0.43。 コンテキスト 1M 対 1M。 p50 レイテンシ 3285ms 対 4142ms。",
    "source": "OrcaRouter",
    "url": "https://www.orcarouter.ai/ja/compare/claude-opus-5.6-vs-mimo-v2.6-pro"
-  },
-  {
-   "title": "技術的特異点はすでに始まったとの見方 Anthropic共同創業者がAIの数学研究への貢献に言及",
-   "summary": "Anthropic共同創業者のジャック・クラーク氏は、2026年12月15日（現地時間）にロンドンで開かれた同社の会議で、技術的特異点は2026年夏に始まったとの見方を示した。YourStoryによると、同氏は数学などの...",
-   "source": "NOVAIST",
-   "url": "https://novaist.jp/articles/anthropic-ai-singularity/"
-  },
-  {
-   "title": "Claude Sonnet 5.6の使い方：セットアップ、エフォート、フォールバック",
-   "summary": "Claude Sonnet 5.6の使い方：モデルID、100万トークンのコンテキスト、エフォートレベル、Sonnet 5.5からの9つの破壊的変更、拒否とフォールバック、さらにコストの例まで。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/how-to-use-claude-sonnet-5-6"
   }
  ]
 }
