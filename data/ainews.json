@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-24T03:05:12+09:00",
+ "updated_at": "2026-12-24T04:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "創業30年の軌跡を生成AIで映像化、記録と記憶がブランドフィルムを公開",
+   "summary": "ブランドフィルム「物語のはじまり～The Origin Story」が、12月23日に公開されました…",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/4535e091-60d2-41db-a6b7-637128d68065"
+  },
   {
    "title": "Gemini 4 Neon 2がリーク、Vertex AIの割り当てにモデルIDが出現",
    "summary": "識別子 gemini-4-neon-2-qcd が、Google CloudのAI基盤Vertex AIの割り当て（クォータ）一覧に現れた。だがGoogleはNeon 2を未発表だ。 Stats Wire によると、この行は12月18日から存在する。",
@@ -19,12 +25,6 @@
    "summary": "北京時間12月23日の米国株市場は寄り付きで主要3指数がそろって上昇し、S&P500種指数は0.34%高、ダウ平均は0.38%高、ナスダック総合指数は0.47%高となった。Anth…",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/01292670-004e-47d7-b6f9-ea797e00a545"
-  },
-  {
-   "title": "アンソロピック、Claudeに3D設計機能 会話で作り、試験を経て印刷用ファイルを出力",
-   "summary": "アンソロピックは12月21日、対話型AI「Claude」で3Dオブジェクトを設計できる新機能「Claude 3D Builds」のベータ提供を始めた。作りたいものを言葉で説明すると3Dモデルを作り、物理シミュレーションと強度試験を経て、3Dプリント用のファイルを出力できる。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189613"
   }
  ]
 }
