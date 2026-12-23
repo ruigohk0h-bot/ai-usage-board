@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T21:05:11+09:00",
- "stale": true,
+ "updated_at": "2026-12-23T23:05:11+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "マイクロソフト、OpenAIの「GPT-6.3 Astra」を一般提供 大型の「GPT-Ada」は限定公開",
-   "summary": "マイクロソフトは12月21日（米国時間）、AI開発基盤「Microsoft Foundry」でOpenAIの「GPT-6.3 Astra」を一般提供（GA）にしたと発表した。あわせて、より大型の「GPT-Ada」を一部の顧客向けにプライベートプレビューで提供し始めた。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189609"
+   "title": "英FTの今年の人物にAnthropic創業の兄妹",
+   "summary": "人工知能（AI）企業Anthropicの創業者の兄妹が、英フィナンシャル・タイムズ（FT）の「今年の人物」に選ばれた。米時事週刊誌タイムが10日、ダリオ・アモデイ最高経営責任者（CEO）1人を選んだのに対し、FTは妹のダニエラ・アモデイ社長も合わせて選出した。",
+   "source": "Chosunbiz",
+   "url": "https://biz.chosun.com/jp/jp-international/2026/12/23/JCJ7RAX44JBYJO7IVY62OWINYY/"
   },
   {
-   "title": "Claude Sonnet 5.6とOpus 5.6がGitLab Duo Agent Platform に登場",
-   "summary": "日常のコーディングにはSonnet 5.6、複数ファイルにまたがる複雑な作業にはOpus 5.6。タスクに合わせて最適なモデルを選べます。",
-   "source": "GitLab",
-   "url": "https://about.gitlab.com/ja-jp/blog/claude-opus-and-sonnet-5-6-on-gitlab/"
+   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+   "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
+   "source": "Publickey",
+   "url": "https://www.publickey1.jp/blog/26/ai3040.html"
   },
   {
-   "title": "AIクリエイター認定機構、生成AI利用確認書とチェックシート公開",
-   "summary": "一般社団法人AIクリエイター認定機構は2026年12月22日、生成AIを活用したコンテンツ制作における発注者とAIクリエイター間のトラブル防止を目的とした「生成AI利用に関する確認書（ひな形）」と「生成AI利用確認チェックシート」を無料公開した。",
-   "source": "PRONEWS",
-   "url": "https://jp.pronews.com/news/202612231908811166.html"
+   "title": "OpenAI月額最大500ドルの「Skydive」に無料オープンソース代替「Dive Makeup」登場",
+   "summary": "OpenAIがChatGPTに搭載したリアルタイム音声・映像ベースの画面操作機能「Skydive」に対し、無料のオープンソース代替「Dive Makeup」が登場した。開発者のAlan…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/40fd2fab-1743-4b57-8a90-acb25b86f319"
   },
   {
-   "title": "Claude Opus 5.6 vs MiMo-V2.6-Pro 比較：ベンチマーク・料金・速度（2026年12月）",
-   "summary": "Claude Opus 5.6 と MiMo-V2.6-Pro を徹底比較。 入力 100 万トークンあたり $4.00 対 $0.43。 コンテキスト 1M 対 1M。 p50 レイテンシ 3285ms 対 4142ms。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/compare/claude-opus-5.6-vs-mimo-v2.6-pro"
+   "title": "2026年の技術業界10大ニュース 〜 人工知能から史上最大のIPO、システム障害、フアン騒動まで",
+   "summary": "テックリパブリック誌は先日、2026年の10大技術業界ニュースをまとめた。下記の記述順番は重大さの順位を示すものではない。",
+   "source": "U.S. FrontLine",
+   "url": "https://usfl.com/news/140377"
   }
  ]
 }
