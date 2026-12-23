@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T13:05:11+09:00",
+ "updated_at": "2026-12-23T14:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「Claude Opus 5.6」「Sonnet 5.6」が登場！ 3D制作対応と価格据え置きが変える開発現場",
-   "summary": "Anthropicは、コーディングや分析、設計に対応するAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表しました。両モデルの価格は、それぞれ従来モデルと同じです。Opus 5.6は視覚認識や空間把握",
+   "title": "Gemini Heliumで定型業務もバグ修正もサクッと完了！現場の「ちょっとお願い」を速く回す新モデル活用術",
+   "summary": "Googleは2026年12月18日、高頻度の業務処理や複数の作業を並行して進める用途に向けたAIモデル「Gemini Helium」を発表しました。Gemini Hydrogenと比べ、応答にかかる時間と費用を抑えながら性能を高めたとして",
    "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko206/"
+   "url": "https://dxmagazine.jp/news/2669ko135-2/"
   },
   {
-   "title": "Yahoo!ショッピング、生成AIを活用し、2026年のお買い物を振り返る 「Yahoo!ショッピング お買い物ハイライト」を期間限定で提供開始｜LINEヤフー株式会社",
-   "summary": "LINEヤフー株式会社（以下、LINEヤフー）が運営する「Yahoo!ショッピング」は、生成AIを活用し、ユーザーが2026年のお買い物を振り返ることができる機能「Yahoo!ショッピング お買い物ハイライト」（以下、本機能）を、本日提供開始しました。",
-   "source": "LY Corporation",
-   "url": "https://www.lycorp.co.jp/ja/news/release/021090/"
+   "title": "ChatGPT広告は本当に効く？ ダウ・ジョーンズが語る手応えと効果測定の壁",
+   "summary": "ダウ・ジョーンズは検索流入の減少を受け、OpenAIのChatGPT広告を試験的に実施している。長期的な購読者獲得に向けCPOやCPA、LTVをもとに成果を検証する一方、効果測定やデータの質などの課題も残る。",
+   "source": "DIGIDAY［日本版］",
+   "url": "https://digiday.jp/publishers/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/"
   },
   {
-   "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
-   "summary": "AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/"
+   "title": "広島県内の事業者、生成AI活用3割へ上昇 セキュリティー対策は半数止まり",
+   "summary": "広島県内で業務に生成AI（人工知能）を活用している事業者の割合が33・1%に上ることが、県の2026年度の実態調査で分かった。前年度より9・3ポイント増えた。デジタル化が進む一方、半数の事業者が情報 ...",
+   "source": "47NEWS",
+   "url": "https://www.47news.jp/15421496.html"
   },
   {
-   "title": "2027年は「諦めていたことが可能」に OpenAI Japan長﨑代表が語る日本のAIの現在地とその先（Forbes JAPAN）",
-   "summary": "生成AIサービスの「ChatGPT」が登場してから4年。米OpenAIは、AIと人間の関係を大きく変えながら、世界のテクノロジー産業を牽引する企業へと成長した。2026年はAIが人間の指示を受けて自",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/7edbd7b67e0d9ee0b615c2daaf56ca94c26471ac"
+   "title": "Claude Duetが変えた朝のメール処理と仕事の進め方",
+   "summary": "AndroidとiOS向けに先行プレビュー提供中のClaude Duetは、先回りして朝のブリーフィングやタスク提案を行うAIエージェントである。",
+   "source": "ライフハッカー・ジャパン",
+   "url": "https://www.lifehacker.jp/article/2612-claude-doesnt-wait-for-me-to-ask-questions-anymore/"
   }
  ]
 }
