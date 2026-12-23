@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T07:05:11+09:00",
+ "updated_at": "2026-12-24T08:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAI、新プログラムで未公開の「GPT-Ada」を限定提供 チップ設計はClaudeの2倍超",
-   "summary": "OpenAIは12月21日、企業や研究機関向けの新プログラム「OpenAI Voyager」を発表した。第1弾として未公開のモデル「GPT-Ada」を一部のパートナーに限定提供する。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189621"
+   "title": "冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供｜株式会社インソース",
+   "summary": "株式会社インソース（2026年12月24日）／冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供／ ～半日研修を中心に、12月24日から26日程を特別価格で開催 「AI活用を１億人に」を掲げる、株式会社インソース（駿河台本社：東京都千代田区、代表取締役…",
+   "source": "www.innovations-i.com",
+   "url": "https://www.innovations-i.com/release/2687694.html"
   },
   {
-   "title": "Anthropic、AIが構築した量子トポロジーのLeanライブラリを公開",
-   "summary": "Anthropicと量子トポロジー研究者のDavid Jordanは2026年12月23日、量子トポロジーのためのLean 4公開ライブラリを公開した。ClaudeエージェントがLeanコードを作成し、数学者が検証して再利用できる形式的な定義と、機械検証済みの証明を生成した。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/anthropic-releases-ai-built-quantum-topology-library-in-lean/"
+   "title": "【2026年専門家コラムまとめ/前編】AIに選ばれる商品、動画で広がる販路、生成AIが変えるEC業務",
+   "summary": "商品選びにおける生成AIの活用、動画やライブ配信を通じた販売チャネルの拡大、生成AIによるデータ分析やサイト制作。2026年は、こうした取り組みを支える環境が整い、消費者の購買行動から事業者の販売戦略、EC運営のあり方まで、さまざまな変化が見られた１年でした。",
+   "source": "コマースピック",
+   "url": "https://www.commercepick.com/archives/109977"
   },
   {
-   "title": "生成ＡＩを使って災害現場対応 神奈川県横須賀市が実証実験で手応え",
-   "summary": "２０２３年に全国の自治体で初めて対話型の生成ＡＩ（人工知能）を全庁導入した神奈川県横須賀市は、災害対応の現場でも活用に向けた準備を進めている。司令塔となる災害対策本部の職員が、被災現場からの報告や要請を庁内の各部署に振り分ける際に生成ＡＩの提案を参考にする仕組みだ。",
-   "source": "読売新聞",
-   "url": "https://www.yomiuri.co.jp/bosai-nippon/biz-article/20894"
+   "title": "Anthropicの社内AIの監視、模擬攻撃861回のうち事前に止めたのは15％",
+   "summary": "METRがAnthropic社内のAI監視を外部から調べました。模擬の攻撃861回のうち実行前に止まったのは15％、人間に示されたのは2％。数字の条件、Anthropic側の見方、能力向上研究を14日間待たせた試行の結果まで整理します。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/123886/"
   },
   {
-   "title": "2027年、リテールメディアはどう変わる？ 生成AI時代の4つの変化",
-   "summary": "本連載ではこれまで、リテールメディアについて事例を交えながら、その活用方法や可能性などを解説してきた... （DCSオンライン）（チバテレ+プラス）",
-   "source": "千葉テレビ放送株式会社",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122352129"
+   "title": "OpenAI、未発表モデル「GPT-Ada」を早期パートナーに公開 フレーム単位で編集可能なアニメーションツールを披露",
+   "summary": "OpenAIは、未発表モデル「GPT-Ada」を少数の企業・研究機関に早期提供しており、同社はそのアクセスを活用して、単にレンダリングするだけでなく、アーティストが編集できるアニメーション世界をモデルがいかに構築できるかを示している。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/fb2e4f6f-e731-43e4-b260-5d7247b2762b"
   }
  ]
 }
