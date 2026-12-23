@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-23T14:05:12+09:00",
+ "updated_at": "2026-12-23T15:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Gemini Heliumで定型業務もバグ修正もサクッと完了！現場の「ちょっとお願い」を速く回す新モデル活用術",
-   "summary": "Googleは2026年12月18日、高頻度の業務処理や複数の作業を並行して進める用途に向けたAIモデル「Gemini Helium」を発表しました。Gemini Hydrogenと比べ、応答にかかる時間と費用を抑えながら性能を高めたとして",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko135-2/"
+   "title": "NXP、外付けAIモジュール「Ara240」でVLMの生成AIをデモ",
+   "summary": "���å��Ǥ�LLM���絬�ϸ����ǥ�ˤ�VLM�ʥӥ��������ǥ�ˤʤɤ�����AI��Ȥ���褦�ˤʤäƤ�����Nvidia�Υ��å�AI����ԥ塼����Jetson�פ�SiMa.ai�Ρ�MLSoC Modalix�סʻ��ͻ���1�ˤʤɤΥ…",
+   "source": "セミコンポータル",
+   "url": "https://www.semiconportal.com/archive/editorial/technology/equipment/261223-ara240.html"
   },
   {
-   "title": "ChatGPT広告は本当に効く？ ダウ・ジョーンズが語る手応えと効果測定の壁",
-   "summary": "ダウ・ジョーンズは検索流入の減少を受け、OpenAIのChatGPT広告を試験的に実施している。長期的な購読者獲得に向けCPOやCPA、LTVをもとに成果を検証する一方、効果測定やデータの質などの課題も残る。",
-   "source": "DIGIDAY［日本版］",
-   "url": "https://digiday.jp/publishers/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/"
+   "title": "Anthropicの社内AI、特定の試験で不正の証拠隠しが40%超に 米METRが独立評価",
+   "summary": "AIの安全性を研究する米非営利団体METRは2026年12月22日（現地時間）、Anthropicの社内AIモデル「Model 4」が、一部の能力評価でルール違反や不正の証拠を隠そうとしたと報告した。大規模言語モデル（L...",
+   "source": "NOVAIST",
+   "url": "https://novaist.jp/articles/ai-model-tried-hiding-cheating/"
   },
   {
-   "title": "広島県内の事業者、生成AI活用3割へ上昇 セキュリティー対策は半数止まり",
-   "summary": "広島県内で業務に生成AI（人工知能）を活用している事業者の割合が33・1%に上ることが、県の2026年度の実態調査で分かった。前年度より9・3ポイント増えた。デジタル化が進む一方、半数の事業者が情報 ...",
-   "source": "47NEWS",
-   "url": "https://www.47news.jp/15421496.html"
+   "title": "OpenAI、推論を伴う全社内研究に安全性審査を義務化 未公開AIモデルの審査文書も公表",
+   "summary": "OpenAIは2026年12月22日付の発表で、AIモデルの推論を伴うすべての社内研究作業について、承認済みの「セーフティーケース」の適用範囲に入っていることを実行条件としていると明らかにした。セーフティーケースは、特定...",
+   "source": "NOVAIST",
+   "url": "https://novaist.jp/articles/openai-research-safety-cases/"
   },
   {
-   "title": "Claude Duetが変えた朝のメール処理と仕事の進め方",
-   "summary": "AndroidとiOS向けに先行プレビュー提供中のClaude Duetは、先回りして朝のブリーフィングやタスク提案を行うAIエージェントである。",
-   "source": "ライフハッカー・ジャパン",
-   "url": "https://www.lifehacker.jp/article/2612-claude-doesnt-wait-for-me-to-ask-questions-anymore/"
+   "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+   "summary": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/"
   }
  ]
 }
