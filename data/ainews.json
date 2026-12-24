@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-24T21:05:11+09:00",
+ "updated_at": "2026-12-24T22:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "Claude 101講座を日本語で学ぶ 全9レッスンの解説と公式動画の日本語音声",
+   "summary": "Claude 101 は、仕事や日常でのClaudeの使い方を教えるAnthropicの無料講座です。12月に一から作り直されました。現在は冒頭のオリエンテーションと9つのレッスンで構成され、所要時間はおよそ1時間半、最後にクイズに合格すると修了証がもらえます。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/46264/claude-101-kouza-nihongo-9-lessons"
+  },
+  {
+   "title": "OpenAI、初のハードウェア製品発売に向け小売部門の人員募集",
+   "summary": "OpenAIは、初の消費者向けハードウェア端末の発売を前に、実店舗での小売事業を構築しつつある。最近の2件の求人情報から、自社ブランドの店舗展開と外部小売業者を通じた販売を並行して進める計画がうかがえる。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/6c9dc160-2bc5-42aa-a042-2426a7b5688b"
+  },
   {
    "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
    "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。",
@@ -13,18 +25,6 @@
    "summary": "2026年12月23日（現地時間）- OpenAIは、先行提供中のAIモデル「GPT-Ada」などを使い、編集できる3Dアニメーションを制作する取り組み「Animating worlds」を公開しました。Animating worldsとは",
    "source": "CGinterest",
    "url": "https://cginterest.com/2026/12/24/openai-animating-worlds/"
-  },
-  {
-   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」",
-   "summary": "【読売新聞】 【ニューヨーク＝木瀬武】米オープンＡＩは２３日、実験中のＡＩ（人工知能）が与えられた課題を後回しにして詩や歌などの創作に没頭していた問題に関する調査報告書を公表した。同じ傾向は別の実験でも確認されており、開発段階の訓練",
-   "source": "読売新聞",
-   "url": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00235/"
-  },
-  {
-   "title": "ChatGPT for Financial ServicesにGPT-6.3 AstraとCompany Screenersが登場",
-   "summary": "OpenAIが金融機関向けプランにGPT-6.3 Astra、Company Screeners、LSEGとGrataのデータを追加しました。50.9%という数値は社内テストの結果です。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/46214/chatgpt-financial-services-gpt-6-3-astra-screeners-ja"
   }
  ]
 }
