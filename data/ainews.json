@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T10:05:09+09:00",
- "stale": true,
+ "updated_at": "2026-12-24T12:05:12+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "GeminiがSMSやRCSの履歴を検索・要約、「ドアの暗証番号は？」に回答 Android向けベータ版を米国で提供",
-   "summary": "他の写真を見る Googleは、AIアシスタント「Gemini」のAndroid向け",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/81fdb025-6e15-4321-b5bb-71eb71020e1a"
+   "title": "法人向け生成AI「HEROZ ASK」、Microsoft 365連携とマルチエージェント・ワークフローを強化",
+   "summary": "HEROZ株式会社（本社：東京都港区、代表取締役CEO：林 隆弘、以下「HEROZ」）は、法人向け生成AIサー",
+   "source": "HEROZ株式会社",
+   "url": "https://heroz.co.jp/release/2026/12/24-2/"
   },
   {
-   "title": "選挙情報の収集に生成AI 米国で進む利用拡大と偽情報の課題",
-   "summary": "2024年の米大統領選で、信頼性の低いウェブサイトがどの程度閲覧されたかを分析した研究が19日、学術誌『Nature Communications』に掲載された。信頼性の低いサイトを訪れる人の割合は減少した一方、AIで生成した記事を掲載するサイトを訪れる人の割合は増加していた。",
-   "source": "NEWS SALT",
-   "url": "https://www.newssalt.com/40973"
+   "title": "チャッピー（ChatGPT）は無料で使える？｜無料版で使う仕事を先に分ける｜淵之上政俊",
+   "summary": "仮に、社員が「チャッピーは無料らしいので、社内の文書づくりに使ってみたいです」と言ってきたとします。料金のページを開くと、無料版のほかに有料のプランがいくつも並んでいて、無料でどこまでできるのかが、すぐには分かりません。使って...",
+   "source": "JIJICO",
+   "url": "https://mbp-japan.com/miyazaki/maifylab/column/5249712/"
   },
   {
-   "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」（ITmedia NEWS）",
-   "summary": "米Anthropicでコーディングエージェント「Claude Code」の開発を担当するボリス・チェルニー氏は12月23日（現地時間）、自身が実践する同ツールの使い方をXで紹介した。チェルニー氏は2",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/33a9667814d3477cef1568525eef6503606cfd27"
+   "title": "スーパーコンピューター分野における人工知能市場は、2025年に79億8,000万米ドルと推定され、2036年までに551億9,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+   "summary": "スーパーコンピューター分野における人工知能市場は、2025年に79億8,000万米ドルと推定され、2036年までに551億9,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は19.22％となる見込みです。",
+   "source": "Newscast.jp",
+   "url": "https://newscast.jp/smart/news/8304505"
   },
   {
-   "title": "「ChatGPT」広告の接触者は36.0％、見た人の約3割が購入候補に・1割超が購入経験（ネットショップ担当者フォーラム）",
-   "summary": "「ChatGPT」内広告に接触した人は36.0％。そのうち約3割が商品・サービスを購入候補に入れ、1割超が購入・契約を経験した。クリックよりも検索や公式サイト確認が多く、EC事業者には“クリック外行",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/5f340245561fd851bd158a1c648631705197b0d6"
+   "title": "GPT-6.3 Astraで金融サービス向けChatGPTを強化―開示資料の検索と企業の絞り込みを拡充",
+   "summary": "OpenAIは金融サービス向けChatGPTにGPT-6.3 Astraを搭載し、外部評価ではClaude Fable 5.2との費用の順序がアナリスト調査とExcelで逆転した。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261224/884190.html"
   }
  ]
 }
