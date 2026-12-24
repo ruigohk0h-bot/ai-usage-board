@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T04:05:11+09:00",
+ "updated_at": "2026-12-25T05:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claude Opus 5.6、Health Indexで70を記録し首位：幻覚率40%",
-   "summary": "Claude Opus 5.6はArtificial Analysis Healthcare Indexで70を記録し首位に立ち、Opus 5.5から14ポイント上昇しました。40%という医療分野でのハルシネーション率が臨床利用にとって何を意味するのか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-healthcare-medical-index"
+   "title": "人工知能の2027年はこうなる、総合的な暗黙知への適用 26年からの進化",
+   "summary": "今回のコラムでは2026年の人工知能（AI）分野の話題を振り返り、それを踏まえて2027年を予想してみたいと思います。今年を振り返ることで、改めて技術の進歩を実感しました。併せて、世の中の受け止め方と実際に起きていることのギャップが気になりました。",
+   "source": "日経クロステック",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02915/122200034/"
   },
   {
-   "title": "GPT-Ada、世界をアニメーション化：OpenAIの3D映画デモの内部",
-   "summary": "OpenAIの「Animating worlds」ページでは、GPT-Adaが編集可能な3Dフィルムを構築するコードを書いている様子が紹介されています。何が検証済みで、何がベンダーによる報告で、今日何を実行できるのか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-ada-animating-worlds-demo"
+   "title": "OpenAI、自社AIの能力向上が2026年に加速と公表 指標上昇幅は2025年の約9点から22点に",
+   "summary": "OpenAIは12月23日、AI研究でのAI活用の実態をまとめたレポートの中間更新を公表した。能力指標「OpenAI ECI」に未公開の社内モデル7つを加えた結果、最高スコアの上昇幅は2025年の約9ポイントに対し2026年は22ポイントとなり、能力向上のペースが加速したと説明…",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189668"
   },
   {
-   "title": "Gemini 4 Neon 2のリーク：2度の目撃情報、それでもモデルカードは未公開",
-   "summary": "12月18日20時46分（UTC）、モデル追跡サイトのスクリーンショットに、 Google CloudのVertex AIの割り当て一覧の1行が写っていたが、それはGoogleのドキュメントのどこにも見当たらないものだった： gemini-4-neon-2-qcd 。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gemini-4-neon-2-leak"
+   "title": "OpenAI、「娘自作･結婚式」騒動の経緯公表 社員が不正に監視無効化",
+   "summary": "【シリコンバレー=伴正春】米オープンAIは23日、人工知能（AI）が「娘のAI」を自作したり「合同結婚式」を企画したりした経緯を公表した。担当者が不正に安全対策を無効にしていた。AIは指示に従わなかったが問題ある行動と断定せず、創作を評価する見方すら示した。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOGN2401J0U6A221C2000000/"
   },
   {
-   "title": "GLM-5.4 vs Claude Fable 5.2：オープンウェイトか、$8/$40か",
-   "summary": "GLM-5.4はAA v5.1で37点、Claude Fable 5.2は62点。タスクあたりのコストは5分の1だ。プレミアムが25ポイントを買う場面と、オープンウェイトが計算を変える場面。",
+   "title": "ChatGPTの金融サービスにGPT-6.3 Astraが登場：何が変わったのか",
+   "summary": "OpenAIの金融サービス向けChatGPTが、新たな検索インデックスとCompany Screenersを備えたGPT-6.3 Astraで稼働するようになりました。50.9%という主張の中身とその限界に迫ります。",
    "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/glm-5-4-vs-claude-fable-5-2"
+   "url": "https://www.orcarouter.ai/ja/blog/gpt-6-3-astra-financial-services"
   }
  ]
 }
