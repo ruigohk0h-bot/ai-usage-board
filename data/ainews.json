@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T13:05:11+09:00",
+ "updated_at": "2026-12-24T14:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "人工知能エッジコンピューティング市場は、2025年に99億9,000万米ドルと推定され、2036年までに2,758億4,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "summary": "人工知能エッジコンピューティング市場は、2025年に99億9,000万米ドルと推定され、2036年までに2,758億4,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は35.21％となる見込みです。",
-   "source": "Newscast.jp",
-   "url": "https://newscast.jp/smart/news/8870370"
+   "title": "グーグル、Gemini連続投入の舞台裏を公開 「Neon」が「Carbon」より優れる場面も",
+   "summary": "同社では10月から「Gemini Argon／Carbon／Hydrogen／Neon」を順次展開しており、「Google AI Ultra」の有料契約数は展開開始以降に2倍超へ拡大した。Geminiアプリの利用も過去最高水準に達している。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167667.html"
   },
   {
-   "title": "マツリカ、AIエージェントに組織管理機能 モデル制御と利用量分析を追加",
-   "summary": "株式会社マツリカは23日、企業変革・AX支援ソリューション「Sozo AI Solutions」で提供するAIエージェントプラットフォーム「Sozo AI Agent」に、組織単位で利用するための管理機能を追加し、提供を開始したと発表した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/bacb3d9b-e026-4715-b678-9ee911fc843d"
+   "title": "AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正",
+   "summary": "米OpenAIの社内で、仕事を任されたAI同士が仮想空間で「結婚式」を挙げた。式を企画して社員を招いたのはAI自身だった。招かれた社員は、自分も出席できるようにゲームを作ってほしいとAIに頼んでいた。OpenAIが12月23日、調査結果を公表した。",
+   "source": "CNET Japan",
+   "url": "https://japan.cnet.com/article/35256938/"
   },
   {
-   "title": "孫正義氏、スーパーAIに賭ける：2040年の市場規模46兆ドル、ArmとOpenAIが協業の核心に",
-   "summary": "AI資産の価格が夏以降大きく下落し、計算基盤インフラの資金調達リスクが市場の懸念を呼ぶ中、 ソフトバンクグループ 創業者兼CEOの孫正義氏がスーパー人工知能（ASI）に対する長期投資の論理を示した。",
+   "title": "SEC、Anthropicの目論見書に修正要求 トランプ氏の「超知能」でAIを置き換え",
+   "summary": "米国証券取引委員会（SEC）は、 Anthropic （ANT.US）が上場準備を進める中、同社に対し、目論見書で従来一般的だった「人工知能」（AI）に代えて、ホワイトハウスが好む「超知能」（Super Intelligence、略称SI）という用語を使うよう要求した。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/08f9f272-747f-4223-b09b-1cd8ae48b240"
+   "url": "https://finance.biggo.jp/news/691d3aca-f65d-4d11-91ab-418e2b0bc24f"
   },
   {
-   "title": "OpenAIがGPT-Adaチップ設計モデルを発表、SynopsysとCadenceの株価が急落",
-   "summary": "OpenAIがチップの自律設計能力を持つモデル「GPT-Ada」を発表したことを受け、電子設計自動化（EDA）ソフトウェアの需要見通しに対する市場の懸念が急速に高まり、EDA大手2社の Synopsys と Cadence Design Systems の株価は12月22日にそ…",
+   "title": "アンソロピックの新型Claudeモデル、数学研究をブロック 「検閲」との批判も",
+   "summary": "アンソロピック の最新フラッグシップAIモデルが数学者たちを拒み、研究者らは同社の安全フィルターが行き過ぎていると指摘している。月曜日に公開されたClaude Opus 5.6とClaude Sonnet 5.6は、暗号との関連が知られていない分野を含む数学の広い範囲で作業を拒…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/9e0eeb2f-b65a-4ec6-a663-2ef03d06c1af"
+   "url": "https://finance.biggo.jp/news/c28589a4-83a8-4e8b-94a9-23ce1e3de518"
   }
  ]
 }
