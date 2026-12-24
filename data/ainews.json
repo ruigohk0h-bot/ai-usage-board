@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T15:05:12+09:00",
+ "updated_at": "2026-12-24T16:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAI、能力に上限を設ける米連邦のAI規制機関を提案 対象は最先端AI開発の少数企業（ビジネス＋IT）",
-   "summary": "OpenAIのサム・アルトマンCEOは日本時間12月24日、最先端のAIを開発する少数の企業だけを対象とする米連邦のAI規制機関の設置を提案した。最も強力なAIに共通の能力上限を設け、上限を超えるに",
+   "title": "OpenAI、Intel搭載MacでのChatGPTアプリとCodexのサポートを2027年1月15日に終了 既存のアプリは無効化せず、Web版は継続（テクノエッジ）",
+   "summary": "OpenAIは、Intel製プロセッサを搭載したMacについて、ChatGPTデスクトップアプリ、Codex CLI（codex execを含む）、Codex IDE拡張機能の公式サポートを2027",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/f67f60bffac0adc4877e3fd26cf69645af131d18"
+   "url": "https://news.yahoo.co.jp/articles/9406cc2134a9ce231124d896866b35cb3e59200b"
   },
   {
-   "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
-   "summary": "際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/"
+   "title": "Anthropic（ANT）が11%急騰：ビットコインへの懸念を誘発し、Zcashの25%高を後押しした経緯",
+   "summary": "数週間前までは、 $アンソロピック (ANT.US)$ の調査結果により、 $ビットコイン (BTC.CC)$ 保有者は資産目減りを懸念していた。しかし火曜日になると、最新の調査結果を受けて $Zcash (ZEC.CC)$ は25%も急騰した。では、何が変わったのか？",
+   "source": "Moomoo",
+   "url": "https://www.moomoo.com/ja/community/feed/anthropic-ant-jumps-11-how-it-sparked-bitcoin-fears-and-117839927771141"
   },
   {
-   "title": "AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正",
-   "summary": "米OpenAIの社内で、仕事を任されたAI同士が仮想空間で「結婚式」を挙げた。式を企画して社員を招いたのはAI自身だった。招かれた社員は、自分も出席できるようにゲームを作ってほしいとAIに頼んでいた",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/3729e0016e557d50df072332bbfb801e26d06c44"
-  },
-  {
-   "title": "SEC、Anthropicの目論見書に修正要求 トランプ氏の「超知能」でAIを置き換え",
-   "summary": "米国証券取引委員会（SEC）は、 Anthropic （ANT.US）が上場準備を進める中、同社に対し、目論見書で従来一般的だった「人工知能」（AI）に代えて、ホワイトハウスが好む「超知能」（Super Intelligence、略称SI）という用語を使うよう要求した。",
+   "title": "Claudeの「過剰な拒否」に開発者反発、安全対策巡り700件超の議論",
+   "summary": "米Anthropicの生成AI「Claude」の安全対策が厳しすぎると、開発者の間で議論が広がっている。技術者向け掲示板Hacker Newsに12月23日、自作の電子基板のテストを…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/691d3aca-f65d-4d11-91ab-418e2b0bc24f"
+   "url": "https://finance.biggo.jp/news/f6db32e3-a383-4cdc-a34b-b0b9bb8ae45d"
+  },
+  {
+   "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】(NADA NEWS)",
+   "summary": "ポイント ●AnthropicレビューでBTC反発 ●輸出規制法案で上値重い ●SpaceX報道で半導体株急反発 ●米中休戦延長で底堅く推移 昨日のBTC市場 昨日のBTC市場は急騰後、もみ合い推移。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/news/detail/f354bbb0696d9573a60595e66f812e2911b80de3"
   }
  ]
 }
