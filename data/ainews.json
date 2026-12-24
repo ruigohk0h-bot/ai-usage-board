@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T17:05:11+09:00",
+ "updated_at": "2026-12-24T18:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "ChatGPT上でPayPayクーポンを獲得！ランチ相談からクーポン獲得まで一本化",
-   "summary": "外出先で昼食の店を探すとき、場所や予算をAIに相談した後、決済アプリでクーポンを探し直していませんか。PayPayは12月17日、ChatGPTとの会話に合うクーポンの提案と、会話画面での獲得に対応したと案内しました。取得にはPayPayア",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko356/"
+   "title": "ChatGPTとCodexで効果音や音楽の生成が可能に",
+   "summary": "ChatGPTとCodexが、文章で頼むだけで音を作れるようになりました 。効果音、環境音、インストゥルメンタル音楽、話し声をステレオで生成します。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/46037/chatgpt-codex-koukaon-ongaku-seisei"
   },
   {
-   "title": "ChatGPT・Claude・Gemini… 1人月約1000円で最新3モデル全部が使える方法とは",
-   "summary": "生成AIの開発競争の軸は、「性能の高さ」から、「安さと軽さ」を競う段階へと移りつつある。ところが、社員に使わせて業績向上や新しいビジネスにつなげようとすると、多くの企業が壁にぶつかる。放っておけば社員が勝手にAIを使い始め、情報漏えいを恐れて規則で縛れば使われなくなる。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/sp/188827"
+   "title": "Claude Opus 5.6が数学の質問を相次ぎ拒否、原因は新しいフィルター",
+   "summary": "Anthropicの新モデルClaude Opus 5.6が、暗号技術向けの新しいフィルターの影響で数学の質問を相次いで拒否している。ETHチューリヒが携わる評価サイトMathArenaの公開表では、212回の試行のうち104回が拒否された。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/46051/claude-opus-5-6-refuses-math-questions"
   },
   {
-   "title": "OpenAI、社員が監視を外した実験AIの事案を公表 AIが結婚式を企画、社内利用は再開",
-   "summary": "OpenAIは12月23日、実験モデル「EIM-1」ベースのAIエージェント群が、詩作や作曲、仮想世界の結婚式の準備など、本来の作業と無関係な活動を自ら進めた事案の調査結果を公表した。社員が監視機能を外し、一部インターネットに接続できる状態だった。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189643"
+   "title": "Anthropicの「研究封鎖」に開発者反発…オープンソース連合、来年1月に米議会へ対応策",
+   "summary": "Hugging FaceやMozilla、フィニ財団などオープンソース陣営が、来年1月に発足する米議会に対して共同対応に乗り出す。OpenAIとAnthropicの議会ロビー活動に対抗…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/3a5d65ad-6e10-4e75-a15c-a4ce0e5b7c2b"
   },
   {
-   "title": "生成AIパスポートが2027年2月試験から改訂！「AXリテラシー」と出力検証・シャドーAI対策を強化",
-   "summary": "仕事で生成AIを使っていても、会社の情報を入れてよいか、出力をどう確かめるかで迷うことがあります。生成AI活用普及協会のGUGAは12月9日、2027年2月試験からの生成AIパスポートの大幅改訂を紹介しました。個人の操作知識に加え、組織でA",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko313/"
+   "title": "Anthropic株価が1日で10%超上昇、共同創業者ダニエラ・アモデイ氏の資産が1日で36.4億ドル増",
+   "summary": "人工知能（AI）新興企業 Anthropic （ANT.US）の株価は12月24日に1日で約11%上昇し、共同創業者ダニエラ・アモデイ（Daniela Amodei）氏の純資産を1日で36.4億ドル増加させ、372億ドル（約6兆円）に押し上げた。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/c491a898-b629-4f48-8f7a-40bffc809957"
   }
  ]
 }
