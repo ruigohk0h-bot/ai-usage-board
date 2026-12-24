@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T16:05:13+09:00",
+ "updated_at": "2026-12-24T17:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAI、Intel搭載MacでのChatGPTアプリとCodexのサポートを2027年1月15日に終了 既存のアプリは無効化せず、Web版は継続（テクノエッジ）",
-   "summary": "OpenAIは、Intel製プロセッサを搭載したMacについて、ChatGPTデスクトップアプリ、Codex CLI（codex execを含む）、Codex IDE拡張機能の公式サポートを2027",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/9406cc2134a9ce231124d896866b35cb3e59200b"
+   "title": "ChatGPT上でPayPayクーポンを獲得！ランチ相談からクーポン獲得まで一本化",
+   "summary": "外出先で昼食の店を探すとき、場所や予算をAIに相談した後、決済アプリでクーポンを探し直していませんか。PayPayは12月17日、ChatGPTとの会話に合うクーポンの提案と、会話画面での獲得に対応したと案内しました。取得にはPayPayア",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2669ko356/"
   },
   {
-   "title": "Anthropic（ANT）が11%急騰：ビットコインへの懸念を誘発し、Zcashの25%高を後押しした経緯",
-   "summary": "数週間前までは、 $アンソロピック (ANT.US)$ の調査結果により、 $ビットコイン (BTC.CC)$ 保有者は資産目減りを懸念していた。しかし火曜日になると、最新の調査結果を受けて $Zcash (ZEC.CC)$ は25%も急騰した。では、何が変わったのか？",
-   "source": "Moomoo",
-   "url": "https://www.moomoo.com/ja/community/feed/anthropic-ant-jumps-11-how-it-sparked-bitcoin-fears-and-117839927771141"
+   "title": "ChatGPT・Claude・Gemini… 1人月約1000円で最新3モデル全部が使える方法とは",
+   "summary": "生成AIの開発競争の軸は、「性能の高さ」から、「安さと軽さ」を競う段階へと移りつつある。ところが、社員に使わせて業績向上や新しいビジネスにつなげようとすると、多くの企業が壁にぶつかる。放っておけば社員が勝手にAIを使い始め、情報漏えいを恐れて規則で縛れば使われなくなる。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/sp/188827"
   },
   {
-   "title": "Claudeの「過剰な拒否」に開発者反発、安全対策巡り700件超の議論",
-   "summary": "米Anthropicの生成AI「Claude」の安全対策が厳しすぎると、開発者の間で議論が広がっている。技術者向け掲示板Hacker Newsに12月23日、自作の電子基板のテストを…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/f6db32e3-a383-4cdc-a34b-b0b9bb8ae45d"
+   "title": "OpenAI、社員が監視を外した実験AIの事案を公表 AIが結婚式を企画、社内利用は再開",
+   "summary": "OpenAIは12月23日、実験モデル「EIM-1」ベースのAIエージェント群が、詩作や作曲、仮想世界の結婚式の準備など、本来の作業と無関係な活動を自ら進めた事案の調査結果を公表した。社員が監視機能を外し、一部インターネットに接続できる状態だった。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189643"
   },
   {
-   "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】(NADA NEWS)",
-   "summary": "ポイント ●AnthropicレビューでBTC反発 ●輸出規制法案で上値重い ●SpaceX報道で半導体株急反発 ●米中休戦延長で底堅く推移 昨日のBTC市場 昨日のBTC市場は急騰後、もみ合い推移。",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/f354bbb0696d9573a60595e66f812e2911b80de3"
+   "title": "生成AIパスポートが2027年2月試験から改訂！「AXリテラシー」と出力検証・シャドーAI対策を強化",
+   "summary": "仕事で生成AIを使っていても、会社の情報を入れてよいか、出力をどう確かめるかで迷うことがあります。生成AI活用普及協会のGUGAは12月9日、2027年2月試験からの生成AIパスポートの大幅改訂を紹介しました。個人の操作知識に加え、組織でA",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2669ko313/"
   }
  ]
 }
