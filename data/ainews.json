@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T02:05:14+09:00",
+ "updated_at": "2026-12-25T03:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AI Fluency講座の日本語ガイド Anthropicの4Dと全14レッスン解説",
-   "summary": "Anthropicの無料講座AI Fluencyを日本語で解説。4D（委任・説明・見極め・責任）、全14レッスンの内容と時間、演習プロンプト、動画11本の日本語音声、修了バッジまで。",
+   "title": "AI Fluency 学生向けガイド、AIで勉強するためのAnthropic講座と動画",
+   "summary": "Anthropicの無料講座AI Fluency for studentsを独自に解説。全5レッスン約3時間、修了バッジあり。4Dの使い方、日本語音声で聞ける動画、勉強に使えるプロンプト例を紹介します。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/46558/ai-fluency-kouza-nihongo-4d-gaido"
+   "url": "https://pasqualepillitteri.it/ja/news/46612/ai-fluency-gakusei-ai-benkyou-kouza-gaido"
   },
   {
-   "title": "Claudeの文章が良くなるGitHubのスキル5選",
-   "summary": "Claude向けの文章スキル とは、モデルが文章を見直す前に読み込む指示ファイルのことです。Artem Novitckii氏が2026年6月20日にMITライセンスで公開したリポジトリ content-skills には、すぐに使えるスキルが4つと、自分の文章から作る5つ目が収…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/46510/claude-bunshou-muryou-skill-github"
+   "title": "Claude Opus 5.6 vs Gemini 4 Neon：トークン単価は安く、請求額は大きく",
+   "summary": "Gemini 4 Neonは$3/$15、Claude Opus 5.6は$4/$20の料金だが、Artificial Analysisでは、対応するどのエフォート段階でもOpusの方がタスクあたりのコストが低い。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gemini-4-neon"
   },
   {
-   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」",
-   "summary": "【読売新聞】 【ニューヨーク＝木瀬武】米オープンＡＩは２３日、実験中のＡＩ（人工知能）が与えられた課題を後回しにし、詩や歌などの創作に没頭していた問題に関する調査報告書を公表した。同じ傾向は別の実験でも確認されており、開発段階の訓練",
-   "source": "読売新聞",
-   "url": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00235/"
+   "title": "Claude Opus 5.6 対 Claude Mythos 5.2：同じモデル、より厳しいゲート",
+   "summary": "Claude Mythos 5.2は、検証ゲートの背後にあるClaude Fable 5.2と同じモデルです。Claude Opus 5.6は半額でGA提供中、CVEスコアは91.2%です。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-mythos-5-2"
   },
   {
-   "title": "Anthropicが一時4%高と上場来最高値を更新、時価総額2.09兆ドル突破 レアアース関連株は全面安",
-   "summary": "北京時間12月24日、米国株の主要3指数はそろって高く始まった。同日23時時点で、ダウ工業株30種平均は0.53%高、S&P500種指数は0.58%高、ナスダック総合指数は0.7%高となっている。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/ec8e4f78-65f5-4828-bf5d-3cf9340317f2"
+   "title": "Claude Opus 5.6 対 GPT-6.1 Sol：10ポイント、8倍の請求額",
+   "summary": "Claude Opus 5.6はAA v5.1で65点、1タスクあたり$11.56。GPT-6.1 Solは非推奨でv5.1では未採点、最後のスコアは55で$1.46。8倍を払うべきはどんなときか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gpt-6-1-sol"
   }
  ]
 }
