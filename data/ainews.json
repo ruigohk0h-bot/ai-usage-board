@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T22:05:11+09:00",
+ "updated_at": "2026-12-24T23:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "激動の1年を振り返る生成AI活用と自己採点",
+   "summary": "住宅リフォーム会社の社長と副社長がポッドキャストで2026年を振り返った。生成AIの導入で副社長は仕事の3割が浮いたと実感し、社長も今年のMVPと評価。自己採点は社長が100点、副社長が70点で、2027年は組織の仕組み化を誓った",
+   "source": "ライブドアニュース",
+   "url": "https://news.livedoor.com/article/detail/33144860/"
+  },
+  {
+   "title": "OpenAI、2027年1月15日をもってIntel搭載Mac向け｢ChatGPT｣アプリと｢Codex｣のサポートを終了へ",
+   "summary": "OpenAIは、2027年1月15日をもって、Intel搭載Macにおける「ChatGPT」のデスクトップアプリ、コマンドラインツール「Codex」および「Codex IDE Extension」のサポートを終了することが分かりました。 O",
+   "source": "気になる、記になる…",
+   "url": "https://taisy0.com/2026/12/24/232439.html"
+  },
+  {
+   "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
+   "summary": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/"
+  },
   {
    "title": "Claude 101講座を日本語で学ぶ 全9レッスンの解説と公式動画の日本語音声",
    "summary": "Claude 101 は、仕事や日常でのClaudeの使い方を教えるAnthropicの無料講座です。12月に一から作り直されました。現在は冒頭のオリエンテーションと9つのレッスンで構成され、所要時間はおよそ1時間半、最後にクイズに合格すると修了証がもらえます。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/46264/claude-101-kouza-nihongo-9-lessons"
-  },
-  {
-   "title": "OpenAI、初のハードウェア製品発売に向け小売部門の人員募集",
-   "summary": "OpenAIは、初の消費者向けハードウェア端末の発売を前に、実店舗での小売事業を構築しつつある。最近の2件の求人情報から、自社ブランドの店舗展開と外部小売業者を通じた販売を並行して進める計画がうかがえる。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/6c9dc160-2bc5-42aa-a042-2426a7b5688b"
-  },
-  {
-   "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
-   "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/"
-  },
-  {
-   "title": "OpenAI、GPT-Adaで編集可能な3Dアニメを制作する「Animating worlds」公開",
-   "summary": "2026年12月23日（現地時間）- OpenAIは、先行提供中のAIモデル「GPT-Ada」などを使い、編集できる3Dアニメーションを制作する取り組み「Animating worlds」を公開しました。Animating worldsとは",
-   "source": "CGinterest",
-   "url": "https://cginterest.com/2026/12/24/openai-animating-worlds/"
   }
  ]
 }
