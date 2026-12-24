@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T09:05:09+09:00",
+ "updated_at": "2026-12-24T10:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAI・Anthropic・Metaが一斉に音声AIへ舵を切る — SiriやAlexaが切り開いた市場を、高性能モデルで塗り替えにかかっている",
-   "summary": "12月23日、CNBCが「AI enters its voice era as OpenAI, Anthropic and Meta vie to win users」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2c4ee6f2b4affbc2f646b0"
+   "title": "GeminiがSMSやRCSの履歴を検索・要約、「ドアの暗証番号は？」に回答 Android向けベータ版を米国で提供",
+   "summary": "他の写真を見る Googleは、AIアシスタント「Gemini」のAndroid向け",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/81fdb025-6e15-4321-b5bb-71eb71020e1a"
   },
   {
-   "title": "Claude 5.6でJSON構造化出力の保証が廃止 — 失敗しても課金され、SDKは何も教えてくれない",
-   "summary": "12月23日、Yuval Goelが「Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2c4f08f2b4affbc2f646ca"
+   "title": "選挙情報の収集に生成AI 米国で進む利用拡大と偽情報の課題",
+   "summary": "2024年の米大統領選で、信頼性の低いウェブサイトがどの程度閲覧されたかを分析した研究が19日、学術誌『Nature Communications』に掲載された。信頼性の低いサイトを訪れる人の割合は減少した一方、AIで生成した記事を掲載するサイトを訪れる人の割合は増加していた。",
+   "source": "NEWS SALT",
+   "url": "https://www.newssalt.com/40973"
   },
   {
-   "title": "AnthropicのAI研究助成金1億ドルが抱える構造的問題 — SchneierとRaghavanがGuardian寄稿で科学の公共性リスクを指摘",
-   "summary": "12月23日、Bruce Schneierが「Anthropic's Offer to Fund Biology Research」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2c5078f2b4affbc2f6475d"
-  },
-  {
-   "title": "Anthropic、AI研究開発の過半でAIが作業を主導 人間は監督役に",
-   "summary": "米Anthropicは12月21日（現地時間）、社内のAI研究開発で、AIに作業の大半を任せ、人間が監督役に回る業務の割合が、2月の1％未満から11月下旬には51％に上昇したと発表した。8月時点では",
+   "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」（ITmedia NEWS）",
+   "summary": "米Anthropicでコーディングエージェント「Claude Code」の開発を担当するボリス・チェルニー氏は12月23日（現地時間）、自身が実践する同ツールの使い方をXで紹介した。チェルニー氏は2",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/c89320adf5ec003f73185e5497d4cfd0a4b175cc"
+   "url": "https://news.yahoo.co.jp/articles/33a9667814d3477cef1568525eef6503606cfd27"
+  },
+  {
+   "title": "「ChatGPT」広告の接触者は36.0％、見た人の約3割が購入候補に・1割超が購入経験（ネットショップ担当者フォーラム）",
+   "summary": "「ChatGPT」内広告に接触した人は36.0％。そのうち約3割が商品・サービスを購入候補に入れ、1割超が購入・契約を経験した。クリックよりも検索や公式サイト確認が多く、EC事業者には“クリック外行",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/5f340245561fd851bd158a1c648631705197b0d6"
   }
  ]
 }
