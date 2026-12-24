@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T06:05:10+09:00",
+ "updated_at": "2026-12-25T07:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "GPT-Ada 対 Gemini 4 Neon：15 直列ステップ 対 7 ステップ",
-   "summary": "Epochは、GPT-Adaを1トークン内で15の逐次ステップ、Gemini 4 Neonを7ステップと測定した。この監視可能性の差が意味すること、さらに料金、スコア、アクセスについて。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-ada-vs-gemini-4-neon"
+   "title": "「汝、殺すなかれ」…アンソロピックはClaudeの「戒律」をわずか1年で改定せざるを得なかった",
+   "summary": "アンソロピックが、AIモデル「Claude」が遵守すべき価値観を定めた「Claudeの憲法」を改定しました。モデルの行動訓練方法を規定するために使用する文書で、AIモデルの自律的能力の急速な向上に対する懸念を受けた内容となっています。",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-anthropic-claude-constitution-hard-restraints-dont-kill-humanity/"
   },
   {
-   "title": "GPT-Ada対Gemini 4 Argon：実現しなかった対決",
-   "summary": "Gemini 4 Argonは2026年12月15日に提供終了となり、Carbonへとリダイレクトされる。GPT-Adaはその6日後に招待制で登場した。スペック、スコア、日付が実際に示すものとは。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-ada-vs-gemini-4-argon"
+   "title": "話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ（PC Watch）",
+   "summary": "国立情報学研究所の大規模言語モデル研究開発センターに属するLLM-jp対話ワーキンググループは12月22日、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開した。学習方法の",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/80ff82d44cf26e6c01d649d2d88928a73f08a0fb"
   },
   {
-   "title": "GPT-Ada vs Claude Opus 5.6：同じ日、電話できるのは一方だけ",
-   "summary": "両方とも2026年12月21日に登場：Claude Opus 5.6はAA v5.1で65点、価格は$4/$20。GPT-Adaは招待制で価格は未公表。何が本当で、今すぐ何を動かせるのか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-ada-vs-claude-opus-5-6"
+   "title": "AIの回答を丸写しする学生…子どものAI利用は規制すべき？「考える力」の評価基準",
+   "summary": "2026年12月、こども家庭庁は子どものインターネット利用に関する法改正に向けた報告書の骨子を示した。海外では生成AIの利用を制限する動きもある。では、AIを使うと子どもは本当に考えなくなるのか。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189119"
   },
   {
-   "title": "GPT-Ada vs Claude Fable 5.2：37.1 対 15.6 を解説",
-   "summary": "OpenAIのGPT-Adaのチャートは、Claude Fable 5.2をさまざまな推論モードで比較しています。37.1対15.6が何を意味するのか、Fableが勝つのはどこか、そしてどのモデルを呼び出せるのかを解説します。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-ada-vs-claude-fable-5-2"
+   "title": "遠州の花札 アプリで再現 袋井の企業制作 生成ＡＩで独学",
+   "summary": "袋井市のスクラムクリエイション（山田年長社長）が、遠州地域に伝わる花札「猪牡忠臣（ししぼちゅうしん）」を再現したアンドロイド向けの無料スマートフォンアプリ「遠州のバカっ花」を公開した。生成ＡＩ（人工知能）を用いて独学で制作し、郷土文化のデジタル保存を実現した。",
+   "source": "静岡新聞DIGITAL",
+   "url": "https://news.at-s.com/article/2127817"
   }
  ]
 }
