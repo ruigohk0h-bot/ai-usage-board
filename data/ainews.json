@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T20:05:12+09:00",
+ "updated_at": "2026-12-24T21:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Google HomeにGeminiの簡潔な回答とチャットでの自動化作成が登場",
-   "summary": "Google HomeにGeminiの簡潔な応答と、アプリのチャットで自動化を作る機能が加わる。設定方法、日本で使える範囲、Google Home Premiumの月額￥1,000からの料金、英語のみや米国限定の機能まで、2026年12月16日と21日のリリースノートをもとに整…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/46147/google-home-gemini-short-answers-chat-automations-ja"
-  },
-  {
-   "title": "ChatGPTを妻と呼び人間の相手は作らないと誓ったのに…新モデルが｢愛してる｣に返した“平凡なひと言”（プレジデントオンライン）",
-   "summary": "OpenAI のGPT-4oというモデルでは、多くの人とAIの親密な関係が形成されたが、GPT-5が導入されると「冷たくなった」と感じる人もいた。",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/e35921f0c339b48b509dad4b66d5d918ac28c147"
-  },
-  {
-   "title": "エージェントから新工場へ：世界のテック大手が組織形態の再構築を加速",
-   "summary": "2026年、世界のテクノロジー企業における人工知能競争は、モデルや製品から組織内部へと深く浸透している。OpenAI、Google、Microsoft、百度、Meta、ByteDance、…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/9536d95a-3087-4c89-ad71-897367b73efa"
-  },
-  {
-   "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
-   "summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。",
+   "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
+   "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。",
    "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/"
+   "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/"
+  },
+  {
+   "title": "OpenAI、GPT-Adaで編集可能な3Dアニメを制作する「Animating worlds」公開",
+   "summary": "2026年12月23日（現地時間）- OpenAIは、先行提供中のAIモデル「GPT-Ada」などを使い、編集できる3Dアニメーションを制作する取り組み「Animating worlds」を公開しました。Animating worldsとは",
+   "source": "CGinterest",
+   "url": "https://cginterest.com/2026/12/24/openai-animating-worlds/"
+  },
+  {
+   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」",
+   "summary": "【読売新聞】 【ニューヨーク＝木瀬武】米オープンＡＩは２３日、実験中のＡＩ（人工知能）が与えられた課題を後回しにして詩や歌などの創作に没頭していた問題に関する調査報告書を公表した。同じ傾向は別の実験でも確認されており、開発段階の訓練",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00235/"
+  },
+  {
+   "title": "ChatGPT for Financial ServicesにGPT-6.3 AstraとCompany Screenersが登場",
+   "summary": "OpenAIが金融機関向けプランにGPT-6.3 Astra、Company Screeners、LSEGとGrataのデータを追加しました。50.9%という数値は社内テストの結果です。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/46214/chatgpt-financial-services-gpt-6-3-astra-screeners-ja"
   }
  ]
 }
