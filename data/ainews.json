@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-24T08:05:11+09:00",
+ "updated_at": "2026-12-24T09:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供｜株式会社インソース",
-   "summary": "株式会社インソース（2026年12月24日）／冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供／ ～半日研修を中心に、12月24日から26日程を特別価格で開催 「AI活用を１億人に」を掲げる、株式会社インソース（駿河台本社：東京都千代田区、代表取締役…",
-   "source": "www.innovations-i.com",
-   "url": "https://www.innovations-i.com/release/2687694.html"
+   "title": "OpenAI・Anthropic・Metaが一斉に音声AIへ舵を切る — SiriやAlexaが切り開いた市場を、高性能モデルで塗り替えにかかっている",
+   "summary": "12月23日、CNBCが「AI enters its voice era as OpenAI, Anthropic and Meta vie to win users」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2c4ee6f2b4affbc2f646b0"
   },
   {
-   "title": "【2026年専門家コラムまとめ/前編】AIに選ばれる商品、動画で広がる販路、生成AIが変えるEC業務",
-   "summary": "商品選びにおける生成AIの活用、動画やライブ配信を通じた販売チャネルの拡大、生成AIによるデータ分析やサイト制作。2026年は、こうした取り組みを支える環境が整い、消費者の購買行動から事業者の販売戦略、EC運営のあり方まで、さまざまな変化が見られた１年でした。",
-   "source": "コマースピック",
-   "url": "https://www.commercepick.com/archives/109977"
+   "title": "Claude 5.6でJSON構造化出力の保証が廃止 — 失敗しても課金され、SDKは何も教えてくれない",
+   "summary": "12月23日、Yuval Goelが「Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2c4f08f2b4affbc2f646ca"
   },
   {
-   "title": "Anthropicの社内AIの監視、模擬攻撃861回のうち事前に止めたのは15％",
-   "summary": "METRがAnthropic社内のAI監視を外部から調べました。模擬の攻撃861回のうち実行前に止まったのは15％、人間に示されたのは2％。数字の条件、Anthropic側の見方、能力向上研究を14日間待たせた試行の結果まで整理します。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/123886/"
+   "title": "AnthropicのAI研究助成金1億ドルが抱える構造的問題 — SchneierとRaghavanがGuardian寄稿で科学の公共性リスクを指摘",
+   "summary": "12月23日、Bruce Schneierが「Anthropic's Offer to Fund Biology Research」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2c5078f2b4affbc2f6475d"
   },
   {
-   "title": "OpenAI、未発表モデル「GPT-Ada」を早期パートナーに公開 フレーム単位で編集可能なアニメーションツールを披露",
-   "summary": "OpenAIは、未発表モデル「GPT-Ada」を少数の企業・研究機関に早期提供しており、同社はそのアクセスを活用して、単にレンダリングするだけでなく、アーティストが編集できるアニメーション世界をモデルがいかに構築できるかを示している。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/fb2e4f6f-e731-43e4-b260-5d7247b2762b"
+   "title": "Anthropic、AI研究開発の過半でAIが作業を主導 人間は監督役に",
+   "summary": "米Anthropicは12月21日（現地時間）、社内のAI研究開発で、AIに作業の大半を任せ、人間が監督役に回る業務の割合が、2月の1％未満から11月下旬には51％に上昇したと発表した。8月時点では",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/c89320adf5ec003f73185e5497d4cfd0a4b175cc"
   }
  ]
 }
