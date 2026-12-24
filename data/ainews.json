@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T03:05:11+09:00",
+ "updated_at": "2026-12-25T04:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AI Fluency 学生向けガイド、AIで勉強するためのAnthropic講座と動画",
-   "summary": "Anthropicの無料講座AI Fluency for studentsを独自に解説。全5レッスン約3時間、修了バッジあり。4Dの使い方、日本語音声で聞ける動画、勉強に使えるプロンプト例を紹介します。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/46612/ai-fluency-gakusei-ai-benkyou-kouza-gaido"
+   "title": "Claude Opus 5.6、Health Indexで70を記録し首位：幻覚率40%",
+   "summary": "Claude Opus 5.6はArtificial Analysis Healthcare Indexで70を記録し首位に立ち、Opus 5.5から14ポイント上昇しました。40%という医療分野でのハルシネーション率が臨床利用にとって何を意味するのか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-healthcare-medical-index"
   },
   {
-   "title": "Claude Opus 5.6 vs Gemini 4 Neon：トークン単価は安く、請求額は大きく",
-   "summary": "Gemini 4 Neonは$3/$15、Claude Opus 5.6は$4/$20の料金だが、Artificial Analysisでは、対応するどのエフォート段階でもOpusの方がタスクあたりのコストが低い。",
+   "title": "GPT-Ada、世界をアニメーション化：OpenAIの3D映画デモの内部",
+   "summary": "OpenAIの「Animating worlds」ページでは、GPT-Adaが編集可能な3Dフィルムを構築するコードを書いている様子が紹介されています。何が検証済みで、何がベンダーによる報告で、今日何を実行できるのか。",
    "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gemini-4-neon"
+   "url": "https://www.orcarouter.ai/ja/blog/gpt-ada-animating-worlds-demo"
   },
   {
-   "title": "Claude Opus 5.6 対 Claude Mythos 5.2：同じモデル、より厳しいゲート",
-   "summary": "Claude Mythos 5.2は、検証ゲートの背後にあるClaude Fable 5.2と同じモデルです。Claude Opus 5.6は半額でGA提供中、CVEスコアは91.2%です。",
+   "title": "Gemini 4 Neon 2のリーク：2度の目撃情報、それでもモデルカードは未公開",
+   "summary": "12月18日20時46分（UTC）、モデル追跡サイトのスクリーンショットに、 Google CloudのVertex AIの割り当て一覧の1行が写っていたが、それはGoogleのドキュメントのどこにも見当たらないものだった： gemini-4-neon-2-qcd 。",
    "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-mythos-5-2"
+   "url": "https://www.orcarouter.ai/ja/blog/gemini-4-neon-2-leak"
   },
   {
-   "title": "Claude Opus 5.6 対 GPT-6.1 Sol：10ポイント、8倍の請求額",
-   "summary": "Claude Opus 5.6はAA v5.1で65点、1タスクあたり$11.56。GPT-6.1 Solは非推奨でv5.1では未採点、最後のスコアは55で$1.46。8倍を払うべきはどんなときか。",
+   "title": "GLM-5.4 vs Claude Fable 5.2：オープンウェイトか、$8/$40か",
+   "summary": "GLM-5.4はAA v5.1で37点、Claude Fable 5.2は62点。タスクあたりのコストは5分の1だ。プレミアムが25ポイントを買う場面と、オープンウェイトが計算を変える場面。",
    "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gpt-6-1-sol"
+   "url": "https://www.orcarouter.ai/ja/blog/glm-5-4-vs-claude-fable-5-2"
   }
  ]
 }
