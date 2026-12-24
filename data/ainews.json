@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-25T01:05:11+09:00",
+ "updated_at": "2026-12-25T02:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Anthropicが一時4%高と上場来最高値を更新、時価総額2.09兆ドル突破 レアアース関連株は全面安",
-   "summary": "北京時間12月24日、米国株の主要3指数はそろって高く始まった。同日23時時点で、ダウ工業株30種平均は0.53%高、S&P500種指数は0.58%高、ナスダック総合指数は0.7%高となっている。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/ec8e4f78-65f5-4828-bf5d-3cf9340317f2"
+   "title": "AI Fluency講座の日本語ガイド Anthropicの4Dと全14レッスン解説",
+   "summary": "Anthropicの無料講座AI Fluencyを日本語で解説。4D（委任・説明・見極め・責任）、全14レッスンの内容と時間、演習プロンプト、動画11本の日本語音声、修了バッジまで。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/46558/ai-fluency-kouza-nihongo-4d-gaido"
   },
   {
    "title": "Claudeの文章が良くなるGitHubのスキル5選",
@@ -15,16 +15,16 @@
    "url": "https://pasqualepillitteri.it/ja/news/46510/claude-bunshou-muryou-skill-github"
   },
   {
-   "title": "OpenAIのアルトマンCEO、加州牧場に48.6億円の巨額投資―地下シェルター説も",
-   "summary": "OpenAIのアルトマンCEOが、カリフォルニア州ナパバレーの牧場の取得と改修に少なくとも3000万ドルを投じたと報じられた。太陽光発電や非常用発電機の整備も進んでおり、地下シェルターがあるとの見方も出ている。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261225/884292.html"
+   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」",
+   "summary": "【読売新聞】 【ニューヨーク＝木瀬武】米オープンＡＩは２３日、実験中のＡＩ（人工知能）が与えられた課題を後回しにし、詩や歌などの創作に没頭していた問題に関する調査報告書を公表した。同じ傾向は別の実験でも確認されており、開発段階の訓練",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00235/"
   },
   {
-   "title": "Maison AI、Googleの「Gemini-Helium」とAnthropicの「Claude-5.6-sonnet」を追加",
-   "summary": "エージェントやオートメーションの設定は、そのまま新しいモデルへ [画像1: https://prcdn.freetls.fastly.net/release_image/155665/85/155665-85-59ce6025bcc867237f181885ed32a4eb-1…",
-   "source": "Infoseek",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000085_000155665/"
+   "title": "Anthropicが一時4%高と上場来最高値を更新、時価総額2.09兆ドル突破 レアアース関連株は全面安",
+   "summary": "北京時間12月24日、米国株の主要3指数はそろって高く始まった。同日23時時点で、ダウ工業株30種平均は0.53%高、S&P500種指数は0.58%高、ナスダック総合指数は0.7%高となっている。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/ec8e4f78-65f5-4828-bf5d-3cf9340317f2"
   }
  ]
 }
