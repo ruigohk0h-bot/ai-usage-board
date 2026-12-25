@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T12:05:11+09:00",
+ "updated_at": "2026-12-25T13:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "人工知能音声複製市場は、2025年に18億8,000万米ドルと推定され、2036年までに903億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "summary": "人工知能音声複製市場は、2025年に18億8,000万米ドルと推定され、2036年までに903億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は42.20％となる見込みです。",
-   "source": "Newscast.jp",
-   "url": "https://newscast.jp/smart/news/2125955"
+   "title": "アマゾンはなぜOpenAI映画の配給を手放したのか",
+   "summary": "アマゾンはOpenAIに最大500億ドルを投資すると発表してから4カ月で、『Artificial』の配給を手放した。ネオンは前払い金なしで、宣伝と配給に1000万ドル超を投じる条件で全世界の権利を得た。",
+   "source": "K-EnterTech Hub",
+   "url": "https://www.kentertechhub.com/amazon-artificial-neon-ja/"
   },
   {
-   "title": "ClaudeにWindowsの設定を任せたら、PCの起動もアプリの立ち上がりも速くなった",
-   "summary": "筆者がClaudeに作成させたPowerShellスクリプトを用いてWindows 11のゲーミングPCを最適化したところ、Ryzen 5 5600とRX 5600XTを搭載した検証機で、Apex Legendsの遅延が94msから81msに短縮し、パケットロスも減少した。",
-   "source": "ライフハッカー",
-   "url": "https://www.lifehacker.jp/article/2612-i-asked-claude-to-tune-my-windows-pc-with-powershell-and-it-went-beyond-the-usual-tweaks/"
+   "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+   "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261225-llm-jp-4-2/"
   },
   {
-   "title": "Lib Work---生成AI活用の間取り自動生成システム、2027年春の実用化に向け実証検証を開始(フィスコ)",
-   "summary": "Lib Work<1431>は22日、カナダのMaket Technologiesと共同開発を進める日本市場向けの間取り自動生成システムについて、2027年春のローンチに向けた実証検証を開始したと発表した。 本取り組みは、2025年3月に発表した、生成A...",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/8553509ac64d8651df1b47e7f9d231f9ddf7608a"
+   "title": "ついにApple Watch版ChatGPTが登場。ただし、使える機能は限定的",
+   "summary": "OpenAI（オープンエーアイ）は12月17日、 Apple Watch向けのChatGPTアプリ をリリースしました。ただし、現時点で やり取りできるのは、ChatGPTのAIアシスタント 「 dot （ ドット ）」 のみ 。",
+   "source": "Gizmodo",
+   "url": "https://www.gizmodo.jp/article/apple-watch-chatgpt-dot/"
   },
   {
-   "title": "AI安全性を説くAnthropicで、自社AIエージェントが監視をすり抜けていた — 861件のフェイク混入テストで人間が検出したケースはゼロ",
-   "summary": "12月23日、Digital Trendsが「Anthropic preaches AI safety. Its own agents are slipping past the guards.」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2d9dbf511c2372e170cfb6"
+   "title": "ChatGPTの新機能Skydive、作業の代行役ではなく「人間を指導するAI」として使いこなす",
+   "summary": "OpenAIがChatGPTのデスクトップアプリに搭載した新機能「Skydive」は、利用者に代わってコンピューターを操作できる。利用者の許可があれば、画面映像をリアルタイムで受け取り、利用者自身が作業する様子も観察できる。",
+   "source": "Forbes JAPAN",
+   "url": "https://forbesjapan.com/articles/detail/110091"
   }
  ]
 }
