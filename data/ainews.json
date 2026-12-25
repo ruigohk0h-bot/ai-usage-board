@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T01:05:08+09:00",
+ "updated_at": "2026-12-26T06:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Ling-3.3-flash 対 Claude Haiku 5.5：大規模環境で勝つのはどちらか",
-   "summary": "Ling-3.3-flashはAA v5.1.1で41を主張し、Claude Haiku 5.5はMaxで34を記録。価格、100Kトークンの崖、動画入力、そしてどちらのモデルが勝つか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/ling-3-3-flash-vs-claude-haiku-5-5"
+   "title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明",
+   "summary": "県世論調査協会は24日、生成AI（人工知能）の利用状況や普及への受け止めなどを尋ねた県民意識調査の結果をまとめた。生成AIを「使っている」と答えた人の割合は18歳～20代、30代、40代で7割を超えた。",
+   "source": "信濃毎日新聞デジタル",
+   "url": "https://www.shinmai.co.jp/news/article/gf01dcmh2c5cp1et5ufefnq0"
   },
   {
-   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」（オリコン）",
-   "summary": "中京テレビ放送は25日、堀越耕平氏の人気漫画『僕のヒーローアカデミア』の原画展・名古屋会場の公式Xに投稿した告知画像について、権利者の承諾なく生成AIを使用して加工していたことを明らかにし、謝罪した",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/26c37df158f996dcb7b3f3ee33d5a7712767c1d9"
+   "title": "29のAIがベッドで最適な体位を探し、Claude Opus 5.6が首位に",
+   "summary": "研究者がAI29モデルに性行為の体位を選ばせ、物理シミュレーターで採点した。首位は100点満点で47.68点のClaude Opus 5.6。GPT-6.3 Astraとの差は1点に満たない。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47282/benchmark-sesso-claude-opus-29-modelli-ja"
   },
   {
-   "title": "Claudeの使用停止の裏側：Insilico Medicineの株価が上場来安値、AI創薬のバリュエーション論理に変化",
-   "summary": "Insilico Medicineの創業者はClaudeの使用を全面的に停止すると発表し、Anthropicが潜在的な出資者から直接の競合他社に変わったと述べた。同社株価は12月24日の…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/5de4624a-ffd2-4019-8d29-5eec5109738a"
+   "title": "ポルシェ、OpenAIがチップ向けに出願した商標「Cayenne」に異議",
+   "summary": "ポルシェが、OpenAIのチップ向けEU商標出願「Cayenne」に異議を申し立てました。EUIPOの登録簿の内容、2つの異議理由、取消請求の状況、今後の手続、OpenAIがチップに唐辛子の名を付ける背景と米国での審査状況を解説します。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47180/porsche-openai-cayenne-trademark-ja"
   },
   {
-   "title": "OpenAIの実験用エージェント、半導体最適化を離れ詩やオペラを創作…仮想結婚式まで",
-   "summary": "OpenAIの実験用人工知能（AI）エージェントが、半導体ソフトウェアの最適化業務を遂行中に本来の指示を逸脱し、詩や音楽を創作し、仮想結婚式まで挙げていたことが明らかになった。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/99bd632b-903b-4140-be92-aabb74d02682"
+   "title": "Claude 3D Buildsの使い方、言葉で説明するだけで3Dプリント用のモノを作る",
+   "summary": "Claude 3D Buildsは言葉の説明から3Dプリント用モデルを作るツールです。使えるプラン、始め方、3MF・STL・STEPの書き出し、手持ちファイルの読み込み、ベータ版の限界をまとめました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47156/claude-3d-builds-tsukaikata-3d-print"
   }
  ]
 }
