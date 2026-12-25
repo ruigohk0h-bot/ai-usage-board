@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-26T07:05:10+09:00",
+ "updated_at": "2026-12-26T08:05:09+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "鴻池運輸の佐藤執行役員、生成AI活用で受賞",
+   "summary": "認証・表彰 鴻池運輸は24日、同社執行役員でICT推進本部本部長兼業務改革推進本部副本部長の佐藤雅哉氏が、「CIO 50 Awards Japan 2026」で、企業や組織の変革をけん引したITリーダーに贈られる個人賞「Individual Leadership Award」を…",
+   "source": "LOGISTICS TODAY",
+   "url": "https://www.logi-today.com/1036529"
+  },
+  {
+   "title": "「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件 2枚目の写真・画像",
+   "summary": "プロシージャルコンテンツ生成(PCG)ゲームと比較することで、そのリアルな本音を浮き彫りにしています。 「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件 2枚目の写真・画像",
+   "source": "GameBusiness.jp",
+   "url": "https://www.gamebusiness.jp/article/img/2026/12/26/29364/211411.html"
+  },
   {
    "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
    "summary": "米政府監査院（GAO）は2026年、ユーザーが安全対策の障壁を回避し、AIにテロ攻撃の計画を立てさせることができるかどうかについて検証するため一連のテストを実施した。調査チームはこれに成功した。",
@@ -10,21 +22,9 @@
   },
   {
    "title": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
-   "summary": "米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始めたと発表した。作りたい音を文章で指示すれば、動画やゲームに使う効果音やBGM、環境音、セリフ、ナレ",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/f4ee7972f371685504d899798dd00cb7360cf046"
-  },
-  {
-   "title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明",
-   "summary": "県世論調査協会は24日、生成AI（人工知能）の利用状況や普及への受け止めなどを尋ねた県民意識調査の結果をまとめた。生成AIを「使っている」と答えた人の割合は18歳～20代、30代、40代で7割を超えた。",
-   "source": "信濃毎日新聞デジタル",
-   "url": "https://www.shinmai.co.jp/news/article/gf01dcmh2c5cp1et5ufefnq0"
-  },
-  {
-   "title": "Anthropic、AIが使う新言語「Rattle」を公開 なぜプログラミング言語を作り直した？（1/3 ページ）",
-   "summary": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。なぜ今、プログラミング言語そのものを作り直す必要があるのだろうか。",
-   "source": "ITmedia",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news008.html"
+   "summary": "米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始め... （CNET Japan）（チバテレ+プラス）",
+   "source": "千葉テレビ放送株式会社",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122359797"
   }
  ]
 }
