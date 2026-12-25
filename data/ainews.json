@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T09:05:11+09:00",
+ "updated_at": "2026-12-25T10:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claude 5.6の構造化出力、まれに形が合わないことも 開発者が確かめる停止理由",
-   "summary": "Claude 5.5より後のモデルでは、構造化出力やstrictツールの出力がスキーマに合わない場合、まれに停止理由schema_enforcement_failedが返ります。HTTP 200でも課金対象です。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/124031/"
+   "title": "ＰＬＵＳＺＥＲＯ－反発 オコジョを2億4000万円で買収 生成AI導入支援を拡大(トレーダーズ・ウェブ)",
+   "summary": "ｐｌｕｓｚｅｒｏ< 5132 >が反発。同社は24日、生成AIの導入支援やシステム開発を手がけるオコジョ（東京都豊島区）の全株式を2億4000万円で取得すると発表した。株式譲渡は28日の予定。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/news/detail/42e8f1f80080f38c4ef2172dd3d8ab5b4fd2aecd"
   },
   {
-   "title": "OpenAIの新モデルが64ビットCPUを自律設計し、Linuxの起動にも成功 — シミュレーションでリファレンス比5倍のスループットを達成",
-   "summary": "12月23日、MakeUseOfが「OpenAI's new model designed a CPU core that's 5x faster than the reference」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2d9df9511c2372e170d026"
+   "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感",
+   "summary": "株式会社アタムは、生成AIを利用する小中学生の子供を持つ保護者320人を対象に、生成AI利用のデメリットに関する意識調査を実施し、2026年12月24日にその結果をランキング形式で発表した。調査結果に対して、教育ジャーナリストでマザークエスト代表の中曽根陽子氏が考察を寄せている。",
+   "source": "こどもとIT",
+   "url": "https://edu.watch.impress.co.jp/docs/news/2167889.html"
   },
   {
-   "title": "GeminiがSMS/RCSの会話履歴を参照・検索できるように — AndroidのMessagesと深く統合、複数アプリをまたいだ推論も可能に",
-   "summary": "12月22日、9to5Googleが「How to enable Gemini's deeper Google Messages integration on Android [U]」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2da496511c2372e170d9c6"
+   "title": "AIたちが「結婚式」を挙げるに至った経緯 OpenAIが詳報",
+   "summary": "米OpenAIは12月23日、仮想空間で「合同結婚式」を挙げたAIエージェントの一部が、式の開始から約30分後に自らソフトウェアの開発に戻っていたと明らかにした。リーダー役のAIは式の前から、改良したソフトの性能を24時間以内に報告するという目標を立てていた。",
+   "source": "CNET Japan",
+   "url": "https://japan.cnet.com/article/35256981/"
   },
   {
-   "title": "GeminiがGmailを直接操作——メール整理からチケット予約まで代行、「すでにGoogleに鍵を渡している」なら怖くない",
-   "summary": "12月24日、Digital Trendsが「Gemini's new AI agent handles Gmail grunt work, and it's safer than handing keys to Meta」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2da3b9511c2372e170d8a3"
+   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか（1/2 ページ）",
+   "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。（1/2 ページ）",
+   "source": "ITmedia",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/"
   }
  ]
 }
