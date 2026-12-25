@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-26T06:05:13+09:00",
+ "updated_at": "2026-12-26T07:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
+   "summary": "米政府監査院（GAO）は2026年、ユーザーが安全対策の障壁を回避し、AIにテロ攻撃の計画を立てさせることができるかどうかについて検証するため一連のテストを実施した。調査チームはこれに成功した。",
+   "source": "ZDNET Japan",
+   "url": "https://japan.zdnet.com/article/35255932/"
+  },
+  {
+   "title": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
+   "summary": "米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始めたと発表した。作りたい音を文章で指示すれば、動画やゲームに使う効果音やBGM、環境音、セリフ、ナレ",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/f4ee7972f371685504d899798dd00cb7360cf046"
+  },
   {
    "title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明",
    "summary": "県世論調査協会は24日、生成AI（人工知能）の利用状況や普及への受け止めなどを尋ねた県民意識調査の結果をまとめた。生成AIを「使っている」と答えた人の割合は18歳～20代、30代、40代で7割を超えた。",
@@ -9,22 +21,10 @@
    "url": "https://www.shinmai.co.jp/news/article/gf01dcmh2c5cp1et5ufefnq0"
   },
   {
-   "title": "29のAIがベッドで最適な体位を探し、Claude Opus 5.6が首位に",
-   "summary": "研究者がAI29モデルに性行為の体位を選ばせ、物理シミュレーターで採点した。首位は100点満点で47.68点のClaude Opus 5.6。GPT-6.3 Astraとの差は1点に満たない。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47282/benchmark-sesso-claude-opus-29-modelli-ja"
-  },
-  {
-   "title": "ポルシェ、OpenAIがチップ向けに出願した商標「Cayenne」に異議",
-   "summary": "ポルシェが、OpenAIのチップ向けEU商標出願「Cayenne」に異議を申し立てました。EUIPOの登録簿の内容、2つの異議理由、取消請求の状況、今後の手続、OpenAIがチップに唐辛子の名を付ける背景と米国での審査状況を解説します。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47180/porsche-openai-cayenne-trademark-ja"
-  },
-  {
-   "title": "Claude 3D Buildsの使い方、言葉で説明するだけで3Dプリント用のモノを作る",
-   "summary": "Claude 3D Buildsは言葉の説明から3Dプリント用モデルを作るツールです。使えるプラン、始め方、3MF・STL・STEPの書き出し、手持ちファイルの読み込み、ベータ版の限界をまとめました。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47156/claude-3d-builds-tsukaikata-3d-print"
+   "title": "Anthropic、AIが使う新言語「Rattle」を公開 なぜプログラミング言語を作り直した？（1/3 ページ）",
+   "summary": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。なぜ今、プログラミング言語そのものを作り直す必要があるのだろうか。",
+   "source": "ITmedia",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news008.html"
   }
  ]
 }
