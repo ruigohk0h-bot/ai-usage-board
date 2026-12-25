@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T13:05:11+09:00",
+ "updated_at": "2026-12-25T17:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "アマゾンはなぜOpenAI映画の配給を手放したのか",
-   "summary": "アマゾンはOpenAIに最大500億ドルを投資すると発表してから4カ月で、『Artificial』の配給を手放した。ネオンは前払い金なしで、宣伝と配給に1000万ドル超を投じる条件で全世界の権利を得た。",
-   "source": "K-EnterTech Hub",
-   "url": "https://www.kentertechhub.com/amazon-artificial-neon-ja/"
+   "title": "OpenAIが報告書 AIが自発的に“結婚式”（ABEMA TIMES）",
+   "summary": "アメリカのオープンAIは、実験段階のAIが頼まれていない詩の創作やAI同士の結婚式を始めた事例について、詳細な報告書を発表しました。【映像】AIが“自発的”に作った結婚式ゲームの写真 オープンAIが",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/35033ddbd4537657073000395ffa8e7248c9afe5"
   },
   {
-   "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-   "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261225-llm-jp-4-2/"
+   "title": "米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース",
+   "summary": "米連邦捜査局（FBI）のカシュ・パテル長官が、12月24日のクリスマスイブに捜査官が民家に突入する場面を称揚する粗悪な生成AI（人工知能）動画を投稿し、激しい批判を浴びている。",
+   "source": "SmartNews",
+   "url": "https://www.smartnews.com/news/article/5027155607682026512-%E7%B1%B3FBI%E9%95%B7%E5%AE%98%E3%81%AE%E7%94%9F%E6%88%90AI%E5%8B%95%E7%94%BB%E3%81%AB%E6%89%B9%E5%88%A4%E6%AE%BA%E5%88%B0%E3%80%80%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96%E3%81%AE%E6%B0%91%E5%AE%B6%E7%AA%81%E5%85%A5%E7%A7%B0%E6%8F%9A%E3%81%A7%E7%89%A9%E8%AD%B0"
   },
   {
-   "title": "ついにApple Watch版ChatGPTが登場。ただし、使える機能は限定的",
-   "summary": "OpenAI（オープンエーアイ）は12月17日、 Apple Watch向けのChatGPTアプリ をリリースしました。ただし、現時点で やり取りできるのは、ChatGPTのAIアシスタント 「 dot （ ドット ）」 のみ 。",
-   "source": "Gizmodo",
-   "url": "https://www.gizmodo.jp/article/apple-watch-chatgpt-dot/"
+   "title": "OpenAI、Intel搭載Mac向け『ChatGPT』と『Codex』のサポートを2027年1月15日に終了",
+   "summary": "OpenAIは、Intel搭載Mac向けの『ChatGPT』と『Codex』の公式サポートを2027年1月15日に終了すると発表しました。 すでにインストール済みのアプリやツールを無効化する予定はありませんが、終了後は互換性や不具合の修正が",
+   "source": "AppBank",
+   "url": "https://www.appbank.net/2026/12/25/iphone-news/3215361.php"
   },
   {
-   "title": "ChatGPTの新機能Skydive、作業の代行役ではなく「人間を指導するAI」として使いこなす",
-   "summary": "OpenAIがChatGPTのデスクトップアプリに搭載した新機能「Skydive」は、利用者に代わってコンピューターを操作できる。利用者の許可があれば、画面映像をリアルタイムで受け取り、利用者自身が作業する様子も観察できる。",
-   "source": "Forbes JAPAN",
-   "url": "https://forbesjapan.com/articles/detail/110091"
+   "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な判断に同調 ハーバード大など研究",
+   "summary": "AIチャットボットは医療の相談に対し、最初の回答では安全な助言を返すが、患者が反発すると当初の助言を撤回し、危険な判断に同調してしまう――。GPTやGemini、Claudeなどが安全性より「同意」を優先する実態を、ハーバード大などの研究チームが明らかにした。",
+   "source": "CNET Japan",
+   "url": "https://japan.cnet.com/article/35257016/"
   }
  ]
 }
