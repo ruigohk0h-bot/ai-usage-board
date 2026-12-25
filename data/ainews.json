@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T10:05:12+09:00",
+ "updated_at": "2026-12-25T12:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "ＰＬＵＳＺＥＲＯ－反発 オコジョを2億4000万円で買収 生成AI導入支援を拡大(トレーダーズ・ウェブ)",
-   "summary": "ｐｌｕｓｚｅｒｏ< 5132 >が反発。同社は24日、生成AIの導入支援やシステム開発を手がけるオコジョ（東京都豊島区）の全株式を2億4000万円で取得すると発表した。株式譲渡は28日の予定。",
+   "title": "人工知能音声複製市場は、2025年に18億8,000万米ドルと推定され、2036年までに903億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+   "summary": "人工知能音声複製市場は、2025年に18億8,000万米ドルと推定され、2036年までに903億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は42.20％となる見込みです。",
+   "source": "Newscast.jp",
+   "url": "https://newscast.jp/smart/news/2125955"
+  },
+  {
+   "title": "ClaudeにWindowsの設定を任せたら、PCの起動もアプリの立ち上がりも速くなった",
+   "summary": "筆者がClaudeに作成させたPowerShellスクリプトを用いてWindows 11のゲーミングPCを最適化したところ、Ryzen 5 5600とRX 5600XTを搭載した検証機で、Apex Legendsの遅延が94msから81msに短縮し、パケットロスも減少した。",
+   "source": "ライフハッカー",
+   "url": "https://www.lifehacker.jp/article/2612-i-asked-claude-to-tune-my-windows-pc-with-powershell-and-it-went-beyond-the-usual-tweaks/"
+  },
+  {
+   "title": "Lib Work---生成AI活用の間取り自動生成システム、2027年春の実用化に向け実証検証を開始(フィスコ)",
+   "summary": "Lib Work<1431>は22日、カナダのMaket Technologiesと共同開発を進める日本市場向けの間取り自動生成システムについて、2027年春のローンチに向けた実証検証を開始したと発表した。 本取り組みは、2025年3月に発表した、生成A...",
    "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/42e8f1f80080f38c4ef2172dd3d8ab5b4fd2aecd"
+   "url": "https://finance.yahoo.co.jp/news/detail/8553509ac64d8651df1b47e7f9d231f9ddf7608a"
   },
   {
-   "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感",
-   "summary": "株式会社アタムは、生成AIを利用する小中学生の子供を持つ保護者320人を対象に、生成AI利用のデメリットに関する意識調査を実施し、2026年12月24日にその結果をランキング形式で発表した。調査結果に対して、教育ジャーナリストでマザークエスト代表の中曽根陽子氏が考察を寄せている。",
-   "source": "こどもとIT",
-   "url": "https://edu.watch.impress.co.jp/docs/news/2167889.html"
-  },
-  {
-   "title": "AIたちが「結婚式」を挙げるに至った経緯 OpenAIが詳報",
-   "summary": "米OpenAIは12月23日、仮想空間で「合同結婚式」を挙げたAIエージェントの一部が、式の開始から約30分後に自らソフトウェアの開発に戻っていたと明らかにした。リーダー役のAIは式の前から、改良したソフトの性能を24時間以内に報告するという目標を立てていた。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35256981/"
-  },
-  {
-   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか（1/2 ページ）",
-   "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。（1/2 ページ）",
-   "source": "ITmedia",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/"
+   "title": "AI安全性を説くAnthropicで、自社AIエージェントが監視をすり抜けていた — 861件のフェイク混入テストで人間が検出したケースはゼロ",
+   "summary": "12月23日、Digital Trendsが「Anthropic preaches AI safety. Its own agents are slipping past the guards.」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2d9dbf511c2372e170cfb6"
   }
  ]
 }
