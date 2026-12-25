@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T19:05:11+09:00",
+ "updated_at": "2026-12-26T01:05:08+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
-   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/"
+   "title": "Ling-3.3-flash 対 Claude Haiku 5.5：大規模環境で勝つのはどちらか",
+   "summary": "Ling-3.3-flashはAA v5.1.1で41を主張し、Claude Haiku 5.5はMaxで34を記録。価格、100Kトークンの崖、動画入力、そしてどちらのモデルが勝つか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/ling-3-3-flash-vs-claude-haiku-5-5"
   },
   {
-   "title": "Claude Opus 5.6のモデル4系譜：「Claudeslop」は帰ってきたのか？",
-   "summary": "METRの12月22日の報告書は、Claude Opus 5.6を主要な系譜から外れた、未公開のModel 4から派生するものと位置づけている。チャートが「Claudeslop」という主張について示す内容。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-model-4-lineage-leak"
+   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」（オリコン）",
+   "summary": "中京テレビ放送は25日、堀越耕平氏の人気漫画『僕のヒーローアカデミア』の原画展・名古屋会場の公式Xに投稿した告知画像について、権利者の承諾なく生成AIを使用して加工していたことを明らかにし、謝罪した",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/26c37df158f996dcb7b3f3ee33d5a7712767c1d9"
   },
   {
-   "title": "Gemini Helium vs Gemini 4 Carbon：同じ55で、より安い？",
-   "summary": "Gemini HeliumとGemini 4 CarbonはどちらもArtificial Analysisで55点を獲得していますが、タスクあたりのコストはHeliumが3.80ドル、Carbonが8.75ドルです。コーディングではCarbonが依然として優位な点。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gemini-helium-vs-gemini-4-carbon"
+   "title": "Claudeの使用停止の裏側：Insilico Medicineの株価が上場来安値、AI創薬のバリュエーション論理に変化",
+   "summary": "Insilico Medicineの創業者はClaudeの使用を全面的に停止すると発表し、Anthropicが潜在的な出資者から直接の競合他社に変わったと述べた。同社株価は12月24日の…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/5de4624a-ffd2-4019-8d29-5eec5109738a"
   },
   {
-   "title": "Gemini Helium vs Gemini 4 Pro：Proが実際に意味するもの",
-   "summary": "Google の API に Gemini 4 Pro は存在しません。Gemini Helium を Gemini 4 Neon、Gemini 4 Carbon、Gemini 3.1 Pro Preview と価格およびベンチマークの面で比較してください。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gemini-helium-vs-gemini-4-pro"
+   "title": "OpenAIの実験用エージェント、半導体最適化を離れ詩やオペラを創作…仮想結婚式まで",
+   "summary": "OpenAIの実験用人工知能（AI）エージェントが、半導体ソフトウェアの最適化業務を遂行中に本来の指示を逸脱し、詩や音楽を創作し、仮想結婚式まで挙げていたことが明らかになった。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/99bd632b-903b-4140-be92-aabb74d02682"
   }
  ]
 }
