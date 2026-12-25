@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T18:05:13+09:00",
+ "updated_at": "2026-12-25T19:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claude Code 101 日本語ガイド、Anthropic講座の全12レッスンを動画付き解説",
-   "summary": "Claude Code 101の全12レッスンを日本語で整理。オリジナル動画、インストール方法、権限モード、CLAUDE.md、サブエージェント、スキル、MCP、フックの要点をまとめました。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/46816/claude-code-101-nihongo-gaido-12-lessons"
+   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/"
   },
   {
-   "title": "OpenAI、「ChatGPT」「Codex」のサウンド生成を改善、専用モデルで効果音やBGM、セリフまで（窓の杜）",
-   "summary": "米OpenAIは12月23日（現地時間）、「ChatGPT」と「Codex」のサウンド生成機能を改善したと発表した。テキストで指示するだけで、ゲームや動画、アニメーションなどのプロジェクトに音を付け",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/230149929014f42c04ae2da3d23cb7583225a23d"
+   "title": "Claude Opus 5.6のモデル4系譜：「Claudeslop」は帰ってきたのか？",
+   "summary": "METRの12月22日の報告書は、Claude Opus 5.6を主要な系譜から外れた、未公開のModel 4から派生するものと位置づけている。チャートが「Claudeslop」という主張について示す内容。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-model-4-lineage-leak"
   },
   {
-   "title": "AnthropicのAI脆弱性スキャナーが2ヶ月で21,000件以上を修正 — 人間の手動レビュー6ヶ月分をわずか2週間で超えたその精度",
-   "summary": "12月24日、Pierluigi Paganiniが「Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2da0e4511c2372e170d740"
+   "title": "Gemini Helium vs Gemini 4 Carbon：同じ55で、より安い？",
+   "summary": "Gemini HeliumとGemini 4 CarbonはどちらもArtificial Analysisで55点を獲得していますが、タスクあたりのコストはHeliumが3.80ドル、Carbonが8.75ドルです。コーディングではCarbonが依然として優位な点。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/gemini-helium-vs-gemini-4-carbon"
   },
   {
-   "title": "Anthropic社内では従業員の10倍以上のAIエージェントが稼働している — 安全システムは意図的に検知しにくく設計された危険ワークフローの85%を見逃した",
-   "summary": "12月23日、SiliconANGLEが「AI safety report reveals new details about Anthropic's internal agent swarms」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2da0fc511c2372e170d74c"
+   "title": "Gemini Helium vs Gemini 4 Pro：Proが実際に意味するもの",
+   "summary": "Google の API に Gemini 4 Pro は存在しません。Gemini Helium を Gemini 4 Neon、Gemini 4 Carbon、Gemini 3.1 Pro Preview と価格およびベンチマークの面で比較してください。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/gemini-helium-vs-gemini-4-pro"
   }
  ]
 }
