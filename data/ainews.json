@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T08:05:13+09:00",
+ "updated_at": "2026-12-25T09:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Gemini Taskで始める親子の成長ジャーナリング 子供の「できた！」を未来につなげよう！",
-   "summary": "私自身、3人の子供を育てていますが、日々の生活に追われていると、子供たちの小さな成長を振り返る機会は意外と少ないものです。以前はできなかったことが、いつの間にか当たり前にできるようになっている。そんな成長も、改めて言葉にしなければ見過ごしてしまうかもしれません。",
-   "source": "こどもとIT",
-   "url": "https://edu.watch.impress.co.jp/docs/serial/educaition-times/2166342.html"
+   "title": "Claude 5.6の構造化出力、まれに形が合わないことも 開発者が確かめる停止理由",
+   "summary": "Claude 5.5より後のモデルでは、構造化出力やstrictツールの出力がスキーマに合わない場合、まれに停止理由schema_enforcement_failedが返ります。HTTP 200でも課金対象です。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/124031/"
   },
   {
-   "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報（ITmedia NEWS）",
-   "summary": "米OpenAIは12月23日（現地時間）、社内の実験用AIモデル「EIM-1」（Experimental Internal Model 1）を使ったエージェント群が、自発的に作曲や詩作、小型言語モデ",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/353d6f8d70bec5722e339a5839bd937c2f1a2f2d"
+   "title": "OpenAIの新モデルが64ビットCPUを自律設計し、Linuxの起動にも成功 — シミュレーションでリファレンス比5倍のスループットを達成",
+   "summary": "12月23日、MakeUseOfが「OpenAI's new model designed a CPU core that's 5x faster than the reference」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2d9df9511c2372e170d026"
   },
   {
-   "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
-   "summary": "関西大学総合情報学部の古谷嘉一郎教授、北海学園大学経営学部の田中勝則教授らは、カタールのハマド・ビン・ハリファ大学および英国のボーンマス大学との国際共同研究により、対話型生成AIへの依存傾向を測定する心理尺度の日本語版を […]",
-   "source": "教育家庭新聞社",
-   "url": "https://www.kknews.co.jp/news/20261225o04"
+   "title": "GeminiがSMS/RCSの会話履歴を参照・検索できるように — AndroidのMessagesと深く統合、複数アプリをまたいだ推論も可能に",
+   "summary": "12月22日、9to5Googleが「How to enable Gemini's deeper Google Messages integration on Android [U]」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2da496511c2372e170d9c6"
   },
   {
-   "title": "「汝、殺すなかれ」…アンソロピックはClaudeの「戒律」をわずか1年で改定せざるを得なかった",
-   "summary": "アンソロピックが、AIモデル「Claude」が遵守すべき価値観を定めた「Claudeの憲法」を改定しました。モデルの行動訓練方法を規定するために使用する文書で、AIモデルの自律的能力の急速な向上に対する懸念を受けた内容となっています。",
-   "source": "Business Insider Japan",
-   "url": "https://www.businessinsider.jp/article/2612-anthropic-claude-constitution-hard-restraints-dont-kill-humanity/"
+   "title": "GeminiがGmailを直接操作——メール整理からチケット予約まで代行、「すでにGoogleに鍵を渡している」なら怖くない",
+   "summary": "12月24日、Digital Trendsが「Gemini's new AI agent handles Gmail grunt work, and it's safer than handing keys to Meta」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2da3b9511c2372e170d8a3"
   }
  ]
 }
