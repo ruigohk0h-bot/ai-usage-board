@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-25T17:05:10+09:00",
+ "updated_at": "2026-12-25T18:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAIが報告書 AIが自発的に“結婚式”（ABEMA TIMES）",
-   "summary": "アメリカのオープンAIは、実験段階のAIが頼まれていない詩の創作やAI同士の結婚式を始めた事例について、詳細な報告書を発表しました。【映像】AIが“自発的”に作った結婚式ゲームの写真 オープンAIが",
+   "title": "Claude Code 101 日本語ガイド、Anthropic講座の全12レッスンを動画付き解説",
+   "summary": "Claude Code 101の全12レッスンを日本語で整理。オリジナル動画、インストール方法、権限モード、CLAUDE.md、サブエージェント、スキル、MCP、フックの要点をまとめました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/46816/claude-code-101-nihongo-gaido-12-lessons"
+  },
+  {
+   "title": "OpenAI、「ChatGPT」「Codex」のサウンド生成を改善、専用モデルで効果音やBGM、セリフまで（窓の杜）",
+   "summary": "米OpenAIは12月23日（現地時間）、「ChatGPT」と「Codex」のサウンド生成機能を改善したと発表した。テキストで指示するだけで、ゲームや動画、アニメーションなどのプロジェクトに音を付け",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/35033ddbd4537657073000395ffa8e7248c9afe5"
+   "url": "https://news.yahoo.co.jp/articles/230149929014f42c04ae2da3d23cb7583225a23d"
   },
   {
-   "title": "米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース",
-   "summary": "米連邦捜査局（FBI）のカシュ・パテル長官が、12月24日のクリスマスイブに捜査官が民家に突入する場面を称揚する粗悪な生成AI（人工知能）動画を投稿し、激しい批判を浴びている。",
-   "source": "SmartNews",
-   "url": "https://www.smartnews.com/news/article/5027155607682026512-%E7%B1%B3FBI%E9%95%B7%E5%AE%98%E3%81%AE%E7%94%9F%E6%88%90AI%E5%8B%95%E7%94%BB%E3%81%AB%E6%89%B9%E5%88%A4%E6%AE%BA%E5%88%B0%E3%80%80%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96%E3%81%AE%E6%B0%91%E5%AE%B6%E7%AA%81%E5%85%A5%E7%A7%B0%E6%8F%9A%E3%81%A7%E7%89%A9%E8%AD%B0"
+   "title": "AnthropicのAI脆弱性スキャナーが2ヶ月で21,000件以上を修正 — 人間の手動レビュー6ヶ月分をわずか2週間で超えたその精度",
+   "summary": "12月24日、Pierluigi Paganiniが「Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2da0e4511c2372e170d740"
   },
   {
-   "title": "OpenAI、Intel搭載Mac向け『ChatGPT』と『Codex』のサポートを2027年1月15日に終了",
-   "summary": "OpenAIは、Intel搭載Mac向けの『ChatGPT』と『Codex』の公式サポートを2027年1月15日に終了すると発表しました。 すでにインストール済みのアプリやツールを無効化する予定はありませんが、終了後は互換性や不具合の修正が",
-   "source": "AppBank",
-   "url": "https://www.appbank.net/2026/12/25/iphone-news/3215361.php"
-  },
-  {
-   "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な判断に同調 ハーバード大など研究",
-   "summary": "AIチャットボットは医療の相談に対し、最初の回答では安全な助言を返すが、患者が反発すると当初の助言を撤回し、危険な判断に同調してしまう――。GPTやGemini、Claudeなどが安全性より「同意」を優先する実態を、ハーバード大などの研究チームが明らかにした。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35257016/"
+   "title": "Anthropic社内では従業員の10倍以上のAIエージェントが稼働している — 安全システムは意図的に検知しにくく設計された危険ワークフローの85%を見逃した",
+   "summary": "12月23日、SiliconANGLEが「AI safety report reveals new details about Anthropic's internal agent swarms」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2da0fc511c2372e170d74c"
   }
  ]
 }
