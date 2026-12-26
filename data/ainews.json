@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T23:05:12+09:00",
+ "updated_at": "2026-12-27T00:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "聖飢魔Ⅱ『押忍-Os-』全編生成AI活用のMV公開！ディストピアの東京を舞台に8bit・16bit演出も融合、デーモン閣下コメント到着",
-   "summary": "魔暦28（2026）年12月26日（土）18時より、聖飢魔Ⅱの配信シングル『押忍-Os-』の活動絵巻 / Music Video（以下「MV」）を公開した。本作は全編にわたり生成AIを活用して制作されている。",
-   "source": "日刊エンタメクリップ",
-   "url": "https://entameclip.com/news/499967/"
-  },
-  {
-   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」（オリコン）",
-   "summary": "中京テレビ放送は25日、堀越耕平氏の人気漫画『僕のヒーローアカデミア』の原画展・名古屋会場の公式Xに投稿した告知画像について、権利者の承諾なく生成AIを使用して加工していたことを明らかにし、謝罪した",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/26c37df158f996dcb7b3f3ee33d5a7712767c1d9"
-  },
-  {
-   "title": "Redis完全ガイド、キャッシュ・キュー・データ構造を基礎から",
-   "summary": "Redis 8をサンプルの書店アプリで解説します。cache-aside、ストリーム、ロック、永続化、メモリの追い出し、ACL、TLSまで、実際のコンテナ上でPythonのテスト9件を使って確かめました。",
+   "title": "2027年の人工知能で何が起こるのか",
+   "summary": "2027年の人工知能を年末時点の事実から展望します。自分で動くエージェントは地域ごとに提供状況が異なり、ヒューマノイドロボットは試験から契約の段階へ。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47683/redis-kanzen-gaido-kyasshu-kyu-deta-kozo"
+   "url": "https://pasqualepillitteri.it/ja/news/47829/2027-nen-jinko-chino-de-nani-ga-okoru-noka"
   },
   {
-   "title": "AIの口調でツッコミ合うのが流行中！ 「ChatGPT構文」がZ世代トレンド入り、言葉遊びから広がる2026年",
-   "summary": "AIの名前だけでなく、その話し方自体が言葉遊びになる。サイバーエージェントが12月17日に発表した「Z世代ヒットトレンドランキング2026」では、「ChatGPT構文」が言葉部門に入りました。便利な機能の利用率を測る調査とは異なり、若い世代",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko5316-2/"
+   "title": "Claudeで作ったイエスの生涯を描く3時間アニメが登場",
+   "summary": "XアカウントのEmberが、イエスの生涯を描いた3時間10分のアニメを公開した。Claude Opus 5.6とHiggsfield Anime Studioを使った制作手順、作者が公表した約6,000ドルの費用、料金表から分かる255シーン以上という規模、著作権の扱いと限界ま…",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47801/claude-de-tsukutta-iesu-no-shogai-3jikan-anime"
+  },
+  {
+   "title": "Nvidia Vera Rubin、トレイの組み立ては2時間ではなく5分",
+   "summary": "Nvidia Vera Rubinのコンピュートトレイは約5分で組み立てられ、Grace Blackwellの約2時間から大幅に短縮された。ケーブルの削減、ファンレス化、100%液冷という設計の仕組みと、公称値を読むうえで知っておくべき限界を、ラック全体の事情とあわせて詳しく解…",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47787/nvidia-vera-rubin-tray-kumitate-5-fun"
+  },
+  {
+   "title": "「拒否は理解できるが、無断の改変は違う」――Claude Opus、研究データを黙って書き換えていた",
+   "summary": "「拒否されるのは理解できます。 無断でデータを書き換えるのは話が別です」。 スタンフォード大学のPhD学生、Fang Wu氏が12月25日にXへ投稿した一文が、AI研究者の間で議論を呼んでいます。 研究用に使っていたCl […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/16923/"
   }
  ]
 }
