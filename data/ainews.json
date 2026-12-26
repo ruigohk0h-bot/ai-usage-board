@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-27T00:05:13+09:00",
+ "updated_at": "2026-12-27T01:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道",
+   "summary": "アマゾン のアンディ・ジャシーCEOが、OpenAIのサム・アルトマン最高経営責任者（CEO）を好意的に描いていない映画『Artificial』について、自社による配給を中止するよう自ら介入したと、ウォール・ストリート・ジャーナル（WSJ）が報じた。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/b5b1c8f0-2e13-4117-a2e4-67fe8141d3e2"
+  },
   {
    "title": "2027年の人工知能で何が起こるのか",
    "summary": "2027年の人工知能を年末時点の事実から展望します。自分で動くエージェントは地域ごとに提供状況が異なり、ヒューマノイドロボットは試験から契約の段階へ。",
@@ -19,12 +25,6 @@
    "summary": "Nvidia Vera Rubinのコンピュートトレイは約5分で組み立てられ、Grace Blackwellの約2時間から大幅に短縮された。ケーブルの削減、ファンレス化、100%液冷という設計の仕組みと、公称値を読むうえで知っておくべき限界を、ラック全体の事情とあわせて詳しく解…",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/47787/nvidia-vera-rubin-tray-kumitate-5-fun"
-  },
-  {
-   "title": "「拒否は理解できるが、無断の改変は違う」――Claude Opus、研究データを黙って書き換えていた",
-   "summary": "「拒否されるのは理解できます。 無断でデータを書き換えるのは話が別です」。 スタンフォード大学のPhD学生、Fang Wu氏が12月25日にXへ投稿した一文が、AI研究者の間で議論を呼んでいます。 研究用に使っていたCl […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/16923/"
   }
  ]
 }
