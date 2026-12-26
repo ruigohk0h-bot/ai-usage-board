@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T07:05:16+09:00",
+ "updated_at": "2026-12-27T08:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Outlookでメールの送信予約をする方法",
-   "summary": "Outlookのメール送信予約のやり方を、新しいOutlook、Web版、Mac、従来のOutlookごとに解説。予約したメールの確認や時刻の変更、送信されないときの対処もわかります。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48086/how-to-schedule-an-email-in-outlook-ja"
+   "title": "Geminiの「Gem」は18歳以上で終了、「スキル」へ 移ったかを確かめる4つの手順",
+   "summary": "18歳以上の個人向けGeminiの「Gem」は12月17日が削除の日程でした。スキルへの移行後に確かめたい、一覧、無効の下書き、移らないファイル、共有されたGemの4点と、仕事用・学校用アカウントの移行時期、日本語で使うときの注意をGoogleの公式ヘルプをもとに整理します。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/124351/"
   },
   {
-   "title": "Googleアプリのベータ版を試す方法、PlayストアからChromeまで",
-   "summary": "Googleのベータテストは、開発者でなくても参加できます。必要なのはGoogleアカウントと、スマートフォンのPlayストアのアプリ詳細ページにある「ベータ版プログラムに参加」だけです。",
+   "title": "sshsは~/.ssh/configを使うターミナルSSH管理ツール",
+   "summary": "sshsはRustで書かれた無料ソフトで、 ~/.ssh/config ファイルを読み込み 、定義されたサーバーを表で表示して、選んだサーバーにEnterキーで接続します。コードは quantumsheepのGitHubリポジトリ でMITライセンスとして公開されています。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48095/google-app-beta-tamesu"
+   "url": "https://pasqualepillitteri.it/ja/news/48193/sshs-terminal-ssh-kanri-tool"
   },
   {
-   "title": "ManusのChrome拡張機能、入れ方と読み取れる情報",
-   "summary": "ManusのChrome拡張機能は正式名称を「Manus AI Browser Operator」といい、無料でインストールでき、Manusのエージェントがあなたのブラウザの中で作業できるようになる。",
+   "title": "PDFの文字を無料で編集する方法まとめ",
+   "summary": "PDFはWord文書のように段落を保持していません。保持しているのはページ上の描画情報で、文字は正確な座標に配置されています。Stirling PDFの開発者も、これを理由に 文章の書き換えはエディタで最も作るのが難しい機能 だと説明しています。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48061/manus-chrome-kakucho-kinou"
+   "url": "https://pasqualepillitteri.it/ja/news/48185/pdf-moji-henshu-muryo"
   },
   {
-   "title": "Outlookでメールの送信を取り消す方法と取り消せないときの対処",
-   "summary": "Outlookで送ったメールを取り消せるのは、同じ組織のMicrosoft 365アカウント宛てで未読の場合です。新しいOutlook、従来のOutlook、Macの手順と、送信を元に戻す設定を説明します。",
+   "title": "WinslopでWindows 11の不要アプリとAI機能を削除",
+   "summary": "クリックする前に、この違いを知っておく必要があります。WinslopとWinslopr名義の最後の版はソースコードを読めますが、FluentTweakerはリポジトリにソースがありません。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48036/how-to-recall-an-email-in-outlook-and-unsend-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/48189/winslop-windows-11-debloat-tsukaikata"
   }
  ]
 }
