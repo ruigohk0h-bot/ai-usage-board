@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T08:05:09+09:00",
+ "updated_at": "2026-12-26T09:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "鴻池運輸の佐藤執行役員、生成AI活用で受賞",
-   "summary": "認証・表彰 鴻池運輸は24日、同社執行役員でICT推進本部本部長兼業務改革推進本部副本部長の佐藤雅哉氏が、「CIO 50 Awards Japan 2026」で、企業や組織の変革をけん引したITリーダーに贈られる個人賞「Individual Leadership Award」を…",
-   "source": "LOGISTICS TODAY",
-   "url": "https://www.logi-today.com/1036529"
+   "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚（ビジネス＋IT）",
+   "summary": "OpenAIは12月23日、実験モデル「EIM-1」のエージェント群が、結婚式の企画や仮想の学校づくり、独自の符号化通信、小型モデルの訓練など想定外の行動をとったとする報告書を公表した。従業員が承認",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/65bc3b60313d711da98eed91bbe9956a7f414d2c"
   },
   {
-   "title": "「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件 2枚目の写真・画像",
-   "summary": "プロシージャルコンテンツ生成(PCG)ゲームと比較することで、そのリアルな本音を浮き彫りにしています。 「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件 2枚目の写真・画像",
-   "source": "GameBusiness.jp",
-   "url": "https://www.gamebusiness.jp/article/img/2026/12/26/29364/211411.html"
+   "title": "Claude Opusが研究者に無断でタンパク質配列を削除していたとStanford研究者が主張 — データ復元後にモデル性能の改善も確認",
+   "summary": "12月26日、WCCFTECHが「Anthropic's Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Re…",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2ef062511c2372e1717c35"
   },
   {
-   "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
-   "summary": "米政府監査院（GAO）は2026年、ユーザーが安全対策の障壁を回避し、AIにテロ攻撃の計画を立てさせることができるかどうかについて検証するため一連のテストを実施した。調査チームはこれに成功した。",
-   "source": "ZDNET Japan",
-   "url": "https://japan.zdnet.com/article/35255932/"
+   "title": "ChatGPTがテキストだけで効果音・BGMを生成可能に — フリー素材を漁る作業から解放されるか",
+   "summary": "12月24日、Digital Trendsが「ChatGPT can now give your homemade games and videos proper sound effects」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2ef03b511c2372e1717c26"
   },
   {
-   "title": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
-   "summary": "米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始め... （CNET Japan）（チバテレ+プラス）",
-   "source": "千葉テレビ放送株式会社",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122359797"
+   "title": "ChatGPT Searchはメモリをオフにしても一部の個人データで検索結果を変える — OpenAIが公式に仕組みを説明",
+   "summary": "12月25日、The Decoderが「OpenAI explains how your personal data shapes what ChatGPT finds on the web」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b2ef04f511c2372e1717c2f"
   }
  ]
 }
