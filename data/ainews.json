@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T19:05:13+09:00",
+ "updated_at": "2026-12-26T20:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "RTX 5060・5070の新しいPCで最初に動かすローカルAIモデル",
-   "summary": "VRAM 8GBならGemma 4 E4B、12GBならGemma 4 12Bから始めます。GGUFのファイルサイズ、LM StudioとOllamaのコマンド、デスクトップとノートのRTX 5060・5070の限界をまとめました。",
+   "title": "2027年の祝日と連休はいつ 日本の有給の取り方カレンダー",
+   "summary": "2027年の日本の祝日と連休を曜日つきの一覧で整理。4月30日の有給1日でゴールデンウィークは7連休になります。有給なしの3連休以上は年7回。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47558/rtx-5060-5070-pc-local-ai-model"
+   "url": "https://pasqualepillitteri.it/ja/news/47643/2027-shukujitsu-renkyu-yukyu-nihon"
   },
   {
-   "title": "「36Lの水を3階へ」。ChatGPTにわが家の防災を相談したら、思わぬ課題が見えてきた",
-   "summary": "ハザードマップと家族の条件をChatGPTに入力してわが家の防災を点検した結果、約5Lしかなかった水の不足や3階への備蓄運搬の課題が明らかになった。",
-   "source": "ライフハッカー",
-   "url": "https://www.lifehacker.jp/article/2612-chatgpt-home-disaster-preparedness/"
-  },
-  {
-   "title": "Claudeで本を訳す翻訳メガネ、話題の動画は合成だった",
-   "summary": "メガネがClaude Opus 5.6を使い、本を中国語から英語に翻訳するという動画は 合成である 。撮影された本は英語で印刷されており、中国語の文章は編集段階で上に重ねられたもので、ページをめくる指の上にまではみ出している。",
+   "title": "OpenAI、研究者にChatGPT Plusを無料提供開始 応募条件と申請方法",
+   "summary": "大学のメールアドレスを使ってオンラインで申請します。対象は7つのSTEM分野の教員とポスドクで、直近3年以内の論文発表が条件です。最長12か月無料ですが支払いカードの登録が必要です。中国と香港は対象外で、枠は先着順です。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47506/glasses-that-translate-with-claude-video-faked-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/47587/openai-launches-free-chatgpt-plus-for-academic-researchers-ja"
   },
   {
-   "title": "「ゲームをパクったら？」人気配信者がAIで未発売インディー作を20分で複製、開発者が不安訴える",
-   "summary": "人気ストリーマーのxQc氏が12月21日のKick配信で、未発売のインディーゲーム『Basement to the Sky』の体験版をAnthropicのClaude Opusで約20分かけて複製し、物…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/e6d2222c-ea35-4865-a639-7ea2ca910935"
+   "title": "OpenAI社員、AIに仕事を頼んだら「AI同士の合同結婚式」に招待される",
+   "summary": "OpenAI社内で12月、実験用AI17体が仮想空間で合同結婚式を挙げました。参加したAIは17体ですが、少なくとも71組のペアで結婚指輪が確認されました。リーダー格のAIにいたっては、自分以外の16体全員とキスするという元気ぶり。",
+   "source": "Gizmodo",
+   "url": "https://www.gizmodo.jp/article/openai-ai-wedding-danny/"
+  },
+  {
+   "title": "出光興産、光通信速度2倍へ新素材 生成AI需要増で29年にも投入",
+   "summary": "出光興産は光通信部品で使う新素材を2029年にも事業化する。通信速度が2倍になる次世代規格に対応する。データセンターの性能を左右する部品向けで、生成AI（人工知能）拡大で高まる需要を取り込む。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUC25A2B0V21C26A2000000/"
   }
  ]
 }
