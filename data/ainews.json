@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T21:05:14+09:00",
+ "updated_at": "2026-12-26T22:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "聖飢魔Ⅱ『押忍-Os-』全編生成AI活用のMV公開！ディストピアの東京を舞台に8bit・16bit演出も融合、デーモン閣下コメント到着",
+   "summary": "魔暦28（2026）年12月26日（土）18時より、聖飢魔Ⅱの配信シングル『押忍-Os-』の活動絵巻 / Music Video（以下「MV」）を公開した。本作は全編にわたり生成AIを活用して制作されている。",
+   "source": "日刊エンタメクリップ",
+   "url": "https://entameclip.com/news/499967/"
+  },
+  {
+   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」（オリコン）",
+   "summary": "中京テレビ放送は25日、堀越耕平氏の人気漫画『僕のヒーローアカデミア』の原画展・名古屋会場の公式Xに投稿した告知画像について、権利者の承諾なく生成AIを使用して加工していたことを明らかにし、謝罪した",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/26c37df158f996dcb7b3f3ee33d5a7712767c1d9"
+  },
+  {
+   "title": "Redis完全ガイド、キャッシュ・キュー・データ構造を基礎から",
+   "summary": "Redis 8をサンプルの書店アプリで解説します。cache-aside、ストリーム、ロック、永続化、メモリの追い出し、ACL、TLSまで、実際のコンテナ上でPythonのテスト9件を使って確かめました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47683/redis-kanzen-gaido-kyasshu-kyu-deta-kozo"
+  },
   {
    "title": "AIの口調でツッコミ合うのが流行中！ 「ChatGPT構文」がZ世代トレンド入り、言葉遊びから広がる2026年",
    "summary": "AIの名前だけでなく、その話し方自体が言葉遊びになる。サイバーエージェントが12月17日に発表した「Z世代ヒットトレンドランキング2026」では、「ChatGPT構文」が言葉部門に入りました。便利な機能の利用率を測る調査とは異なり、若い世代",
    "source": "DXマガジン",
    "url": "https://dxmagazine.jp/news/2669ko5316-2/"
-  },
-  {
-   "title": "Anthropic広報が明かす AI実践術",
-   "summary": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術半年で10.2kg減！ChatGPTを利用してダイエットに成功した30代男性を直撃",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/pickup/6607707"
-  },
-  {
-   "title": "Spring Bootで初めてのREST APIを作る完全ガイド",
-   "summary": "Spring Boot 4.2とJava 17で図書貸し出しのREST APIを作る入門ガイドです。プロジェクト作成からFlywayとH2、JPA、例外処理、Spring Securityによる保護、curlでの確認、4つのレベルのテスト、Actuatorや本番運用の準備まで、…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47601/spring-boot-rest-api-nyumon-kanzen-guide"
-  },
-  {
-   "title": "OpenAI、研究者にChatGPT Plusを無料提供開始 応募条件と申請方法",
-   "summary": "大学のメールアドレスを使ってオンラインで申請します。対象は7つのSTEM分野の教員とポスドクで、直近3年以内の論文発表が条件です。最長12か月無料ですが支払いカードの登録が必要です。中国と香港は対象外で、枠は先着順です。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47587/openai-launches-free-chatgpt-plus-for-academic-researchers-ja"
   }
  ]
 }
