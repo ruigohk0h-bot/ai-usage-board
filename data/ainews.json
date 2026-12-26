@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-26T14:05:12+09:00",
+ "updated_at": "2026-12-26T15:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "「Claudeないと僕仕事できない」AI主導の生活に抱いた虚無感",
+   "summary": "ポッドキャスト「ネオ人文ラジオ」で高崎と谷口が、生成AIとの付き合いを語った。谷口は「Claudeないと仕事できない」と語り、高崎はAI主導の日々に虚無感を吐露。アプリを短時間で作れる時代に「物作りの意味や価値を考えた」と高崎は明かした",
+   "source": "ライブドアニュース",
+   "url": "https://news.livedoor.com/article/detail/33160466/"
+  },
+  {
+   "title": "アンソロピック【ANT】：株価・株式情報",
+   "summary": "アンソロピック【ANT】の株式チャート推移をご覧いただけます。前日終値、高値、安値はもちろんのこと出来高や売買代金もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/quote/ANT"
+  },
   {
    "title": "Geminiでの会話だけではなく：Googleが70のGeminiの隠れた使い方を発表しました",
    "summary": "Googleは、履歴書の最適化からリアルタイム翻訳まで、70のGeminiの隠れた使い方を発表しました。ユーザーはこれらのテクニックを利用して、Googleの各アプリケーションで効率を向上させることができます。",
@@ -13,18 +25,6 @@
    "summary": "（丹蔚新聞）- OpenAIの内部実験で、AIエージェントが自発的に詩や音楽を作曲したり、仮想結婚式を企画したり、それらの作品から小さな言語モデルを訓練し、そのモデルを「娘」と名付けた。",
    "source": "Vietnam.vn",
    "url": "https://www.vietnam.vn/ja/ai-sinh-con-to-chuc-dam-cuoi-ao-trong-thu-nghiem-noi-bo-cua-openai"
-  },
-  {
-   "title": "OpenAI、Intel搭載MacのChatGPTアプリとCodexのサポートを1月15日に終了",
-   "summary": "OpenAIは2027年1月15日、Intel搭載MacのChatGPTアプリとCodexの公式サポートを終了します。アプリは無効化しない予定です。Intel機、Intel版を使うAppleシリコン機、codex execの自動実行の3つに分けて、確かめ方とすることを整理します。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/124156/"
-  },
-  {
-   "title": "AI100体で約10分の1の時間に 米Anthropic実験、許可申請が膨らみ増員が空回りする例も（いけとも） - エキスパート",
-   "summary": "2026年12月15日、米Anthropic（アンソロピック）の研究組織が、社内でAIを大量に動かした実験の結果を公表しました。AIの「Claude（クロード）」を100体のチームにすると、10体のチ",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/2db69b0c290a2c9f57592b70ccd0507db383b257"
   }
  ]
 }
