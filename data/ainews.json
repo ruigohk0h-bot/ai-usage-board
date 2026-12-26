@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-27T01:05:12+09:00",
+ "updated_at": "2026-12-27T02:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "AI安全性研究所、年俸68万7759ドルを提示も人材確保に苦戦",
+   "summary": "METRやApollo Research、Far.AIなどのAI安全性機関は、今年応募者数が急増しているにもかかわらず、報酬が68万7759ドル（約1.1億円）に達してもなお人材を埋めら…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/94e83afd-c735-4915-affe-321afeb57449"
+  },
+  {
+   "title": "翻訳学校フェロー・アカデミーがAI関連講座を拡充。「AI時代の翻訳力講座」を開講――現役翻訳者のChatGPT活用の実例から学ぶ",
+   "summary": "AI翻訳が当たり前になった今、翻訳者に求められる「翻訳の力」とは。現役翻訳者の実例から学ぶ、翻訳未経験の方も参加できる90分のライブ配信講座です（受講料5,500円・アーカイブ配信あり）。[画像1:h...",
+   "source": "Excite エキサイト",
+   "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-27-5373-33/"
+  },
   {
    "title": "アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道",
    "summary": "アマゾン のアンディ・ジャシーCEOが、OpenAIのサム・アルトマン最高経営責任者（CEO）を好意的に描いていない映画『Artificial』について、自社による配給を中止するよう自ら介入したと、ウォール・ストリート・ジャーナル（WSJ）が報じた。",
@@ -13,18 +25,6 @@
    "summary": "2027年の人工知能を年末時点の事実から展望します。自分で動くエージェントは地域ごとに提供状況が異なり、ヒューマノイドロボットは試験から契約の段階へ。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/47829/2027-nen-jinko-chino-de-nani-ga-okoru-noka"
-  },
-  {
-   "title": "Claudeで作ったイエスの生涯を描く3時間アニメが登場",
-   "summary": "XアカウントのEmberが、イエスの生涯を描いた3時間10分のアニメを公開した。Claude Opus 5.6とHiggsfield Anime Studioを使った制作手順、作者が公表した約6,000ドルの費用、料金表から分かる255シーン以上という規模、著作権の扱いと限界ま…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47801/claude-de-tsukutta-iesu-no-shogai-3jikan-anime"
-  },
-  {
-   "title": "Nvidia Vera Rubin、トレイの組み立ては2時間ではなく5分",
-   "summary": "Nvidia Vera Rubinのコンピュートトレイは約5分で組み立てられ、Grace Blackwellの約2時間から大幅に短縮された。ケーブルの削減、ファンレス化、100%液冷という設計の仕組みと、公称値を読むうえで知っておくべき限界を、ラック全体の事情とあわせて詳しく解…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47787/nvidia-vera-rubin-tray-kumitate-5-fun"
   }
  ]
 }
