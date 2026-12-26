@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-26T11:05:11+09:00",
+ "updated_at": "2026-12-26T12:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "NAVITIME Travel、生成AIの会話から旅行プランを自動作成…「AI会話インポート」機能開始",
+   "summary": "本機能は、ChatGPTやGemini、Claudeといった生成AIツールとの会話テキストをそのままコピー＆ペーストするだけで、文中のスポットを自動解析し、アプリ内に一括で取り込めるものだ。",
+   "source": "CAR CARE PLUS",
+   "url": "https://carcareplus.jp/article/2026/12/26/17144.html"
+  },
+  {
+   "title": "2027年に「武器になる」資格は? 行政書士やFPを抑え、AI関連の資格が初の1位に",
+   "summary": "ユーキャンが、資格取得やリスキリングに関する意識調査の結果を発表。2027年に武器になると思う資格では「生成AIパスポート」が初の1位を獲得。調査は10月5日～9日、全国の20～60代の男女431人を",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/30b90f00-7345-438e-a66e-c1622dc93eae"
+  },
   {
    "title": "ChatGPTとCodex、2日連続で利用枠リセットに--高速PC操作「Skydive」も年末年始に週1時間無料",
    "summary": "米OpenAIでプログラミング支援AI「Codex」を率いるTibo氏は日本時間12月26日、利用枠を2日連続でリセットするとXへの投稿で明らかにした。1回目はおおむね反映され、2回目は27日午前9時までに実施するという。",
@@ -13,18 +25,6 @@
    "summary": "スタンフォード大学の博士課程学生Fang Wu氏は、タンパク質推論モデルProteo-R2のファインチューニングデータを処理する際、AnthropicのモデルClaude Opusが事前…",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/0fcde8ce-4bae-4993-9b8f-39633b59ce1e"
-  },
-  {
-   "title": "Claudeに「3Dビルド」機能が新登場 文章で指示するだけでCAD設計から3Dプリント用ファイルまで生成",
-   "summary": "アンソロピック（Anthropic）のAI「Claude」に、家具や機器の部品などを3Dモデルとして設計する新機能「Claude 3D Builds」が登場した。米国時間2026年12月21日、クリスマスに間に合う形で公開された。",
-   "source": "Forbes JAPAN",
-   "url": "https://forbesjapan.com/articles/detail/110151"
-  },
-  {
-   "title": "中国の7億人余りの生成AIユーザー、AIを何に使っているのか―中国メディア",
-   "summary": "中国の生成AI利用者が7億1100万人となり、普及率が初めて50％を超えたという。最も多い用途は情報検索で73.7％に達し、学習支援や業務効率化でも利用が拡大している。中国インターネット情報センターの王常青所長が、9月時点の統計報告を基に解説した",
-   "source": "ライブドアニュース",
-   "url": "https://news.livedoor.com/article/detail/33159510/"
   }
  ]
 }
