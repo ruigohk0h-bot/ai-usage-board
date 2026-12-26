@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T04:05:13+09:00",
+ "updated_at": "2026-12-27T05:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AI安全性研究所、年俸68万7759ドルを提示も人材確保に苦戦",
-   "summary": "METRやApollo Research、Far.AIなどのAI安全性機関は、今年応募者数が急増しているにもかかわらず、報酬が68万7759ドル（約1.1億円）に達してもなお人材を埋めら…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/94e83afd-c735-4915-affe-321afeb57449"
-  },
-  {
-   "title": "翻訳学校フェロー・アカデミーがAI関連講座を拡充。「AI時代の翻訳力講座」を開講――現役翻訳者のChatGPT活用の実例から学ぶ",
-   "summary": "AI翻訳が当たり前になった今、翻訳者に求められる「翻訳の力」とは。現役翻訳者の実例から学ぶ、翻訳未経験の方も参加できる90分のライブ配信講座です（受講料5,500円・アーカイブ配信あり）。[画像1:h...",
-   "source": "Excite エキサイト",
-   "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-27-5373-33/"
-  },
-  {
-   "title": "アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道",
-   "summary": "アマゾンのCEOアンディ・ジャシー氏が自ら介入し、Amazon MGM Studiosによる映画『Artificial』の配給を中止させた。同作は4,500万ドル（約73億円）の製作費を投…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/b5b1c8f0-2e13-4117-a2e4-67fe8141d3e2"
-  },
-  {
-   "title": "2027年の人工知能で何が起こるのか",
-   "summary": "2027年の人工知能を年末時点の事実から展望します。自分で動くエージェントは地域ごとに提供状況が異なり、ヒューマノイドロボットは試験から契約の段階へ。",
+   "title": "TelegramがTinyASRを公開、75言語対応のオフライン音声認識",
+   "summary": "Telegramが音声認識ライブラリTinyASRを公開。日本語を含む75言語を端末上でオフライン文字起こしでき、日本語パックは37.0 MiB、ライセンスはGPL-3.0。Whisperとの誤り率の差も解説する。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47829/2027-nen-jinko-chino-de-nani-ga-okoru-noka"
+   "url": "https://pasqualepillitteri.it/ja/news/47867/telegram-tinyasr-offline-onsei-ninshiki"
+  },
+  {
+   "title": "AIの口調でツッコミ合うのが流行中！ 「ChatGPT構文」がZ世代トレンド入り、言葉遊びから広がる2026年",
+   "summary": "AIの名前だけでなく、その話し方自体が言葉遊びになる。サイバーエージェントが12月17日に発表した「Z世代ヒットトレンドランキング2026」では、「ChatGPT構文」が言葉部門に入りました。便利な機能の利用率を測る調査とは異なり、若い世代",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2669ko5316-2/"
+  },
+  {
+   "title": "イベリア航空が情報流出を確認、航空券番号と路線も",
+   "summary": "イベリア航空が遺失手荷物システムへの不正アクセスを利用客に通知しました。氏名や連絡先、航空券番号、路線、配送先住所が流出し、人数は公表されていません。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47853/iberia-data-breach-baggage-phishing"
+  },
+  {
+   "title": "地方36県で50％が生成AIを週1回以上利用。勤務先が推奨している人では82％、推奨なしは48％【ノウンズ株式会社調べ】",
+   "summary": "未経験者の51％が「何に使えば役に立つのかわからない」と回答。情報漏洩やセキュリティが心配な人は、利用経験者で73％、未経験者で68％消費者意識データの活用を支援するノウンズ株式会社（本社：東京都渋谷...",
+   "source": "Excite エキサイト",
+   "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-27-109701-43/"
   }
  ]
 }
