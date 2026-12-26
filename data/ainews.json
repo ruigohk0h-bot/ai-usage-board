@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T05:05:12+09:00",
+ "updated_at": "2026-12-27T06:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "TelegramがTinyASRを公開、75言語対応のオフライン音声認識",
-   "summary": "Telegramが音声認識ライブラリTinyASRを公開。日本語を含む75言語を端末上でオフライン文字起こしでき、日本語パックは37.0 MiB、ライセンスはGPL-3.0。Whisperとの誤り率の差も解説する。",
+   "title": "「氷まで緑色」「ゼリーのようなツヤ」ケンタッキーが商品画像に生成AIを使用→「不自然すぎる」とSNSで波紋が広がったワケ",
+   "summary": "日本ケンタッキー・フライド・チキン(KFC)が、一部の商品画像の制作に生成AIを用いていることがわかり、SNSを中心に波紋が広がっている。【写真】キモすぎる？SNSを中心に波紋が広がったケンタッキー",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/aed1e0184e77a7e68ec852231768e7edec6a7267"
+  },
+  {
+   "title": "iPhone 19 Proは2027年発売か、iPhone 20と呼ばれる可能性",
+   "summary": "iPhone 19 Proは2027年9月の登場が見込まれています が、Appleは名称も発売日も認めていません。12月に浮上した噂では、Proモデルは4機種で、2機種が四辺の曲がったガラス、残る2機種が平らな画面を採用するとされます。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47867/telegram-tinyasr-offline-onsei-ninshiki"
+   "url": "https://pasqualepillitteri.it/ja/news/47966/iphone-19-pro-hatsubaibi-iphone-20"
   },
   {
-   "title": "AIの口調でツッコミ合うのが流行中！ 「ChatGPT構文」がZ世代トレンド入り、言葉遊びから広がる2026年",
-   "summary": "AIの名前だけでなく、その話し方自体が言葉遊びになる。サイバーエージェントが12月17日に発表した「Z世代ヒットトレンドランキング2026」では、「ChatGPT構文」が言葉部門に入りました。便利な機能の利用率を測る調査とは異なり、若い世代",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko5316-2/"
-  },
-  {
-   "title": "イベリア航空が情報流出を確認、航空券番号と路線も",
-   "summary": "イベリア航空が遺失手荷物システムへの不正アクセスを利用客に通知しました。氏名や連絡先、航空券番号、路線、配送先住所が流出し、人数は公表されていません。",
+   "title": "Googleサポートへの問い合わせ方法、チャット・電話・本物の番号",
+   "summary": "Googleサポートへの問い合わせ方法を製品ごとに整理しました。アカウントやGmailは電話不可、Google Oneはチャット・電話・メール対応です。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/47853/iberia-data-breach-baggage-phishing"
+   "url": "https://pasqualepillitteri.it/ja/news/47952/google-support-toiawase-denwa-bango"
   },
   {
-   "title": "地方36県で50％が生成AIを週1回以上利用。勤務先が推奨している人では82％、推奨なしは48％【ノウンズ株式会社調べ】",
-   "summary": "未経験者の51％が「何に使えば役に立つのかわからない」と回答。情報漏洩やセキュリティが心配な人は、利用経験者で73％、未経験者で68％消費者意識データの活用を支援するノウンズ株式会社（本社：東京都渋谷...",
-   "source": "Excite エキサイト",
-   "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-27-109701-43/"
+   "title": "MacBook Proのタッチ操作、全ジェスチャと他のMacの見通し",
+   "summary": "MacBook Proのタッチ操作を解説。PROLED XDRディスプレイで使える全ジェスチャ、オンとオフの設定方法、日本での499,800円からの価格、Sidecarでの代替手段や、MacBook AirとiMacのタッチ対応をめぐる噂まで、購入前に知りたい点をわかりやすく整…",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47938/macbook-pro-touch-gesture-guide"
   }
  ]
 }
