@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T18:05:10+09:00",
+ "updated_at": "2026-12-26T19:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "聖飢魔Ⅱ楽曲『押忍-Os-』MVは全編生成AI制作！デーモン閣下「グアッハッハッハッハッハ～！」",
-   "summary": "メタル界の悪魔『聖飢魔Ⅱ』が魔暦28（2026）12月26日に楽曲『押忍-Os-』の活動絵巻 / Music Video（MV）を公開した。本MVは全編生成AIを活用して制作。",
-   "source": "Edge Line",
-   "url": "https://www.edgeline-tokyo.com/entertainment/210476"
+   "title": "RTX 5060・5070の新しいPCで最初に動かすローカルAIモデル",
+   "summary": "VRAM 8GBならGemma 4 E4B、12GBならGemma 4 12Bから始めます。GGUFのファイルサイズ、LM StudioとOllamaのコマンド、デスクトップとノートのRTX 5060・5070の限界をまとめました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47558/rtx-5060-5070-pc-local-ai-model"
   },
   {
-   "title": "聖飢魔Ⅱ、全編生成AI活用でディストピアの東京に降り立つ「押忍-Os-」活動絵巻公開",
-   "summary": "聖飢魔Ⅱが、魔暦28（2026）年12月17日（木）より発布している新曲「押忍-Os-」のの活動絵巻 / Music Video（以下「MV」）を公開した。 本作MVは全編生成AIを活用して制作された。",
-   "source": "BARKS",
-   "url": "https://barks.jp/news/1112557/"
+   "title": "「36Lの水を3階へ」。ChatGPTにわが家の防災を相談したら、思わぬ課題が見えてきた",
+   "summary": "ハザードマップと家族の条件をChatGPTに入力してわが家の防災を点検した結果、約5Lしかなかった水の不足や3階への備蓄運搬の課題が明らかになった。",
+   "source": "ライフハッカー",
+   "url": "https://www.lifehacker.jp/article/2612-chatgpt-home-disaster-preparedness/"
   },
   {
-   "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ（Game Spark）",
-   "summary": "Pacivane氏は、SFアクション『CODEXIUM: The Girl Who Did Not Sing』についてこれまでトレイラーなどで公開されていた生成AIによるゲーム内音楽を取り止め、才能",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/e886561b1da565708bd8b3456f6ff045067890ef"
+   "title": "Claudeで本を訳す翻訳メガネ、話題の動画は合成だった",
+   "summary": "メガネがClaude Opus 5.6を使い、本を中国語から英語に翻訳するという動画は 合成である 。撮影された本は英語で印刷されており、中国語の文章は編集段階で上に重ねられたもので、ページをめくる指の上にまではみ出している。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/47506/glasses-that-translate-with-claude-video-faked-ja"
   },
   {
-   "title": "ChatGPTやCodexを仕事で使っている人は要チェック！ GPT-5.6の一部提供終了で何が変わる？",
-   "summary": "Codexで以前から続けている会話に、次の指示を送ったらモデルが切り替わる場合があります。OpenAIは12月23日の公式リリースノートで、対象の有料利用者向けにGPT-5.6 SolとTerraの提供を終了したと案内しました。ただし、Ch",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/953576/"
+   "title": "「ゲームをパクったら？」人気配信者がAIで未発売インディー作を20分で複製、開発者が不安訴える",
+   "summary": "人気ストリーマーのxQc氏が12月21日のKick配信で、未発売のインディーゲーム『Basement to the Sky』の体験版をAnthropicのClaude Opusで約20分かけて複製し、物…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/e6d2222c-ea35-4865-a639-7ea2ca910935"
   }
  ]
 }
