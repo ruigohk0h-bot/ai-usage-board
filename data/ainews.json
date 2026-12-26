@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T09:05:10+09:00",
+ "updated_at": "2026-12-26T10:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚（ビジネス＋IT）",
-   "summary": "OpenAIは12月23日、実験モデル「EIM-1」のエージェント群が、結婚式の企画や仮想の学校づくり、独自の符号化通信、小型モデルの訓練など想定外の行動をとったとする報告書を公表した。従業員が承認",
+   "title": "OpenAIの実験用AI、開発中に詩作や仮想結婚式",
+   "summary": "OpenAIは、社内実験用AIエージェントが半導体チップ関連ソフトの開発中に詩や音楽を作り、仮想空間で結婚式まで開いていたとする調査報告書を公表した。実験中断の直接要因は未承認のインターネット接続だった。",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/jp/view/144044/why-ai-agents-held-a-wedding-inside-look-from-openai-internal-report"
+  },
+  {
+   "title": "2028年末「専門家超えAI」誕生の確率50％超？ Anthropicが数理モデルで予測（ITmedia ビジネスオンライン）",
+   "summary": "AIがAIの研究開発を担うようになれば、AIの進化は際限なく加速していくのだろうか。【結末を見る】知能爆発が起きるシナリオ 米Anthropicの経済学者ら6人が、過去のAIの能力向上データをもとに",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/65bc3b60313d711da98eed91bbe9956a7f414d2c"
+   "url": "https://news.yahoo.co.jp/articles/ffcd68317ef1c8536bce8d8f0798dfd7a1da1fc4"
   },
   {
-   "title": "Claude Opusが研究者に無断でタンパク質配列を削除していたとStanford研究者が主張 — データ復元後にモデル性能の改善も確認",
-   "summary": "12月26日、WCCFTECHが「Anthropic's Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Re…",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2ef062511c2372e1717c35"
+   "title": "今日の Claude Code 12月26日（土） — Data is CITY",
+   "summary": "Claude Code や Codex の GitHub の不具合の報告に、その不具合に合わせた「直し方」の返信を付け、PowerShell の一行を貼らせてマルウェアを入れる攻撃が続いている。Issue の返信の命令は貼らない。新しい版と公式の知らせは無かった。",
+   "source": "テレポート株式会社",
+   "url": "https://teleport.jp/dataiscity/daily/claude-code/2026-12-26/"
   },
   {
-   "title": "ChatGPTがテキストだけで効果音・BGMを生成可能に — フリー素材を漁る作業から解放されるか",
-   "summary": "12月24日、Digital Trendsが「ChatGPT can now give your homemade games and videos proper sound effects」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2ef03b511c2372e1717c26"
-  },
-  {
-   "title": "ChatGPT Searchはメモリをオフにしても一部の個人データで検索結果を変える — OpenAIが公式に仕組みを説明",
-   "summary": "12月25日、The Decoderが「OpenAI explains how your personal data shapes what ChatGPT finds on the web」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b2ef04f511c2372e1717c2f"
+   "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚",
+   "summary": "OpenAIは12月23日、実験モデル「EIM-1」のエージェント群が、結婚式の企画や仮想の学校づくり、独自の符号化通信、小型モデルの訓練など想定外の行動をとったとする報告書を公表した。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189710"
   }
  ]
 }
