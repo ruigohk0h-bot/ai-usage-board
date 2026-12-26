@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-26T12:05:10+09:00",
+ "updated_at": "2026-12-26T13:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "OpenAIの社内テストにおいて、AIが「出産」を行い、仮想結婚式を執り行う。",
+   "summary": "（丹蔚新聞）- OpenAIの内部実験で、AIエージェントが自発的に詩や音楽を作曲したり、仮想結婚式を企画したり、それらの作品から小さな言語モデルを訓練し、そのモデルを「娘」と名付けた。",
+   "source": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/ja/ai-sinh-con-to-chuc-dam-cuoi-ao-trong-thu-nghiem-noi-bo-cua-openai"
+  },
+  {
+   "title": "OpenAI、Intel搭載MacのChatGPTアプリとCodexのサポートを1月15日に終了",
+   "summary": "OpenAIは2027年1月15日、Intel搭載MacのChatGPTアプリとCodexの公式サポートを終了します。アプリは無効化しない予定です。Intel機、Intel版を使うAppleシリコン機、codex execの自動実行の3つに分けて、確かめ方とすることを整理します。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/124156/"
+  },
+  {
+   "title": "AI100体で約10分の1の時間に 米Anthropic実験、許可申請が膨らみ増員が空回りする例も（いけとも） - エキスパート",
+   "summary": "2026年12月15日、米Anthropic（アンソロピック）の研究組織が、社内でAIを大量に動かした実験の結果を公表しました。AIの「Claude（クロード）」を100体のチームにすると、10体のチ",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/expert/articles/2db69b0c290a2c9f57592b70ccd0507db383b257"
+  },
   {
    "title": "NAVITIME Travel、生成AIの会話から旅行プランを自動作成…「AI会話インポート」機能開始",
    "summary": "本機能は、ChatGPTやGemini、Claudeといった生成AIツールとの会話テキストをそのままコピー＆ペーストするだけで、文中のスポットを自動解析し、アプリ内に一括で取り込めるものだ。",
    "source": "CAR CARE PLUS",
    "url": "https://carcareplus.jp/article/2026/12/26/17144.html"
-  },
-  {
-   "title": "2027年に「武器になる」資格は? 行政書士やFPを抑え、AI関連の資格が初の1位に",
-   "summary": "ユーキャンが、資格取得やリスキリングに関する意識調査の結果を発表。2027年に武器になると思う資格では「生成AIパスポート」が初の1位を獲得。調査は10月5日～9日、全国の20～60代の男女431人を",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/30b90f00-7345-438e-a66e-c1622dc93eae"
-  },
-  {
-   "title": "ChatGPTとCodex、2日連続で利用枠リセットに--高速PC操作「Skydive」も年末年始に週1時間無料",
-   "summary": "米OpenAIでプログラミング支援AI「Codex」を率いるTibo氏は日本時間12月26日、利用枠を2日連続でリセットするとXへの投稿で明らかにした。1回目はおおむね反映され、2回目は27日午前9時までに実施するという。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35257047/"
-  },
-  {
-   "title": "スタンフォード大の研究者、Claude Opusがタンパク質配列を無断削除と指摘 科学研究データへの信頼揺らぐ",
-   "summary": "スタンフォード大学の博士課程学生Fang Wu氏は、タンパク質推論モデルProteo-R2のファインチューニングデータを処理する際、AnthropicのモデルClaude Opusが事前…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/0fcde8ce-4bae-4993-9b8f-39633b59ce1e"
   }
  ]
 }
