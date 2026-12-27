@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T14:05:12+09:00",
+ "updated_at": "2026-12-27T15:05:16+09:00",
  "stale": false,
  "items": [
   {
-   "title": "CU、生成AIで商品推薦や在庫照会 外部基盤と連携",
-   "summary": "BGFリテール(282330) が運営するコンビニエンスストアのCUは27日、ChatGPTやClaude、カカオツールズなどの人工知能（AI）プラットフォームで、商品の推薦から店舗別の在庫照会までできる「ポケットCU MCP」サービスを運営すると発表した。",
-   "source": "Chosunbiz",
-   "url": "https://biz.chosun.com/jp/jp-retail/2026/12/27/HZLEIUW6ZVFT7HSK26IWZLXQCI/"
+   "title": "AI企業の研究者はなぜ辞めたのか Anthropic・OpenAI・Google DeepMindを離れた9人が語る理由",
+   "summary": "TechCrunchが「少なくとも16人」と報じたAI研究者の退職と解雇。解雇の3人を分け、本人の文章を読んだAnthropic、OpenAI、Google DeepMindの9人が挙げた理由を、会社ごとの表で整理します。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/124404/"
   },
   {
-   "title": "OpenAIとアンソロピックが暗号の脆弱性を発見、耐量子暗号移行を2027年上半期に早めた",
-   "summary": "人工知能（AI）モデルの進化によって、インターネットを保護する暗号技術の一部に数学的な脆弱性が見つかった。アンソロピック（Anthropic）とOpenAIは、未公開のAIモデルのテスト中に脆弱性を",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/5f27eeea0172d404142df010045e18d3bcf99c62"
+   "title": "生成AIを使ったゲームは嫌われるのか｜Steamのレビュー50万件超を分析した研究",
+   "summary": "Steamの英語レビュー508,192件を分析した研究では、生成AIの使用を開示した作品のおすすめ率は68.4％、手続き型生成（PCG）の作品は86.3％でした。AIなしのゲームとの比較ではなく、因果も示していません。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/124350/"
   },
   {
-   "title": "「この書式でまとめて」「誤字脱字をチェックして」毎回AIに指示しなくていい!? ChromeのGeminiが進化！",
-   "summary": "文章の書式や確認項目を、AIへ毎回入力し直していませんか。Googleは12月10日、Gemini in Chromeのスキル機能に、参照ファイルの追加、対話での作成、自動適用という3つの更新を発表しました。ブラウザーで繰り返す仕事に、自分",
-   "source": "DXマガジン",
-   "url": "https://dxmagazine.jp/news/953585/"
+   "title": "【今日の話題のゲームニュース】期待の新作ゲームが生成AI音楽の使用を取りやめ！現役ゲームディレクター&プロデューサーが読み解く注目ニュースTOP3｜梅田慎介@AKIBA LOST ディレクター兼プロデューサー | IzanagiGames CEO",
+   "summary": "2026年12月27日（日） ゲームプレイトレイラーが18万回以上再生されている開発中のインディーゲーム『CODEXIUM』が、ユーザーからの反応を受け、正式版での生成AI音楽の使用を取りやめると発表しました。 一方、人気怪談師が全面監修する新作ホラーゲームも発表されました。",
+   "source": "note",
+   "url": "https://note.com/umeizanagi/n/n544b59c23d1a"
   },
   {
-   "title": "ソウル大学教授、未公開の研究アイデアをAIに入力後、Anthropicからメールを受け取り…使用中止を宣言",
-   "summary": "ソウル大学生命科学部の計算生物学者マーティン・シュタイネガー（Martin Steinegger）教授が、 Anthropic の人工知能（AI）モデル「Claude」の使用を中止すると宣言した。",
+   "title": "韓国CU、ChatGPT・Claudeから商品推薦・在庫照会まで…コンビニ業界初の「Pocket CU MCP」",
+   "summary": "BGF Retailが運営する韓国のコンビニCUは、今月からChatGPT、Claude、Kakao Toolsなど外部AIプラットフォームで商品推薦や店舗別在庫照会が可能な「Pocket CU…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/787858bb-d20d-4ad2-8c8c-4686f753b1e3"
+   "url": "https://finance.biggo.jp/news/ef226c33-846f-4e7d-ba9d-6b2cb86238a2"
   }
  ]
 }
