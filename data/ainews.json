@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T19:05:13+09:00",
+ "updated_at": "2026-12-27T20:05:15+09:00",
  "stale": false,
  "items": [
   {
-   "title": "出回っているGemini 4 Neon 2のベンチマークは推定値にすぎない",
-   "summary": "拡散中のGemini 4 Neon 2の表に実測結果はなく、画像下部の小さな注記が新モデルのスコアは予測値だと認めている。XとRedditで広まった経緯、OpenAIの検証ツールの結果、Googleの元の図とのNeonの数値の食い違い、SweeneyとMuskが実際に書いた内容…",
+   "title": "Googleマップの自宅の住所を変更する方法",
+   "summary": "自宅の住所はGoogleアカウントに保存されています。 自宅の住所のページ を開き、新しい住所を入力して［保存］をタップします 。Googleマップはこの住所を使うため、アプリごとに設定し直す必要はありません。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48300/gemini-4-neon-2-benchmark-suiteichi"
+   "url": "https://pasqualepillitteri.it/ja/news/48351/change-home-address-google-maps-ja"
   },
   {
-   "title": "三省堂の辞書を編む人が選ぶ新語に「ギュられる」、AIに仕事を奪われる意味の動詞",
-   "summary": "ギュられる （gyurareru）は、人工知能に仕事を持っていかれることを意味する。出版社の三省堂が12月1日に発表した「今年の新語2026」で大賞に選ばれた。日本の「今年の言葉」はこれ一つではなく、複数の団体や企業がそれぞれの基準で選んでいる。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48280/sanseido-kotoshi-no-shingo-2026-gyurareru"
+   "title": "「なぜそこで使った（笑）」 『VIVANT』制作陣が「生成AI」導入したシーンが「まさかの場所」すぎる（マグミクス）",
+   "summary": "ドラマ『VIVANT』第2シーズンでは、考察とは別にもうひとつ、「生成AI」の楽しみ方が提示されていました。えっ「全然分からん…」「想像ができん」 これが『VIVANT』で生成AIが使われた「まさか",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/ca12a5f3dd1ec762ba6bd9eee9a5eb40bd23a5d8"
   },
   {
-   "title": "カリフォルニア州、1月1日から透かしなしAIモデルの提供を禁止",
-   "summary": "2027年1月1日からカリフォルニア州では、モデル配布プラットフォームが電子透かしを入れない画像・動画・音声の生成AIを、そうと知りながら提供できなくなる。法律はHugging Faceを名指ししていないが、定義はその事業に当てはまる。",
+   "title": "Outlookが開かない・使えない時の対処法と原因の切り分け",
+   "summary": "このページは障害のニュースをまとめたものではなく、不具合が起きるたびに読み返せる確認手順です。手順はWindows、Mac、スマートフォン向けのMicrosoftサポートページに基づいていて、参照した段落にそれぞれリンクを付けています。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48290/california-sukashi-nashi-ai-model-hosting-kinshi"
+   "url": "https://pasqualepillitteri.it/ja/news/48320/outlook-not-working-ja"
   },
   {
-   "title": "OpenAI、Birch-Swinnerton-Dyerの完全な公式を発表",
-   "summary": "OpenAIは、Birch-Swinnerton-Dyer予想の強い形、すなわち先頭係数の正確な値を予言する形を、有理数体上のすべての楕円曲線と、代数体上のアーベル多様体の双方について証明したと発表した。",
+   "title": "iPhone 20は四辺湾曲ディスプレイに、端の課題が残るとのリーク",
+   "summary": "iPhone 20は画面が四辺すべてで湾曲する有機ELを採用するとのリーク。端には歪みと輝度低下が残る可能性がある。偏光板をなくす新パネル、サムスンが平面に戻した理由、誤タッチやケースへの影響、画面の穴が消える時期の見通し、2027年の発売予想まで、現時点で分かっている情報と噂…",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48270/openai-birch-swinnerton-dyer-kanzen-koshiki"
+   "url": "https://pasqualepillitteri.it/ja/news/48310/iphone-20-yonhen-wankyoku-display-leak"
   }
  ]
 }
