@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T09:05:10+09:00",
+ "updated_at": "2026-12-27T10:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "WebトラフィックのボットがついにHuman超え — AIエージェントではClaudeがChatGPTを逆転、量子暗号対応も73%に達したCloudflare 2026年報告",
-   "summary": "12月26日、Olimpiu Popが「Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b3040ab511c2372e171d885"
+   "title": "米ゼネラルモーターズ、「Gemini」活用の車載AIを提供開始",
+   "summary": "米ゼネラルモーターズ（GM）は、グーグル（Google）の生成AI「Gemini」を活用した車載音声アシスタント「OnStar AI Assistant」の提供開始を発表した。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167486.html"
   },
   {
-   "title": "Anthropicの内部モデル「Model 7」は思考過程を外部に示さずに複雑な問題を解く — 推論の透明性に依存してきたAI安全性監視の課題",
-   "summary": "12月27日、The Decoderが「Anthropic's internal \"Model 7\" can solve complex problems without showing its work」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b30409e511c2372e171d882"
+   "title": "北朝鮮ハッカー 生成AIで知人装い暗号資産を奪取 (2026年12月27日掲載)",
+   "summary": "北朝鮮のハッカーが偽ビデオ通話で暗号資産などを奪取していたと米WSJが報じた。アカウントを奪取し、持ち主を装い知人を誘引して悪性コードを仕込んだという。ジェミニやチャットGPTなど生成AIも活用し、被害者は1400人に上るとのこと",
+   "source": "ライブドアニュース",
+   "url": "https://news.livedoor.com/topics/detail/33164722/"
   },
   {
-   "title": "Claude Opus 5.6がコーディング・自動化でAIベンチマーク首位を獲得 — Fable 5.2と同等性能を10分の1のコストで実現",
-   "summary": "12月21日、AIモデル評価機関Artificial Analysisが「Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the …",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b30407c511c2372e171d86d"
+   "title": "ハイパーリキッド、時価総額1.6兆ドルでOpenAIを提示も、価格を支える建玉はわずか70万ドル",
+   "summary": "ハイパーリキッドのtrade[XYZ]市場は、7社の非上場企業を合計2.36兆ドルの含み価値で提示しているが、想定建玉は約200万ドルにとどまる。OpenAI単独では1.6094兆…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/632e5cfa-932b-4964-839d-19d288403bdf"
   },
   {
-   "title": "ChatGPT検索のランキング要因をOpenAIが初めて公式説明：「関連性・新鮮さ・意図」の3軸、ドメイン権威性への言及はなし",
-   "summary": "12月25日、Search Engine Journalが「OpenAI Explains How ChatGPT Search Ranks Web Results」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b3042fb511c2372e171d963"
+   "title": "人工知能は「エイリアン・インテリジェンス」全く異なる進化を遂げた異星人の知性 (2026年12月27日掲載)",
+   "summary": "脳科学者の茂木健一郎氏が「人工知能は異星人の知性」と題した動画を公開した。AIは人間と全く異なる進化を遂げた「エイリアン・インテリジェンス」だと茂木氏は説明。鳥とコウモリが飛ぶ機能に収束する例を挙げ、人間とAIの知性も収束し得ると語った",
+   "source": "ライブドアニュース",
+   "url": "https://news.livedoor.com/topics/detail/33164656/"
   }
  ]
 }
