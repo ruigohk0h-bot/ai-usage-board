@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-28T04:05:14+09:00",
+ "updated_at": "2026-12-28T05:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "［四季］今年を「ＡＩ（人工知能）暴走元年」と名付けたい",
+   "summary": "今年を「ＡＩ（人工知能）暴走元年」と名付けたい。国家機密から社会インフラ、個人資産に至るまでサイバー攻撃が常態化した▼人型ロボットが生活や産業支援に導入される半面、中国では軍事用の開発も進む。戦争は ...",
+   "source": "日本農業新聞",
+   "url": "https://www.agrinews.co.jp/opinion/index/428010"
+  },
+  {
+   "title": "最先端をつくるAIたちの井戸端会議｜堀江貴文(ホリエモン)",
+   "summary": "生成AIの最先端を走る企業のひとつといえば、「Claude」で知られるAnthropic。そんな同社に、AIの安全性を評価するアメリカの非営利団体「METR」が約2カ月常駐して調べたところ、Anthropic社内のある実態が明らかになった。",
+   "source": "note",
+   "url": "https://note.com/takapon/n/n2606a8cd33b0"
+  },
   {
    "title": "Samsung Display、モニター向けで初の1100 Hz対応OLEDパネルを発表",
    "summary": "Samsung Displayが1100 Hzに達する27インチQD-OLEDパネルを発表した。600 Hzとの2モードを備え、31.5インチ5Kパネルとともに2027年1月のCESで展示する。",
@@ -13,18 +25,6 @@
    "summary": "Appleは2026年12月14日に配信したiOS 27.3で、ヘルスケアアプリに 「ヘルス年齢」 （英語名Health Age）を追加しました。体が実年齢より若い人に近いのか、年上の人に近いのかを示す指標です。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/48563/apple-herusu-nenrei-iphone-ios-27-3"
-  },
-  {
-   "title": "Google、Gemini 4 CarbonとNeonで暗号解読をブロック",
-   "summary": "Google DeepMindは2026年12月27日、最新モデルのGemini 4 CarbonとNeonに 暗号解読を防ぐ保護機能 の展開を始めたと発表した。このフィルターは、広く使われている暗号を破るためにGeminiが悪用されるのを防ぐものだ。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48573/google-gemini-4-carbon-neon-ango-kaidoku-block"
-  },
-  {
-   "title": "グーグル・ディープマインド、最新Geminiに暗号解読を防ぐ専用対策 利用禁止も明記",
-   "summary": "グーグル・ディープマインドは12月27日、最新の生成AI「Gemini」であるCarbonとNeonに、広く使われる暗号の解読を防ぐ専用の安全対策を順次導入していると発表した。生成AIの禁止用途ポリシーも更新し、暗号の安全性を下げる目的での利用の禁止を明記する。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189737"
   }
  ]
 }
