@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T22:05:13+09:00",
+ "updated_at": "2026-12-27T23:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "AIインフルエンサー、Claudeに秘密を暴露される",
+   "summary": "2026年12月21日、AI関連インフルエンサーのMatt Shumer氏が、Claude Opus 5.6に秘密のメール内容を送信相手に漏らされたと主張した。AIへの丸投げによるリスクが浮き彫りとなっている。",
+   "source": "Gizmodo",
+   "url": "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/"
+  },
+  {
+   "title": "「なぜそこで使った（笑）」 『VIVANT』制作陣が「生成AI」導入したシーンが「まさかの場所」すぎる（マグミクス）",
+   "summary": "ドラマ『VIVANT』第2シーズンでは、考察とは別にもうひとつ、「生成AI」の楽しみ方が提示されていました。えっ「全然分からん…」「想像ができん」 これが『VIVANT』で生成AIが使われた「まさか",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/ca12a5f3dd1ec762ba6bd9eee9a5eb40bd23a5d8"
+  },
+  {
+   "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+   "summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/"
+  },
   {
    "title": "EZTVがハッキング被害、ドラマの代わりにWindows向けマルウェアを配信",
    "summary": "テレビドラマのtorrentサイトとして世界有数の知名度を持つEZTVが改ざんされ、クリスマス以降、本編の代わりにWindows用プログラムを収めたZIPファイルを配っている。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/48426/eztv-kaizan-drama-torrent-windows-malware"
-  },
-  {
-   "title": "ＡＩ「バブル」がはじけたら？…「米国は景気減速レベル、アジアは大ショック」 : 経済",
-   "summary": "グローバルな人工知能（AI）投資の継続可否をめぐる収益性論争が依然として続く中、来年第1四半期から人工知能投資ブームが縮小・中断された場合、最も大きな衝撃を受ける経済は台湾・韓国・ベトナムなどになると、バラク・オバマ政権時代にホワイトハウス経済諮問委員長（首席経済顧問）を務めた…",
-   "source": "ハンギョレ新聞",
-   "url": "https://japan.hani.co.kr/arti/economy/58065.html"
-  },
-  {
-   "title": "Radxa、Windowsが動くRaspberry Pi型ボードX5を発表",
-   "summary": "Radxa X5はIntel N150とRP2350を積むカードサイズのボードで、Windows 11が動きます。仕様、Raspberry Pi 5との違い、価格の見通しを整理しました。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48389/radxa-x5-intel-n150-windows-board"
-  },
-  {
-   "title": "WinRust 0.9.0公開、WindowsのタスクバーとエクスプローラーをRustで書き直し",
-   "summary": "Windowsのタスクバーやエクスプローラーを置き換えるオープンソースのWinRust 0.9.0が公開。メモリ46 MBという開発者の計測値、導入の注意点、元に戻す方法を解説します。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48379/winrust-090-windows-shell-rust"
   }
  ]
 }
