@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T13:05:16+09:00",
+ "updated_at": "2026-12-27T14:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "CU、生成AIで商品推薦や在庫照会 外部基盤と連携",
+   "summary": "BGFリテール(282330) が運営するコンビニエンスストアのCUは27日、ChatGPTやClaude、カカオツールズなどの人工知能（AI）プラットフォームで、商品の推薦から店舗別の在庫照会までできる「ポケットCU MCP」サービスを運営すると発表した。",
+   "source": "Chosunbiz",
+   "url": "https://biz.chosun.com/jp/jp-retail/2026/12/27/HZLEIUW6ZVFT7HSK26IWZLXQCI/"
+  },
+  {
+   "title": "OpenAIとアンソロピックが暗号の脆弱性を発見、耐量子暗号移行を2027年上半期に早めた",
+   "summary": "人工知能（AI）モデルの進化によって、インターネットを保護する暗号技術の一部に数学的な脆弱性が見つかった。アンソロピック（Anthropic）とOpenAIは、未公開のAIモデルのテスト中に脆弱性を",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/5f27eeea0172d404142df010045e18d3bcf99c62"
+  },
+  {
+   "title": "「この書式でまとめて」「誤字脱字をチェックして」毎回AIに指示しなくていい!? ChromeのGeminiが進化！",
+   "summary": "文章の書式や確認項目を、AIへ毎回入力し直していませんか。Googleは12月10日、Gemini in Chromeのスキル機能に、参照ファイルの追加、対話での作成、自動適用という3つの更新を発表しました。ブラウザーで繰り返す仕事に、自分",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/953585/"
+  },
   {
    "title": "ソウル大学教授、未公開の研究アイデアをAIに入力後、Anthropicからメールを受け取り…使用中止を宣言",
    "summary": "ソウル大学生命科学部の計算生物学者マーティン・シュタイネガー（Martin Steinegger）教授が、 Anthropic の人工知能（AI）モデル「Claude」の使用を中止すると宣言した。",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/787858bb-d20d-4ad2-8c8c-4686f753b1e3"
-  },
-  {
-   "title": "「お堅い資料かと思いきや」――デジタル庁の無料ガイドブック、Claude Codeの設定例まで収録",
-   "summary": "「確定したテストはAIに触らせない」「個人アカウントは仕事に使わない」——役所らしい堅さと、現場感のある細かさが同居した内容です。 ふだんChatGPTやClaude（AIチャットサービス）を仕事で使っている人にとっても、他人事ではない話です。",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/16936/"
-  },
-  {
-   "title": "Gemini Notebookの音声解説が音楽と効果音つきの番組に 声で質問できるのは英語の対談だけ（いけとも） - エキスパート",
-   "summary": "2026年12月16日、米Googleは、資料をAIが要約するサービス「Gemini Notebook」（旧NotebookLM）の音声解説に、新形式を加えました。この記事では、何を頼めるようになった",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/d3c145273e6da81c2f84ae91739676ee84a5069f"
-  },
-  {
-   "title": "ChatGPTやクロードに尋ねるとCUの在庫が分かる…商品も推薦",
-   "summary": "コンビニエンスストアCUの商品情報や店舗ごとの在庫を、ChatGPTやクロードなどの人工知能（AI）サービスで尋ねられるようになった。商品名が正確に分からなくても、好みや予算を伝えれば、条件に合った商品を推薦してくれる。",
-   "source": "매일경제",
-   "url": "https://www.mk.co.kr/jp/business/12243499"
   }
  ]
 }
