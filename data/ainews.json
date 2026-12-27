@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-27T21:05:11+09:00",
+ "updated_at": "2026-12-27T22:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "EZTVがハッキング被害、ドラマの代わりにWindows向けマルウェアを配信",
+   "summary": "テレビドラマのtorrentサイトとして世界有数の知名度を持つEZTVが改ざんされ、クリスマス以降、本編の代わりにWindows用プログラムを収めたZIPファイルを配っている。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/48426/eztv-kaizan-drama-torrent-windows-malware"
+  },
   {
    "title": "ＡＩ「バブル」がはじけたら？…「米国は景気減速レベル、アジアは大ショック」 : 経済",
    "summary": "グローバルな人工知能（AI）投資の継続可否をめぐる収益性論争が依然として続く中、来年第1四半期から人工知能投資ブームが縮小・中断された場合、最も大きな衝撃を受ける経済は台湾・韓国・ベトナムなどになると、バラク・オバマ政権時代にホワイトハウス経済諮問委員長（首席経済顧問）を務めた…",
@@ -19,12 +25,6 @@
    "summary": "Windowsのタスクバーやエクスプローラーを置き換えるオープンソースのWinRust 0.9.0が公開。メモリ46 MBという開発者の計測値、導入の注意点、元に戻す方法を解説します。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/48379/winrust-090-windows-shell-rust"
-  },
-  {
-   "title": "ネット通販の「星5レビュー」は本当に信用できる？ AIで“架空の口コミ”を作って検証した結果",
-   "summary": "ネット通販で頼りになる購入者の口コミですが、生成AIの普及によって、実物を使っていなくても自然な文章や本物そっくりの写真が簡単に作れるようになりました。「日本語が不自然だから怪しい」「写真があるから安",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/b1f58047-dcb9-478c-b2d3-96cb8410d473"
   }
  ]
 }
