@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T00:05:12+09:00",
+ "updated_at": "2026-12-28T01:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AIインフルエンサー、Claudeに秘密を暴露される",
-   "summary": "2026年12月21日、AI関連インフルエンサーのMatt Shumer氏が、Claude Opus 5.6に秘密のメール内容を送信相手に漏らされたと主張した。AIへの丸投げによるリスクが浮き彫りとなっている。",
-   "source": "Gizmodo",
-   "url": "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/"
+   "title": "Gemini 4 CarbonとNeonに暗号解析対策が導入",
+   "summary": "DeepMindは2026年12月27日、Gemini 4 CarbonとGemini 4 Neonに暗号解析のセーフガードを導入しました。何が拒否され、何が引き続き許可されるのか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/gemini-4-carbon-neon-cryptanalysis-safeguards"
   },
   {
-   "title": "「なぜそこで使った（笑）」 『VIVANT』制作陣が「生成AI」導入したシーンが「まさかの場所」すぎる（マグミクス）",
-   "summary": "ドラマ『VIVANT』第2シーズンでは、考察とは別にもうひとつ、「生成AI」の楽しみ方が提示されていました。えっ「全然分からん…」「想像ができん」 これが『VIVANT』で生成AIが使われた「まさか",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/ca12a5f3dd1ec762ba6bd9eee9a5eb40bd23a5d8"
+   "title": "Claude Sonnet 5.6 vs GPT-6.2 Sol：同じ価格で、請求額は7倍",
+   "summary": "両方とも$2/$10の定価ですが、Claude Sonnet 5.6はAAタスクあたり$7.96かかるのに対し、GPT-6.2 Solは$1.14です。5ポイントの差と3Dの引き分けが購入の決め手となる場面です。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-sonnet-5-6-vs-gpt-6-2-sol"
   },
   {
-   "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
-   "summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/"
+   "title": "Claude Sonnet 5.6、AA-3D v2で1259 Eloの第3位にランクイン",
+   "summary": "Claude Sonnet 5.6はAA-3D v2で1,259 Eloを記録して3位にランクし、Claude Opus 5.6の1つ上、Claude Sonnet 5.5を149 Elo上回っています。スコアが示すもの。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-sonnet-5-6-aa-3d-v2"
   },
   {
-   "title": "アンソロピック【ANT】：株価・株式情報",
-   "summary": "アンソロピック【ANT】の株式チャート推移をご覧いただけます。前日終値、高値、安値はもちろんのこと出来高や売買代金もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/quote/ANT"
+   "title": "データセンター反発に対応―アンソロピックとOpenAI、地域渉外職を最大29万5000ドルで募集",
+   "summary": "AIインフラの要であるデータセンターへの反発が国内外で広がるなか、アンソロピックとOpenAIは建設地の住民との関係づくりを担う人材を高給で募集している。反発が特に強いのはテキサス州だ。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261228/884598.html"
   }
  ]
 }
