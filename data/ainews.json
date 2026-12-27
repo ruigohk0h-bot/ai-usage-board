@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T17:05:13+09:00",
+ "updated_at": "2026-12-27T18:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "マスク氏、Grok 4.8のベンチマークを公開：1.8兆パラメータ版の総合スコア56.8、複数基準でGemini 4 Neonを上回ると主張",
+   "summary": "イーロン・マスク氏がX上で次世代モデルGrok 4.8の社内ベンチマークデータを公開し、複数のテストでGoogleのGemini 4 Neonを上回ったと主張した。同氏が公表した…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/629d6311-1683-4277-a3ac-d7524ddad15d"
+  },
+  {
+   "title": "「必ず確認してから動く」はずが一部白紙に――Claude Duet、予定済みタスクは例外と判明",
+   "summary": "送信ボタンを押す前、支払いを確定する前には必ず聞いてくる。 Anthropicの自律型AIエージェント「Claude Duet」は、そう説明されて登場しました。 ところが本国の変更ログには、それと矛盾する一文がさりげなく […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/16940/"
+  },
+  {
+   "title": "ChatGPT ヘルスケア、米検査大手2社と連携―検査結果の理解や受診準備を支援",
+   "summary": "米臨床検査大手のラボコープ（Labcorp）とクエスト・ダイアグノスティクス（Quest Diagnostics）は2026年12月9日、OpenAIの「ChatGPT ヘルスケア」との連携を発表した。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261227/884565.html"
+  },
   {
    "title": "製造業における人工知能 (AI)の世界シェアと主要企業",
    "summary": "shivikaanaleigh855が投稿。 📥 無料のサンプルレポートを入手 市場分析・主要トレンド・競争状況を今すぐ確認できます 📥 無料サンプルレポートをリクエストする 製造業における人工知能 (AI)の世界シェアは、一部の大手に集中しているのでしょうか、それとも多く…",
    "source": "pando.life",
    "url": "https://pando.life/article/4922962"
-  },
-  {
-   "title": "生成AIで画像診断報告書の作成を支援牛久愛和総合病院で実証実験開始｜嗣江建栄",
-   "summary": "― 読影医の負担を減らし、遠隔画像診断支援の件数拡大をめざす ―生成AIで画像診断報告書の作成を支援牛久愛和総合病院で実証実験開始https://prtimes.com/main/html/rd/p/000000022.000126973.html",
-   "source": "JIJICO",
-   "url": "https://mbp-japan.com/tokyo/viewsend-ict/column/5250614/"
-  },
-  {
-   "title": "AI企業の研究者はなぜ辞めたのか Anthropic・OpenAI・Google DeepMindを離れた9人が語る理由",
-   "summary": "TechCrunchが「少なくとも16人」と報じたAI研究者の退職と解雇。解雇の3人を分け、本人の文章を読んだAnthropic、OpenAI、Google DeepMindの9人が挙げた理由を、会社ごとの表で整理します。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/124404/"
-  },
-  {
-   "title": "ゲアン省は、2030年までの人工知能分野の人材育成計画を発表した。",
-   "summary": "タイ・ヴァン・タイン省人民委員会副委員長は最近、首相の決定第1528/QD-TTg号および教育訓練省の計画第2116/KH-BGDĐT号を具体化するため、2030年までの省内における人工知能（AI）人材育成に関する計画第1285/KH-UBND号（2035年までの展望を含む）に…",
-   "source": "Vietnam.vn",
-   "url": "https://www.vietnam.vn/ja/nghe-an-ban-hanh-ke-hoach-phat-trien-nhan-luc-tri-tue-nhan-tao-den-nam-2030"
   }
  ]
 }
