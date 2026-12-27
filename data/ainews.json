@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-28T05:05:13+09:00",
+ "updated_at": "2026-12-28T06:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "ChatGPTとGeminiに年金見込み額を計算させたら、公的年金シミュレーターとどれだけズレた？",
+   "summary": "「学生時代に年金に入っていなかった」「保険料を免除してもらった期間がある」。将来の年金がいくらになるか気になったとき、ChatGPTやGeminiなどの生成AIに計算を頼む方もいるでしょう。ただ、もっともらしい金額が出ても、そのまま信じてよいかは気になります。",
+   "source": "FP Cafe",
+   "url": "https://fpcafe.jp/mocha/5387"
+  },
   {
    "title": "［四季］今年を「ＡＩ（人工知能）暴走元年」と名付けたい",
    "summary": "今年を「ＡＩ（人工知能）暴走元年」と名付けたい。国家機密から社会インフラ、個人資産に至るまでサイバー攻撃が常態化した▼人型ロボットが生活や産業支援に導入される半面、中国では軍事用の開発も進む。戦争は ...",
@@ -15,16 +21,10 @@
    "url": "https://note.com/takapon/n/n2606a8cd33b0"
   },
   {
-   "title": "Samsung Display、モニター向けで初の1100 Hz対応OLEDパネルを発表",
-   "summary": "Samsung Displayが1100 Hzに達する27インチQD-OLEDパネルを発表した。600 Hzとの2モードを備え、31.5インチ5Kパネルとともに2027年1月のCESで展示する。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48553/samsung-display-1100hz-qd-oled-monitor-panel-ces-2027"
-  },
-  {
-   "title": "Apple、iPhoneに「ヘルス年齢」を公開、日本語にも対応",
-   "summary": "Appleは2026年12月14日に配信したiOS 27.3で、ヘルスケアアプリに 「ヘルス年齢」 （英語名Health Age）を追加しました。体が実年齢より若い人に近いのか、年上の人に近いのかを示す指標です。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48563/apple-herusu-nenrei-iphone-ios-27-3"
+   "title": "アンソロピック【ANT】：株価・株式情報",
+   "summary": "アンソロピック【ANT】の株式チャート推移をご覧いただけます。前日終値、高値、安値はもちろんのこと出来高や売買代金もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/quote/ANT"
   }
  ]
 }
