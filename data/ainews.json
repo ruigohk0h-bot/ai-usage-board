@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-27T15:05:16+09:00",
+ "updated_at": "2026-12-27T16:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "生成AIで画像診断報告書の作成を支援牛久愛和総合病院で実証実験開始｜嗣江建栄",
+   "summary": "― 読影医の負担を減らし、遠隔画像診断支援の件数拡大をめざす ―生成AIで画像診断報告書の作成を支援牛久愛和総合病院で実証実験開始https://prtimes.com/main/html/rd/p/000000022.000126973.html",
+   "source": "JIJICO",
+   "url": "https://mbp-japan.com/tokyo/viewsend-ict/column/5250614/"
+  },
   {
    "title": "AI企業の研究者はなぜ辞めたのか Anthropic・OpenAI・Google DeepMindを離れた9人が語る理由",
    "summary": "TechCrunchが「少なくとも16人」と報じたAI研究者の退職と解雇。解雇の3人を分け、本人の文章を読んだAnthropic、OpenAI、Google DeepMindの9人が挙げた理由を、会社ごとの表で整理します。",
@@ -19,12 +25,6 @@
    "summary": "2026年12月27日（日） ゲームプレイトレイラーが18万回以上再生されている開発中のインディーゲーム『CODEXIUM』が、ユーザーからの反応を受け、正式版での生成AI音楽の使用を取りやめると発表しました。 一方、人気怪談師が全面監修する新作ホラーゲームも発表されました。",
    "source": "note",
    "url": "https://note.com/umeizanagi/n/n544b59c23d1a"
-  },
-  {
-   "title": "韓国CU、ChatGPT・Claudeから商品推薦・在庫照会まで…コンビニ業界初の「Pocket CU MCP」",
-   "summary": "BGF Retailが運営する韓国のコンビニCUは、今月からChatGPT、Claude、Kakao Toolsなど外部AIプラットフォームで商品推薦や店舗別在庫照会が可能な「Pocket CU…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/ef226c33-846f-4e7d-ba9d-6b2cb86238a2"
   }
  ]
 }
