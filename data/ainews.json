@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T03:05:12+09:00",
+ "updated_at": "2026-12-28T04:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "Samsung Display、モニター向けで初の1100 Hz対応OLEDパネルを発表",
+   "summary": "Samsung Displayが1100 Hzに達する27インチQD-OLEDパネルを発表した。600 Hzとの2モードを備え、31.5インチ5Kパネルとともに2027年1月のCESで展示する。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/48553/samsung-display-1100hz-qd-oled-monitor-panel-ces-2027"
+  },
+  {
+   "title": "Apple、iPhoneに「ヘルス年齢」を公開、日本語にも対応",
+   "summary": "Appleは2026年12月14日に配信したiOS 27.3で、ヘルスケアアプリに 「ヘルス年齢」 （英語名Health Age）を追加しました。体が実年齢より若い人に近いのか、年上の人に近いのかを示す指標です。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/48563/apple-herusu-nenrei-iphone-ios-27-3"
+  },
+  {
+   "title": "Google、Gemini 4 CarbonとNeonで暗号解読をブロック",
+   "summary": "Google DeepMindは2026年12月27日、最新モデルのGemini 4 CarbonとNeonに 暗号解読を防ぐ保護機能 の展開を始めたと発表した。このフィルターは、広く使われている暗号を破るためにGeminiが悪用されるのを防ぐものだ。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/48573/google-gemini-4-carbon-neon-ango-kaidoku-block"
+  },
   {
    "title": "グーグル・ディープマインド、最新Geminiに暗号解読を防ぐ専用対策 利用禁止も明記",
    "summary": "グーグル・ディープマインドは12月27日、最新の生成AI「Gemini」であるCarbonとNeonに、広く使われる暗号の解読を防ぐ専用の安全対策を順次導入していると発表した。生成AIの禁止用途ポリシーも更新し、暗号の安全性を下げる目的での利用の禁止を明記する。",
    "source": "ビジネス+IT",
    "url": "https://www.sbbit.jp/article/cont1/189737"
-  },
-  {
-   "title": "アンソロピックの「Claude」、温かさより正確さを優先―研究で「親しみやすいAIはエラー60%増」と判明",
-   "summary": "アンソロピック は、主力チャットボットを意図的により「口数の少ない」ものにしている。同社はこのトレードオフに見合う価値があると主張する。研究によれば、より温かく同調的なAIアシスタントは、測定可能な形で精度が低いという。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/4f40deae-1a2b-423b-b257-752da2208011"
-  },
-  {
-   "title": "Gemini 4 CarbonとNeonに暗号解析対策が導入",
-   "summary": "DeepMindは2026年12月27日、Gemini 4 CarbonとGemini 4 Neonに暗号解析のセーフガードを導入しました。何が拒否され、何が引き続き許可されるのか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gemini-4-carbon-neon-cryptanalysis-safeguards"
-  },
-  {
-   "title": "Claude Sonnet 5.6 vs GPT-6.2 Sol：同じ価格で、請求額は7倍",
-   "summary": "両方とも$2/$10の定価ですが、Claude Sonnet 5.6はAAタスクあたり$7.96かかるのに対し、GPT-6.2 Solは$1.14です。5ポイントの差と3Dの引き分けが購入の決め手となる場面です。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-sonnet-5-6-vs-gpt-6-2-sol"
   }
  ]
 }
