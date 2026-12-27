@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T07:05:10+09:00",
+ "updated_at": "2026-12-28T08:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
-   "summary": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/463778d6-7409-4946-b635-216819cccae1"
+   "title": "アンソロピック日本法人の幹部が語る「Claudeの使い方」（WWDJAPAN.com）",
+   "summary": "生成AI「Claude（クロード）」を開発する米アンソロピック（Anthropic）の日本法人で、営業本部長を務める岡田大志氏。毎朝Claudeにカレンダーとメール、Slackを確認させ、その日やる",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/a1f64f4e4aa97b5757109216a60bb9a89f8b2b19"
   },
   {
-   "title": "2026年に使った有料ツールは9つ--2027年も使い続ける7つとその理由",
-   "summary": "サブスクリプションへの支払いが増えすぎるという問題は現実に存在する。筆者は恥ずかしながら、コージーミステリーの専門チャンネルを3つ契約している。ここ4年ほどで、われわれの財布からお金を吸い上げる新たなカテゴリーが登場した。AIの利用料金である。",
-   "source": "ZDNET Japan",
-   "url": "https://japan.zdnet.com/article/35256376/"
+   "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策（ITmedia NEWS）",
+   "summary": "米GoogleのAI研究部門Google DeepMindは12月27日（現地時間）、広く使われている暗号技術の安全性を低下させる目的でのAIモデルの利用禁止を、生成AIの利用ポリシーでより明確にす",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/b74dde0e3ff11f181b42db215d5a5dde092701ed"
   },
   {
-   "title": "Geminiの中でググれる？「Google で検索」ツールが登場！【akutaji Vol.411】",
-   "summary": "「Gemini」アプリの「Google で検索」は、プロンプト入力欄の「+」メニュー内に、「ファイルをアップロード」や「ドライブから追加」「その他のアップロード」などと並ぶ形で新設されています。",
-   "source": "jetstream.blog",
-   "url": "https://jetstream.blog/2026/12/28/gemini-search-with-google-rollout-akutaji-vol411/"
+   "title": "AI主要3社、2026年に計40モデル発表 米政府指令で提供停止、年末に安全規制論が再燃",
+   "summary": "OpenAI、Anthropic、Googleの米AI大手3社は2026年、主要モデルを計40回発表した。Anthropicの「Claude Fable 5」は米政府の輸出管理指令で一時提供停止となり、…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/8bde1bd7-4d3d-4480-bea3-26b5f0bb34ed"
   },
   {
-   "title": "Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる",
-   "summary": "Google DeepMindは12月27日、生成AI「Gemini」がインターネットなどで広く使われている暗号方式の解読に悪用されないよう、新たな制限を導入し始めたと発表した。AIの活用によって、通信や金融システムなどを守る暗号技術が破られるリスクが急速に高まっているという。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35257078/"
+   "title": "最先端AIモデルでアクセス管理強化 外部エージェント連携も焦点に",
+   "summary": "OpenAIとAnthropicを中心に、最先端AIモデルへのアクセス管理を強化する動きが広がっている。Googleも外部AIツールによるWorkspaceデータ接続をMCPなどに限定し、AIエージェント連携のルール整備が新たな焦点となっている。",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/jp/view/144188/higher-barriers-to-frontier-ai-model-access-ai-agent-integration-emerges-as-major-variable"
   }
  ]
 }
