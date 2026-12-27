@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-27T08:05:12+09:00",
+ "updated_at": "2026-12-27T09:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Geminiの「Gem」は18歳以上で終了、「スキル」へ 移ったかを確かめる4つの手順",
-   "summary": "18歳以上の個人向けGeminiの「Gem」は12月17日が削除の日程でした。スキルへの移行後に確かめたい、一覧、無効の下書き、移らないファイル、共有されたGemの4点と、仕事用・学校用アカウントの移行時期、日本語で使うときの注意をGoogleの公式ヘルプをもとに整理します。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/124351/"
+   "title": "WebトラフィックのボットがついにHuman超え — AIエージェントではClaudeがChatGPTを逆転、量子暗号対応も73%に達したCloudflare 2026年報告",
+   "summary": "12月26日、Olimpiu Popが「Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b3040ab511c2372e171d885"
   },
   {
-   "title": "sshsは~/.ssh/configを使うターミナルSSH管理ツール",
-   "summary": "sshsはRustで書かれた無料ソフトで、 ~/.ssh/config ファイルを読み込み 、定義されたサーバーを表で表示して、選んだサーバーにEnterキーで接続します。コードは quantumsheepのGitHubリポジトリ でMITライセンスとして公開されています。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48193/sshs-terminal-ssh-kanri-tool"
+   "title": "Anthropicの内部モデル「Model 7」は思考過程を外部に示さずに複雑な問題を解く — 推論の透明性に依存してきたAI安全性監視の課題",
+   "summary": "12月27日、The Decoderが「Anthropic's internal \"Model 7\" can solve complex problems without showing its work」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b30409e511c2372e171d882"
   },
   {
-   "title": "PDFの文字を無料で編集する方法まとめ",
-   "summary": "PDFはWord文書のように段落を保持していません。保持しているのはページ上の描画情報で、文字は正確な座標に配置されています。Stirling PDFの開発者も、これを理由に 文章の書き換えはエディタで最も作るのが難しい機能 だと説明しています。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48185/pdf-moji-henshu-muryo"
+   "title": "Claude Opus 5.6がコーディング・自動化でAIベンチマーク首位を獲得 — Fable 5.2と同等性能を10分の1のコストで実現",
+   "summary": "12月21日、AIモデル評価機関Artificial Analysisが「Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the …",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b30407c511c2372e171d86d"
   },
   {
-   "title": "WinslopでWindows 11の不要アプリとAI機能を削除",
-   "summary": "クリックする前に、この違いを知っておく必要があります。WinslopとWinslopr名義の最後の版はソースコードを読めますが、FluentTweakerはリポジトリにソースがありません。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48189/winslop-windows-11-debloat-tsukaikata"
+   "title": "ChatGPT検索のランキング要因をOpenAIが初めて公式説明：「関連性・新鮮さ・意図」の3軸、ドメイン権威性への言及はなし",
+   "summary": "12月25日、Search Engine Journalが「OpenAI Explains How ChatGPT Search Ranks Web Results」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b3042fb511c2372e171d963"
   }
  ]
 }
