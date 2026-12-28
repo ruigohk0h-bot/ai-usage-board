@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T08:05:12+09:00",
- "stale": true,
+ "updated_at": "2026-12-28T10:05:12+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "アンソロピック日本法人の幹部が語る「Claudeの使い方」（WWDJAPAN.com）",
-   "summary": "生成AI「Claude（クロード）」を開発する米アンソロピック（Anthropic）の日本法人で、営業本部長を務める岡田大志氏。毎朝Claudeにカレンダーとメール、Slackを確認させ、その日やる",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/a1f64f4e4aa97b5757109216a60bb9a89f8b2b19"
+   "title": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践",
+   "summary": "従来型のERPから、AIを軸とする次世代のERPへ──。企業はこの変化をどう受け止め、日々の業務に生かしていくべきか。米オラクルの年次コンファレンス「SuiteWorld 2026」では、先進ユーザーが「NetSuite Next」を活用した業務効率化の取り組みを披露した。",
+   "source": "IT Leaders",
+   "url": "https://it.impress.co.jp/articles/-/30168"
   },
   {
-   "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策（ITmedia NEWS）",
-   "summary": "米GoogleのAI研究部門Google DeepMindは12月27日（現地時間）、広く使われている暗号技術の安全性を低下させる目的でのAIモデルの利用禁止を、生成AIの利用ポリシーでより明確にす",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/b74dde0e3ff11f181b42db215d5a5dde092701ed"
+   "title": "生成AIを活用した新サービス「AIダイジェスト（β版）」先行提供開始のお知らせ【マネースクエア】",
+   "summary": "「毎日が財産になる」をコーポレートスローガンに、FX・CFD の自動売買を通じて中長期的な資産形成環境をご提供する株式会社マネースクエア(本社：東京都港区、代表取締役会長兼社長：相葉 斉、以下「当社」)は、この度、AlpacaTech株式会社（本社：東京都千代田区、代表取締役C…",
+   "source": "Newscast.jp",
+   "url": "https://newscast.jp/smart/news/5509293"
   },
   {
-   "title": "AI主要3社、2026年に計40モデル発表 米政府指令で提供停止、年末に安全規制論が再燃",
-   "summary": "OpenAI、Anthropic、Googleの米AI大手3社は2026年、主要モデルを計40回発表した。Anthropicの「Claude Fable 5」は米政府の輸出管理指令で一時提供停止となり、…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/8bde1bd7-4d3d-4480-bea3-26b5f0bb34ed"
+   "title": "Geminiに暗号解読ガードレール、Googleは「ごく一部の特定の要求」に限定と説明――背景に12月2日のNSA勧告",
+   "summary": "Googleが、Geminiの最新モデルに暗号解読へつながる要求を拒否するガードレールを導入しました。 対象はまず「Carbon」と「Neon」の2モデルからです。 発表は2026年12月27日、TechCrunchが報 […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17275/"
   },
   {
-   "title": "最先端AIモデルでアクセス管理強化 外部エージェント連携も焦点に",
-   "summary": "OpenAIとAnthropicを中心に、最先端AIモデルへのアクセス管理を強化する動きが広がっている。Googleも外部AIツールによるWorkspaceデータ接続をMCPなどに限定し、AIエージェント連携のルール整備が新たな焦点となっている。",
-   "source": "디지털투데이",
-   "url": "https://www.digitaltoday.co.kr/jp/view/144188/higher-barriers-to-frontier-ai-model-access-ai-agent-integration-emerges-as-major-variable"
+   "title": "NVIDIA garak LLMスキャナー：インストール、プローブ、初回実行",
+   "summary": "NVIDIA garak 0.18.0 は2026年12月4日にデフォルトのプローブを変更しました。explainx.ai のガイドが正しく捉えている点、未検証の点、そしてベースラインを再設定する方法。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/nvidia-garak-llm-scanner-install-probes-first-run-explainx-ai"
   }
  ]
 }
