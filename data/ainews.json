@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-29T01:05:12+09:00",
+ "updated_at": "2026-12-29T02:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "OpenAIの135億ドル流出と対中AIチップ法案がAI株を揺るがす中、Cerebrasが9%下落",
+   "summary": "Cerebras Systems （CBRS）は月曜午前の取引で9%下落した。フィナンシャル・タイムズが、OpenAIが前四半期に135億ドル（約2.2兆円）の現金を流出させ、第4四半期の売上目標を下回っていると報じたことを受けた動きだ。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/6c83610d-cfde-408b-bd80-191de3e981ce"
+  },
+  {
+   "title": "マスク氏、Grok 1.8Tがチップ設計で公開中の全ライバルに匹敵と主張 Anthropicの牙城を狙う",
+   "summary": "イーロン・マスク氏は、 SpaceX が近く投入するGrok 1.8Tモデルが、実世界のチップ設計において公開されているあらゆるフロンティアモデルと同等以上の性能を発揮していると述べた。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/62f5b83a-af33-4248-9ebe-d70fd8c2b865"
+  },
   {
    "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
    "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
@@ -13,18 +25,6 @@
    "summary": "OpenAIのクラウドコンピューティング供給企業の株価は月曜日に下落した。同AI研究所の第4四半期決算が社内目標を下回り、135億ドル（約2.2兆円）の現金を燃焼したとの報道を受け、レンタルAI計算資源に対する需要の持続性に新たな疑念が生じた。",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/a62f4e50-62ec-425f-9e6c-d31d10c6fd3e"
-  },
-  {
-   "title": "ニューラルネットワークも勾配降下法も不要：OpenAIの翁家翌氏、純粋コードのエージェントが複数タスクで深層学習を凌駕と主張",
-   "summary": "OpenAIの強化学習研究者・翁家翌氏が先日長文を発表し、広く議論を呼ぶ判断を示した。大規模言語モデルが直接書き出した純粋なコードプログラムは、ニューラルネットワークに依存せず、勾配降下法も使わずに、複数の古典的タスクで深層学習モデルを上回る性能を達成できるという。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/36bb2837-985b-446d-a425-5b62fa8bc644"
-  },
-  {
-   "title": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳？話題の動画は模擬だった",
-   "summary": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳したとする動画が拡散し、2日で160万回超再生された。しかし画面下には翻訳は模擬だと明記されている。Claudeは音声を入力できず、字幕の英語フレーズは作られたもので、実測されたのは音の高さや口の動きだけだ。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/49051/did-claude-opus-5-6-translate-a-baby-s-ja"
   }
  ]
 }
