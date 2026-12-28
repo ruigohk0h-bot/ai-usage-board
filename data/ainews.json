@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T02:05:12+09:00",
+ "updated_at": "2026-12-29T03:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "Anthropicの時価総額2兆ドル突破に批判殺到 元米ホワイトハウスAI責任者「最も危険な超知能企業」と糾弾",
+   "summary": "人工知能（AI）開発企業の Anthropic （ANT）は上場から1カ月余りで時価総額が2兆ドル（約325.2兆円）を突破したが、その技術路線と市場への影響力をめぐる論争も同時に高まっている。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/8515eb0c-d16c-4873-9064-70eaf6c40ef1"
+  },
+  {
+   "title": "マネースクエアが生成AI活用の新サービス「AIダイジェスト（β版）」を先行提供開始",
+   "summary": "AIダイジェスト（β版）は、生成AIを用いて相場ニュースを要約し、ユーザーの運用実績と同一画面で確認…",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/d36ef412-12d4-4de3-82d9-602e0661ee84"
+  },
+  {
+   "title": "アンソロピック【ANT】：株価・株式情報",
+   "summary": "アンソロピック【ANT】の株式チャート推移をご覧いただけます。前日終値、高値、安値はもちろんのこと出来高や売買代金もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/quote/ANT"
+  },
   {
    "title": "OpenAIの135億ドル流出と対中AIチップ法案がAI株を揺るがす中、Cerebrasが9%下落",
    "summary": "Cerebras Systems （CBRS）は月曜午前の取引で9%下落した。フィナンシャル・タイムズが、OpenAIが前四半期に135億ドル（約2.2兆円）の現金を流出させ、第4四半期の売上目標を下回っていると報じたことを受けた動きだ。",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/6c83610d-cfde-408b-bd80-191de3e981ce"
-  },
-  {
-   "title": "マスク氏、Grok 1.8Tがチップ設計で公開中の全ライバルに匹敵と主張 Anthropicの牙城を狙う",
-   "summary": "イーロン・マスク氏は、 SpaceX が近く投入するGrok 1.8Tモデルが、実世界のチップ設計において公開されているあらゆるフロンティアモデルと同等以上の性能を発揮していると述べた。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/62f5b83a-af33-4248-9ebe-d70fd8c2b865"
-  },
-  {
-   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261228-amazon-instinct/"
-  },
-  {
-   "title": "OpenAIの第4四半期未達と135億ドルの資金燃焼でAI支出懸念が拡大、ネビウス、コアウィーブ、オラクルが下落",
-   "summary": "OpenAIのクラウドコンピューティング供給企業の株価は月曜日に下落した。同AI研究所の第4四半期決算が社内目標を下回り、135億ドル（約2.2兆円）の現金を燃焼したとの報道を受け、レンタルAI計算資源に対する需要の持続性に新たな疑念が生じた。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/a62f4e50-62ec-425f-9e6c-d31d10c6fd3e"
   }
  ]
 }
