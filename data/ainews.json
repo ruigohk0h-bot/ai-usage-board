@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T22:05:13+09:00",
+ "updated_at": "2026-12-28T23:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261228-amazon-instinct/"
+   "title": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳？話題の動画は模擬だった",
+   "summary": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳したとする動画が拡散し、2日で160万回超再生された。しかし画面下には翻訳は模擬だと明記されている。Claudeは音声を入力できず、字幕の英語フレーズは作られたもので、実測されたのは音の高さや口の動きだけだ。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/49051/did-claude-opus-5-6-translate-a-baby-s-ja"
+  },
+  {
+   "title": "LiteLoaderCC、Claude DesktopからのUmber Finch削除を確認",
+   "summary": "2026年12月28日付のLiteLoaderCCによる調査の更新によると、安定版Claude Desktop 20.3155.2の公式macOS arm64版およびWindows x64版パッケージには、Umber Finchのデバイスチェックモジュールが含まれなくなった。",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/"
+  },
+  {
+   "title": "OpenAIの増収ペースが鈍化か、10～12月期業績は目標未達",
+   "summary": "英紙フィナンシャル・タイムズ（FT）によると、OpenAIの投資家は、同社が来年、企業価値1兆ドル超での新規株式公開（IPO）を成功させるには、コストを削減するとともに、膨大なユーザー基盤を実際の収益に転換できることを証明する必要があると指摘した。",
+   "source": "Moomoo",
+   "url": "https://www.moomoo.com/ja/news/post/1008628337"
   },
   {
    "title": "Anthropic、Claudeデスクトップの端末チェック機能「Umber Finch」を停止 情報収集範囲に波紋",
    "summary": "Anthropicは、Claudeデスクトップの一部アカウントで試験運用していた端末チェック機能「Umber Finch」を停止した。不正利用対策が目的とされる一方、取得情報の範囲や事前説明の有無を巡り波紋が広がった。",
    "source": "디지털투데이",
    "url": "https://www.digitaltoday.co.kr/jp/view/144669/anthropic-halts-testing-of-claude-desktop-device-check-feature-after-backlash-over-reseller-crackdown"
-  },
-  {
-   "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-   "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/"
-  },
-  {
-   "title": "Windows 11「フォト」のギャラリーはAIエージェントが記述、Microsoftが明かす",
-   "summary": "Microsoftは、Windows 11「フォト」の新ギャラリーのUIを主にAIエージェントが記述したと明らかにした。5週間で1,021コミット、検証の手法と残る疑問も解説する。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48945/windows-11-photo-gallery-ai-agent-microsoft-akasu"
   }
  ]
 }
