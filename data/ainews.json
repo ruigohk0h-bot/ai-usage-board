@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T20:05:13+09:00",
+ "updated_at": "2026-12-28T21:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "『ChatGPT』がカメラ映像と画面共有のリアルタイム会話に対応。iOS・AndroidのPlus以上で利用可能に",
-   "summary": "OpenAIは12月18日、新たな音声モデル『GPT-Live-1.2』を発表しました。『ChatGPT』の音声会話で聞く・話すにくわえて「見る」を同時に処理できるようになり、スマートフォンのカメラ映像や画面を見せながらリアルタイムで会話で",
+   "title": "Windows 11「フォト」のギャラリーはAIエージェントが記述、Microsoftが明かす",
+   "summary": "Microsoftは、Windows 11「フォト」の新ギャラリーのUIを主にAIエージェントが記述したと明らかにした。5週間で1,021コミット、検証の手法と残る疑問も解説する。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/48945/windows-11-photo-gallery-ai-agent-microsoft-akasu"
+  },
+  {
+   "title": "Anthropic、Claude Desktopの隠れたPCチェックを認める",
+   "summary": "Claude Desktopには一部アカウントのPCを調べられる暗号化モジュール「Umber Finch」が含まれていた。読み取り可能な情報、送信内容、Anthropicの説明をまとめる。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/48890/claude-desktop-kakureta-pc-check"
+  },
+  {
+   "title": "中国の人工知能法案、ライフサイクル全体の監督と安全責任を提案",
+   "summary": "中国の人工知能法案は、2026年12月28日、全国人民代表大会常務委員会第14期会議で初めて審議された。全81条の法案は、AI開発の支援とライフサイクル全体にわたる安全監督を組み合わせ、安全上の義務を果たさなかった場合の法的責任を定めるものだが、現在も審議中であり、まだ成立して…",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/"
+  },
+  {
+   "title": "新AIモデル『Gemini Helium』が『Gemini』アプリ全ユーザーに登場。出力トークン40％以上削減、検索のAIモードはAI Pro・Ultra向け",
+   "summary": "Googleは12月19日（現地時間12月18日）、高速かつ低コストで大量の処理や日常の作業をこなす新AIモデル『Gemini Helium』を発表しました。『Gemini』アプリの全ユーザーをはじめ、『Google 検索』のAIモード（対",
    "source": "AppBank",
-   "url": "https://www.appbank.net/2026/12/28/iphone-news/3218102.php"
-  },
-  {
-   "title": "Claudeデスクトップ版にデバイス検査モジュールが組み込まれていたことが発覚、Anthropicはテスト終了を認める",
-   "summary": "AIアシスタント「Claude」のデスクトップクライアントに「Umber Finch」と呼ばれるデバイス検査モジュールが組み込まれていたことが明らかになった。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/02eee7a7-733f-4d49-bbbd-b073dc28030d"
-  },
-  {
-   "title": "生成AIによる架空の論文引用、2025年に約12万8,000件と推定",
-   "summary": "研究論文の参考文献に、実在しない論文の引用がまぎれ込んでいる。米コーネル大学の研究チームは、2025年に発表された論文に含まれる、AIが作った偽の引用を約12万8,000件と推定した。研究は現地時間12月23日に科学誌『ネイチャー』に掲載された。",
-   "source": "フロントロウ",
-   "url": "https://front-row.jp/_ct/141290/"
-  },
-  {
-   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査",
-   "summary": "NTTドコモのモバイル社会研究所は12月28日、プライベートで生成AIの有料版を使う人の割合が7.7... （CNET Japan）（チバテレ+プラス）",
-   "source": "千葉テレビ放送株式会社",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122366576"
+   "url": "https://www.appbank.net/2026/12/28/iphone-news/3218120.php"
   }
  ]
 }
