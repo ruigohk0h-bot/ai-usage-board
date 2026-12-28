@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-28T19:05:12+09:00",
+ "updated_at": "2026-12-28T20:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "『ChatGPT』がカメラ映像と画面共有のリアルタイム会話に対応。iOS・AndroidのPlus以上で利用可能に",
+   "summary": "OpenAIは12月18日、新たな音声モデル『GPT-Live-1.2』を発表しました。『ChatGPT』の音声会話で聞く・話すにくわえて「見る」を同時に処理できるようになり、スマートフォンのカメラ映像や画面を見せながらリアルタイムで会話で",
+   "source": "AppBank",
+   "url": "https://www.appbank.net/2026/12/28/iphone-news/3218102.php"
+  },
+  {
+   "title": "Claudeデスクトップ版にデバイス検査モジュールが組み込まれていたことが発覚、Anthropicはテスト終了を認める",
+   "summary": "AIアシスタント「Claude」のデスクトップクライアントに「Umber Finch」と呼ばれるデバイス検査モジュールが組み込まれていたことが明らかになった。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/02eee7a7-733f-4d49-bbbd-b073dc28030d"
+  },
   {
    "title": "生成AIによる架空の論文引用、2025年に約12万8,000件と推定",
    "summary": "研究論文の参考文献に、実在しない論文の引用がまぎれ込んでいる。米コーネル大学の研究チームは、2025年に発表された論文に含まれる、AIが作った偽の引用を約12万8,000件と推定した。研究は現地時間12月23日に科学誌『ネイチャー』に掲載された。",
@@ -9,22 +21,10 @@
    "url": "https://front-row.jp/_ct/141290/"
   },
   {
-   "title": "Google、AIを活用した暗号解読攻撃を防ぐため「Gemini」に安全対策を追加",
-   "summary": "アルファベット（GOOG、GOOGL）傘下のグーグル・ディープマインドは日曜日、広く利用されている暗号方式の破壊に使われることを防ぐため、最新のGeminiモデルに安全対策を導入し始めたと発表した。",
-   "source": "Moomoo",
-   "url": "https://www.moomoo.com/ja/news/post/1008647578/google-adds-gemini-safeguards-to-prevent-ai-assisted-cryptographic-attacks"
-  },
-  {
-   "title": "北朝鮮のハッカーがChatGPTとGeminiを使い暗号資産を盗む",
-   "summary": "北朝鮮のハッカーが作戦FaceStealerでGemini、ChatGPT、Claude、Grokを使い、マルウェア作成や盗んだファイルの調査、偽ビデオ通話の準備をしていたとウォール・ストリート・ジャーナルが報じた。FBIは18か月で4億ドル超の被害と推計する。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/48670/kitachosen-hakka-chatgpt-gemini-angou-shisan-wo-nusumu"
-  },
-  {
-   "title": "生成AI有料版の私的利用は7.7％、20代男性は5人に1人が課金——ドコモ調査",
-   "summary": "NTTドコモのモバイル社会研究所は12月28日、生成AIの利用実態に関する調査結果を公表した。私生活で生成AIの有料版を使っている人は全体の7.7％にとどまり、前年調査の5.7％から2.0ポイント上昇したものの、依然として1割に満たない水準にとどまった。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/fd1d0779-ecaa-47c0-9c49-09cf1d6df5b3"
+   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査",
+   "summary": "NTTドコモのモバイル社会研究所は12月28日、プライベートで生成AIの有料版を使う人の割合が7.7... （CNET Japan）（チバテレ+プラス）",
+   "source": "千葉テレビ放送株式会社",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122366576"
   }
  ]
 }
