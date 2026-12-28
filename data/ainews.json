@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-28T23:05:12+09:00",
+ "updated_at": "2026-12-29T00:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "OpenAIの第4四半期未達と135億ドルの資金燃焼でAI支出懸念が拡大、ネビウス、コアウィーブ、オラクルが下落",
+   "summary": "OpenAIのクラウドコンピューティング供給企業の株価は月曜日に下落した。同AI研究所の第4四半期決算が社内目標を下回り、135億ドル（約2.2兆円）の現金を燃焼したとの報道を受け、レンタルAI計算資源に対する需要の持続性に新たな疑念が生じた。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/a62f4e50-62ec-425f-9e6c-d31d10c6fd3e"
+  },
+  {
+   "title": "ニューラルネットワークも勾配降下法も不要：OpenAIの翁家翌氏、純粋コードのエージェントが複数タスクで深層学習を凌駕と主張",
+   "summary": "OpenAIの強化学習研究者・翁家翌氏が先日長文を発表し、広く議論を呼ぶ判断を示した。大規模言語モデルが直接書き出した純粋なコードプログラムは、ニューラルネットワークに依存せず、勾配降下法も使わずに、複数の古典的タスクで深層学習モデルを上回る性能を達成できるという。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/36bb2837-985b-446d-a425-5b62fa8bc644"
+  },
   {
    "title": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳？話題の動画は模擬だった",
    "summary": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳したとする動画が拡散し、2日で160万回超再生された。しかし画面下には翻訳は模擬だと明記されている。Claudeは音声を入力できず、字幕の英語フレーズは作られたもので、実測されたのは音の高さや口の動きだけだ。",
@@ -13,18 +25,6 @@
    "summary": "2026年12月28日付のLiteLoaderCCによる調査の更新によると、安定版Claude Desktop 20.3155.2の公式macOS arm64版およびWindows x64版パッケージには、Umber Finchのデバイスチェックモジュールが含まれなくなった。",
    "source": "Unite.AI",
    "url": "https://www.unite.ai/ja/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/"
-  },
-  {
-   "title": "OpenAIの増収ペースが鈍化か、10～12月期業績は目標未達",
-   "summary": "英紙フィナンシャル・タイムズ（FT）によると、OpenAIの投資家は、同社が来年、企業価値1兆ドル超での新規株式公開（IPO）を成功させるには、コストを削減するとともに、膨大なユーザー基盤を実際の収益に転換できることを証明する必要があると指摘した。",
-   "source": "Moomoo",
-   "url": "https://www.moomoo.com/ja/news/post/1008628337"
-  },
-  {
-   "title": "Anthropic、Claudeデスクトップの端末チェック機能「Umber Finch」を停止 情報収集範囲に波紋",
-   "summary": "Anthropicは、Claudeデスクトップの一部アカウントで試験運用していた端末チェック機能「Umber Finch」を停止した。不正利用対策が目的とされる一方、取得情報の範囲や事前説明の有無を巡り波紋が広がった。",
-   "source": "디지털투데이",
-   "url": "https://www.digitaltoday.co.kr/jp/view/144669/anthropic-halts-testing-of-claude-desktop-device-check-feature-after-backlash-over-reseller-crackdown"
   }
  ]
 }
