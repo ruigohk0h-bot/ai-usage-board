@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T05:05:12+09:00",
+ "updated_at": "2026-12-29T06:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AWS、OpenAIモデルで動くAIエージェントの管理基盤をプレビュー公開 実行は自社環境（ビジネス＋IT）",
-   "summary": "AWSは12月28日（米国時間）、OpenAIのモデルで長時間動くAIエージェントを運用できる「Amazon Bedrock Managed Agents for OpenAI」をプレビュー公開した",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/9192a86388b9b02c1eb989965ebae3e347e0a7fc"
+   "title": "Claude Opus 5.6 vs Grok 4.7：トークンは安く、タスクは高く",
+   "summary": "Grok 4.7は$2/$6で掲載されているのに対し、Claude Opus 5.6は$4/$20だが、インデックスタスクあたりのコストは$16.07対$11.54、スコアは34対65。AA v5.1.1で31ポイントの差。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-grok-4-7"
+  },
+  {
+   "title": "Claude Opus 5.6 対 Claude Mythos 5：半額、ゲートなし",
+   "summary": "Claude Mythos 5はゲート制限付きで、登場から6か月、価格は$10/$50。Claude Opus 5.6はGAで$4/$20、AA Indexは65。ゲートが今なお何をもたらすか、購入者別に。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-mythos-5"
+  },
+  {
+   "title": "Claude Opus 5.6 対 Claude Fable 5.5：Fable 5.5 は実在しない",
+   "summary": "比較対象となる Claude Fable 5.5 は存在しません Claude Opus 5.6 。2026年12月29日時点で、同社のモデル一覧には最新の Fable として Claude Fable 5.2 が掲載されており、Claude Opus 5.6、 Claude …",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-fable-5-5"
   },
   {
    "title": "Claude Opus 5.6 対 Gemini 4 Hydrogen：タスクコストが形勢を逆転させる",
    "summary": "Gemini 4 Hydrogenはトークンあたりのコストが2.7分の1なのに、最適な設定ではタスクあたり$3.74、一方Claude Opus 5.6はデフォルトのmediumで59を$1.62でこなします。",
    "source": "OrcaRouter",
    "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gemini-4-hydrogen"
-  },
-  {
-   "title": "Codex CloudがiPhoneアプリのプレビューを発表、Macなしで確認",
-   "summary": "CodexはChatGPTを手がけるOpenAIのプログラミングエージェントです。ふだんの言葉で書いた依頼を受け取り、コードを書き換えてコマンドを実行します。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/49153/codex-cloud-iphone-apuri-purebyu-mac-fuyo"
-  },
-  {
-   "title": "Claude Opus 5.6 リサーチブロック：今、誰が去ろうとしているのか",
-   "summary": "EleutherAIはClaudeをGeminiに切り替える見込みで、研究者たちはOpus 5.6の研究利用制限を理由にサブスクリプションを解約している。何が変わり、なぜ重要なのか。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-research-blocks-declaude-boycott"
   }
  ]
 }
