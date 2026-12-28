@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T16:05:14+09:00",
+ "updated_at": "2026-12-28T17:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「OK」の一言でトークンが6.2万消えた — Claude Codeがコーディング開始前にAPI料金を食い尽くす仕組みを実測分解",
-   "summary": "12月27日、Yadullah Abidiが「I asked Claude Code for a one-word reply and it sent 62,000 tokens before I'd even started coding, so I took my setu…",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b31920c511c2372e1722d68"
+   "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超 ドコモ調査",
+   "summary": "NTTドコモのモバイル社会研究所は28日、生成AIの利用状況に関する調査結果を発表した。プライベートで生成AIの有料版を使う人の割合は、2025年2月の5.7％から2026年2月には7.7％へと、1年で2.0ポイント上昇した。20代男性では21.4％と、5人に1人を超えた。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168590.html"
   },
   {
-   "title": "OSもCUDAも捨てたアセンブリ製AI推論エンジン「llm.asm」がRTX 3090でllama.cppの2.6倍速を達成 — ソフトウェアスタック丸ごと自作で300トークン/秒超",
-   "summary": "12月27日、Sebastian Castellanosが「NVIDIA's RTX 3090 Runs Alibaba's Qwen3 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, …",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b319224511c2372e1722d76"
+   "title": "社内で動かす大型ローカルLLM――「NVIDIA DGX Station」実践ガイド 第2回：DGX Stationのクイックスタート～セットアップと動作確認～",
+   "summary": "連載1回目の前回では、自分たちで管理できるローカルLLMが求められる理由と、 NVIDIA DGX Station™（以下、DGX Station） の特徴を紹介した。",
+   "source": "CGWORLD.jp",
+   "url": "https://cgworld.jp/special-feature/202612-localllm-dgxstation-002.html"
   },
   {
-   "title": "数百ドルのミニPCとローカルLLMでスマートホームを動かす — クラウド不要、毎朝ブリーフィングまで自動生成",
-   "summary": "12月26日、How-To Geekが「This is the local LLM I use to power my smart home (and here's what it can do)」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b31933c511c2372e1722e20"
+   "title": "ハッキングに揺れた移動通信各社…セキュリティーを強化し、人工知能を突破口に【2026年通信業界総括】",
+   "summary": "丙午年の通信業界を貫くキーワードは、間違いなく情報セキュリティーと人工知能（AI）だった。移動通信各社は、サイバー侵害を受けて失墜した市場の信頼を取り戻そうと、相次いで個人情報保護・セキュリティー体制を見直した。",
+   "source": "매일경제",
+   "url": "https://www.mk.co.kr/jp/it/12244258"
   },
   {
-   "title": "Claude Desktopはあなたの知らないうちに23GB超のUbuntu VMをインストールしている",
-   "summary": "12月27日、Olimpiu Popが「Do You Know What Claude Installs on Your Local Machine While You're Not Looking?」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b3191fd511c2372e1722d61"
+   "title": "千葉銀、法人へ生成AIを無料提供 ビジネスポータルに搭載",
+   "summary": "千葉銀行は12月28日、法人・個人事業主向けデジタルチャネル「ちばぎんビジネスポータル」に、生成AI（人工知能）サービス「C-chatSupport（シーチャットサポート）」を搭載したと発表した。24日から利用でき、ポータルの利用者は別途",
+   "source": "ニッキンONLINE",
+   "url": "https://www.nikkinonline.com/article/451535"
   }
  ]
 }
