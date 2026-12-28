@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T14:05:13+09:00",
+ "updated_at": "2026-12-28T15:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "ARC-AGI-3、AIスコアが0.5％から99.9％へ 未知環境で進んだ汎化能力、次期版は「発明」を測定へ",
-   "summary": "AIエージェントの汎化能力を測る対話型ベンチマーク「ARC-AGI-3」で、AIのスコアが2026年3月の最高2.78％から9月には99.9％へ急上昇した。12月21日にはAnthropic…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/52522c7b-4566-4e27-8d01-4eeb9812736f"
+   "title": "生成ＡＩで仕事減の「不安ある」３４％ 道民意識調査 「使ったことがない」５０％",
+   "summary": "北海道新聞社は、急速に普及する生成AI（人工知能）に関する道民意識調査を実施した。「AIによって自身や家族の仕事が減ることへの不安がある」と34％が回答。72％がAIを使える人と使えない人の間で格差が...",
+   "source": "北海道新聞デジタル",
+   "url": "https://www.hokkaido-np.co.jp/article/1434571/"
   },
   {
-   "title": "「なぜそこで使った（笑）」 『VIVANT』制作陣が「生成AI」導入したシーンが「まさかの場所」すぎる（マグミクス）",
-   "summary": "ドラマ『VIVANT』第2シーズンでは、考察とは別にもうひとつ、「生成AI」の楽しみ方が提示されていました。えっ「全然分からん…」「想像ができん」 これが『VIVANT』で生成AIが使われた「まさか",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/ca12a5f3dd1ec762ba6bd9eee9a5eb40bd23a5d8"
+   "title": "Google DeepMind、Geminiの暗号解読の悪用を制限 CarbonとNeonに対策導入",
+   "summary": "Google DeepMindは、生成AI「Gemini」を使って広く普及した暗号の安全性を損なう行為への対策を強化している。2026年12月27日付の公式ブログによると、最新モデルのCarbonとNeonに専用の安全対...",
+   "source": "NOVAIST",
+   "url": "https://novaist.jp/articles/gemini-cryptography-safeguards/"
   },
   {
-   "title": "プレスリリース：公式LINE拡張ツール「エルメ」、Claudeのコネクタに対応開始（PR TIMES）",
-   "summary": "株式会社ミショナのLINE公式アカウント拡張ツール「L Message（エルメ）」が、AIアシスタント「Claude」から直接操作できるようになりました。会話で指示するだけで設定作業を任せられます。",
-   "source": "毎日新聞",
-   "url": "https://mainichi.jp/articles/20261228/pr2/00m/020/387000c"
+   "title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
+   "summary": "日本語に強い国産の大規模言語モデル(LLM)で、従来モデルから推論能力やエージェント機能を高めた「LLM-jp-4.2」シリーズが登場した。国立情報学研究所の大規模言語モデル研究開発センター(LLMC)が12月25日に発表したもの。",
+   "source": "PC Watch",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2168552.html"
   },
   {
-   "title": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始 ガバメントクラウド上で実現",
-   "summary": "2024年からのつくば市とユードムの協働の結果、行政の基幹業務を支援する生成AIを、2026年12月28日に正式リリース完了株式会社ユードム（本社：茨城県水戸市、代表取締役社長：森淳一）は、つくば市（...",
-   "source": "Excite エキサイト",
-   "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-28-167005-11/"
+   "title": "商用利用可能な同時双方向音声対話モデル「LLM-jp-Live」公開、相づちや割り込みに対応",
+   "summary": "12月25日、国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は、同時双方向音声対話モデル「LLM-jp-Live」を一般公開しました。 図1 人手評価におけるペア比較の結果 主宰するLLM勉強会 […]",
+   "source": "Mogura VR",
+   "url": "https://www.moguravr.com/nii-llm-jp-live-full-duplex-voice-ai/"
   }
  ]
 }
