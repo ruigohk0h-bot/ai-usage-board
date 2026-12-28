@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-29T00:05:14+09:00",
+ "updated_at": "2026-12-29T01:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261228-amazon-instinct/"
+  },
   {
    "title": "OpenAIの第4四半期未達と135億ドルの資金燃焼でAI支出懸念が拡大、ネビウス、コアウィーブ、オラクルが下落",
    "summary": "OpenAIのクラウドコンピューティング供給企業の株価は月曜日に下落した。同AI研究所の第4四半期決算が社内目標を下回り、135億ドル（約2.2兆円）の現金を燃焼したとの報道を受け、レンタルAI計算資源に対する需要の持続性に新たな疑念が生じた。",
@@ -19,12 +25,6 @@
    "summary": "Claude Opus 5.6が赤ちゃんの泣き声を翻訳したとする動画が拡散し、2日で160万回超再生された。しかし画面下には翻訳は模擬だと明記されている。Claudeは音声を入力できず、字幕の英語フレーズは作られたもので、実測されたのは音の高さや口の動きだけだ。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/49051/did-claude-opus-5-6-translate-a-baby-s-ja"
-  },
-  {
-   "title": "LiteLoaderCC、Claude DesktopからのUmber Finch削除を確認",
-   "summary": "2026年12月28日付のLiteLoaderCCによる調査の更新によると、安定版Claude Desktop 20.3155.2の公式macOS arm64版およびWindows x64版パッケージには、Umber Finchのデバイスチェックモジュールが含まれなくなった。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/"
   }
  ]
 }
