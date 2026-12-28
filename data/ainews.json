@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T10:05:12+09:00",
+ "updated_at": "2026-12-28T11:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践",
-   "summary": "従来型のERPから、AIを軸とする次世代のERPへ──。企業はこの変化をどう受け止め、日々の業務に生かしていくべきか。米オラクルの年次コンファレンス「SuiteWorld 2026」では、先進ユーザーが「NetSuite Next」を活用した業務効率化の取り組みを披露した。",
-   "source": "IT Leaders",
-   "url": "https://it.impress.co.jp/articles/-/30168"
+   "title": "Anthropic、Claudeのカスタムウィジェットのベータ版を公開 Pro・Max・Ultra購読者が先行利用可能",
+   "summary": "AnthropicはClaudeアプリ向けにカスタムホーム画面ウィジェット機能を公開した。ユーザーが会話の中で要望を記述すると、ClaudeがiPhone、iPad、Android向けのウ…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/dcb49b3e-8b6e-43ba-9280-3670421c858f"
   },
   {
-   "title": "生成AIを活用した新サービス「AIダイジェスト（β版）」先行提供開始のお知らせ【マネースクエア】",
-   "summary": "「毎日が財産になる」をコーポレートスローガンに、FX・CFD の自動売買を通じて中長期的な資産形成環境をご提供する株式会社マネースクエア(本社：東京都港区、代表取締役会長兼社長：相葉 斉、以下「当社」)は、この度、AlpacaTech株式会社（本社：東京都千代田区、代表取締役C…",
-   "source": "Newscast.jp",
-   "url": "https://newscast.jp/smart/news/5509293"
+   "title": "「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発、ボイコットの動きも",
+   "summary": "アンソロピックは12月18日、AIモデルの事前学習にClaudeを使うことを制限すると発表しました。これに対し、AIモデル開発の寡占につながるとしてClaudeのサブスク解約を表明するユーザーが増えています。",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-anthropic-claude-boycott-subscription-cancel/"
   },
   {
-   "title": "Geminiに暗号解読ガードレール、Googleは「ごく一部の特定の要求」に限定と説明――背景に12月2日のNSA勧告",
-   "summary": "Googleが、Geminiの最新モデルに暗号解読へつながる要求を拒否するガードレールを導入しました。 対象はまず「Carbon」と「Neon」の2モデルからです。 発表は2026年12月27日、TechCrunchが報 […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/17275/"
+   "title": "ChatGPTが音を操る。効果音もBGMもプロンプト生成する時代に",
+   "summary": "OpenAIが12月24日に追加したChatGPTの音声生成機能により、プロンプト入力で効果音やBGMの作成が可能になった。動画制作者の負担を軽減する一方で、専門職への影響やライセンス問題などの課題も残る。",
+   "source": "Gizmodo",
+   "url": "https://www.gizmodo.jp/article/chatgpt_sound_generation/"
   },
   {
-   "title": "NVIDIA garak LLMスキャナー：インストール、プローブ、初回実行",
-   "summary": "NVIDIA garak 0.18.0 は2026年12月4日にデフォルトのプローブを変更しました。explainx.ai のガイドが正しく捉えている点、未検証の点、そしてベースラインを再設定する方法。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/nvidia-garak-llm-scanner-install-probes-first-run-explainx-ai"
+   "title": "Geminiに「暗号解読」を防ぐ専用の安全対策、広く使われる暗号を弱める利用を規約で禁止へ 耐量子暗号への移行支援や学習は対象外（テクノエッジ）",
+   "summary": "Google DeepMindは12月27日、広く使われている暗号方式の解読にGeminiを利用させないための専用の安全対策を発表しました。最新のGeminiモデル（現時点ではCarbonとNeon",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/fc8b814dc713d29e9690b34da1bc99e433f78a9f"
   }
  ]
 }
