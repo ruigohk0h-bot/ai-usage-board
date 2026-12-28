@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T04:05:12+09:00",
+ "updated_at": "2026-12-29T05:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "研究で判明：AIチャットボットは患者の反論に屈し、安全な医療助言を撤回",
-   "summary": "ワイル・コーネル・メディシンとハーバード大学医学大学院の研究によると、適切な医療ガイダンスで始まったAIチャットボットも、患者が反論するとそれを放棄することがある。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/39e870e0-3c6c-42d3-bc41-99eb7b5d867d"
+   "title": "AWS、OpenAIモデルで動くAIエージェントの管理基盤をプレビュー公開 実行は自社環境（ビジネス＋IT）",
+   "summary": "AWSは12月28日（米国時間）、OpenAIのモデルで長時間動くAIエージェントを運用できる「Amazon Bedrock Managed Agents for OpenAI」をプレビュー公開した",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/9192a86388b9b02c1eb989965ebae3e347e0a7fc"
   },
   {
-   "title": "サンダース氏、アルトマン氏に終末準備を追及 AIリスクへの不安がシリコンバレーを覆う",
-   "summary": "バーニー・サンダース上院議員は、OpenAIのサム・アルトマン最高経営責任者（CEO）がカリフォルニア州の牧場で精巧な終末対策設備を整えていると指摘し、説明を求めた。この追及により、人工知能（AI）分野の億万長者たちによる私的な危機への備えが再び公の注目を集めることになった。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/e396aa38-0f1a-4d5d-a5f9-e6ff1b83c85f"
+   "title": "Claude Opus 5.6 対 Gemini 4 Hydrogen：タスクコストが形勢を逆転させる",
+   "summary": "Gemini 4 Hydrogenはトークンあたりのコストが2.7分の1なのに、最適な設定ではタスクあたり$3.74、一方Claude Opus 5.6はデフォルトのmediumで59を$1.62でこなします。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gemini-4-hydrogen"
   },
   {
-   "title": "北朝鮮ハッカー、4つのAIチャットボットを使い4億ドル相当の暗号資産詐欺を実行か＝記録で判明",
-   "summary": "米連邦捜査局（FBI）によれば4億ドル（約650億円）超を稼ぎ出した暗号資産窃取キャンペーンを背後で操る北朝鮮の工作員らが、マルウェアの構築、盗んだファイルの選別、次の標的の選定に商用の人工知能（AI）チャットボットを多用していたことが、The Wall Street Jour…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/91b1c6ea-e96b-4d50-95c7-d3ed63082d79"
+   "title": "Codex CloudがiPhoneアプリのプレビューを発表、Macなしで確認",
+   "summary": "CodexはChatGPTを手がけるOpenAIのプログラミングエージェントです。ふだんの言葉で書いた依頼を受け取り、コードを書き換えてコマンドを実行します。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/49153/codex-cloud-iphone-apuri-purebyu-mac-fuyo"
   },
   {
-   "title": "Anthropicの時価総額2兆ドル突破に批判殺到 元米ホワイトハウスAI責任者「最も危険な超知能企業」と糾弾",
-   "summary": "人工知能（AI）開発企業の Anthropic （ANT）は上場から1カ月余りで時価総額が2兆ドル（約325.2兆円）を突破したが、その技術路線と市場への影響力をめぐる論争も同時に高まっている。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/8515eb0c-d16c-4873-9064-70eaf6c40ef1"
+   "title": "Claude Opus 5.6 リサーチブロック：今、誰が去ろうとしているのか",
+   "summary": "EleutherAIはClaudeをGeminiに切り替える見込みで、研究者たちはOpus 5.6の研究利用制限を理由にサブスクリプションを解約している。何が変わり、なぜ重要なのか。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-research-blocks-declaude-boycott"
   }
  ]
 }
