@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T06:05:10+09:00",
+ "updated_at": "2026-12-29T07:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claude Opus 5.6 vs Grok 4.7：トークンは安く、タスクは高く",
-   "summary": "Grok 4.7は$2/$6で掲載されているのに対し、Claude Opus 5.6は$4/$20だが、インデックスタスクあたりのコストは$16.07対$11.54、スコアは34対65。AA v5.1.1で31ポイントの差。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-grok-4-7"
+   "title": "「ChatGPTのお店」ができる？ OpenAIがハードウェア販売に向けて人材募集",
+   "summary": "OpenAIが米国や日本、韓国で消費者向けハードウェアの販売に向けた人材を募集している。Googleの旗艦店やMetaの体験イベントを例に、AI企業が実店舗を通じてユーザーとの接点を持つ意味を考える。",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/465/4465005/"
   },
   {
-   "title": "Claude Opus 5.6 対 Claude Mythos 5：半額、ゲートなし",
-   "summary": "Claude Mythos 5はゲート制限付きで、登場から6か月、価格は$10/$50。Claude Opus 5.6はGAで$4/$20、AA Indexは65。ゲートが今なお何をもたらすか、購入者別に。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-mythos-5"
+   "title": "生成AIに慣れた今だからこそ確認したい活用の基本ルール （横須賀輝尚 経営コンサルタント）（シェアーズカフェ・オンライン）",
+   "summary": "「AIに仕事を奪われる」。生成AIの台頭で、この危機感がすでに現実のものとなりつつある昨今。さらに、自ら考え自律的に行動するAIエージェントの登場により、税理士や社会保険労務士といったいわゆる「士業」の仕事は、どんどん代替されていく可能性が高まっています。",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/02869d5fde3fefe7dd1ee7da0e288435f358dbc7"
   },
   {
-   "title": "Claude Opus 5.6 対 Claude Fable 5.5：Fable 5.5 は実在しない",
-   "summary": "比較対象となる Claude Fable 5.5 は存在しません Claude Opus 5.6 。2026年12月29日時点で、同社のモデル一覧には最新の Fable として Claude Fable 5.2 が掲載されており、Claude Opus 5.6、 Claude …",
+   "title": "Claude Opus 5.6 vs Nemotron 3.5 Super：レンタル vs 所有のウェイト",
+   "summary": "Claude Opus 5.6は1タスクあたり$11.54で65点、Nemotron 3.5 Super VLは$0.70で13点。H100を4基使う120Bのオープンウェイトモデルにおける、内製か購入かの採算計算。",
    "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-claude-fable-5-5"
+   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-nemotron-3-5-super"
   },
   {
-   "title": "Claude Opus 5.6 対 Gemini 4 Hydrogen：タスクコストが形勢を逆転させる",
-   "summary": "Gemini 4 Hydrogenはトークンあたりのコストが2.7分の1なのに、最適な設定ではタスクあたり$3.74、一方Claude Opus 5.6はデフォルトのmediumで59を$1.62でこなします。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-gemini-4-hydrogen"
+   "title": "【2026年総括】ビッグテックの現場を一変させた“Claude Code革命” | その仕事、スケールするの？",
+   "summary": "2026年、世界のテクノロジー業界はかつてない地殻変動を経験した。「AIを使えば仕事が楽になるかもしれない」という漠然とした期待のフェーズが終わり、いよいよ「どのAIが本当にビジネスとして儲かり、現場の生産性を劇的に変えるのか」というシビアな現実が突きつけられた一年だった。",
+   "source": "ダイヤモンド・オンライン",
+   "url": "https://diamond.jp/articles/-/405247"
   }
  ]
 }
