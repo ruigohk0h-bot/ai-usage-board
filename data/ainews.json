@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T15:05:11+09:00",
+ "updated_at": "2026-12-28T16:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "生成ＡＩで仕事減の「不安ある」３４％ 道民意識調査 「使ったことがない」５０％",
-   "summary": "北海道新聞社は、急速に普及する生成AI（人工知能）に関する道民意識調査を実施した。「AIによって自身や家族の仕事が減ることへの不安がある」と34％が回答。72％がAIを使える人と使えない人の間で格差が...",
-   "source": "北海道新聞デジタル",
-   "url": "https://www.hokkaido-np.co.jp/article/1434571/"
+   "title": "「OK」の一言でトークンが6.2万消えた — Claude Codeがコーディング開始前にAPI料金を食い尽くす仕組みを実測分解",
+   "summary": "12月27日、Yadullah Abidiが「I asked Claude Code for a one-word reply and it sent 62,000 tokens before I'd even started coding, so I took my setu…",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b31920c511c2372e1722d68"
   },
   {
-   "title": "Google DeepMind、Geminiの暗号解読の悪用を制限 CarbonとNeonに対策導入",
-   "summary": "Google DeepMindは、生成AI「Gemini」を使って広く普及した暗号の安全性を損なう行為への対策を強化している。2026年12月27日付の公式ブログによると、最新モデルのCarbonとNeonに専用の安全対...",
-   "source": "NOVAIST",
-   "url": "https://novaist.jp/articles/gemini-cryptography-safeguards/"
+   "title": "OSもCUDAも捨てたアセンブリ製AI推論エンジン「llm.asm」がRTX 3090でllama.cppの2.6倍速を達成 — ソフトウェアスタック丸ごと自作で300トークン/秒超",
+   "summary": "12月27日、Sebastian Castellanosが「NVIDIA's RTX 3090 Runs Alibaba's Qwen3 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, …",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b319224511c2372e1722d76"
   },
   {
-   "title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
-   "summary": "日本語に強い国産の大規模言語モデル(LLM)で、従来モデルから推論能力やエージェント機能を高めた「LLM-jp-4.2」シリーズが登場した。国立情報学研究所の大規模言語モデル研究開発センター(LLMC)が12月25日に発表したもの。",
-   "source": "PC Watch",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2168552.html"
+   "title": "数百ドルのミニPCとローカルLLMでスマートホームを動かす — クラウド不要、毎朝ブリーフィングまで自動生成",
+   "summary": "12月26日、How-To Geekが「This is the local LLM I use to power my smart home (and here's what it can do)」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b31933c511c2372e1722e20"
   },
   {
-   "title": "商用利用可能な同時双方向音声対話モデル「LLM-jp-Live」公開、相づちや割り込みに対応",
-   "summary": "12月25日、国立情報学研究所（NII）の大規模言語モデル研究開発センター（LLMC）は、同時双方向音声対話モデル「LLM-jp-Live」を一般公開しました。 図1 人手評価におけるペア比較の結果 主宰するLLM勉強会 […]",
-   "source": "Mogura VR",
-   "url": "https://www.moguravr.com/nii-llm-jp-live-full-duplex-voice-ai/"
+   "title": "Claude Desktopはあなたの知らないうちに23GB超のUbuntu VMをインストールしている",
+   "summary": "12月27日、Olimpiu Popが「Do You Know What Claude Installs on Your Local Machine While You're Not Looking?」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b3191fd511c2372e1722d61"
   }
  ]
 }
