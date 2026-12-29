@@ -1,12 +1,18 @@
 {
- "updated_at": "2026-12-29T20:05:14+09:00",
+ "updated_at": "2026-12-29T21:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「ChatGPT」誕生から5年目突入、AIブーム終息機運で挽回期待の出遅れ新興株6選 ＜株探トップ特集＞(株探ニュース)",
-   "summary": "2027年は非AI株の復活の本格化が期待される。米オープンAIが22年11月30日（日本時間で12月1日）に対話型AIサービス「ChatGPT」を発表して以降、株式市場ではAI・半導体株に投資マネーが集中。",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/d7e66ceafd813082d3c6b6c9c98c3f8e4ae0f8f9"
+   "title": "「ChatGPT」誕生から5年目突入、AIブーム終息機運で挽回期待の出遅れ新興株6選 ＜株探トップ特集",
+   "summary": "ChatGPT誕生から5年目に入り、株探が出遅れた23年IPO組の新興株6選を紹介した。AIブームの持続性への懸念で非AI株に資金が向かい始め、27年は復活が期待される。30年適用のグロース市場の時価総額100億円基準を前に、好業績株の株価上昇に注目",
+   "source": "ライブドアニュース",
+   "url": "https://news.livedoor.com/article/detail/33183158/"
+  },
+  {
+   "title": "「来年の春、日本から1週間」と話しかけるだけでクルーズ探し！ベルトラ、「VELTRAクルーズ」をChatGPTとClaudeで提供開始",
+   "summary": "ログイン不要・5言語対応。寄港地の滞在時間や船内設備まで、会話で比較 現地体験型アクティビティ専門予約サイト『ベルトラ』を運営するベルトラ株式会社（本社：東京都中央区、代表取締役社長：二木 渉）は、クルーズ旅行予約サービス「VELTRAクルーズ」のクルーズ検索を、対話型AIの「…",
+   "source": "CLASSY.[クラッシィ]",
+   "url": "https://classy-online.jp/prtimes/item-241796/"
   },
   {
    "title": "中国初の人工知能法案、6章81条を第一読会に提出",
@@ -19,12 +25,6 @@
    "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。",
    "source": "GIGAZINE",
    "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/"
-  },
-  {
-   "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
-   "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。",
-   "source": "Impress Watch",
-   "url": "https://www.watch.impress.co.jp/docs/news/2168731.html"
   }
  ]
 }
