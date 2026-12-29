@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-29T22:05:13+09:00",
+ "updated_at": "2026-12-29T23:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに",
+   "summary": "グーグル（Google DeepMind）は12月27日、生成AI「Gemini」を使って広く使われる暗号の安全性を下げる行為を禁止する方針を、利用ポリシーに明文化すると発表した。暗号解読に特化した安全対策も最新モデルで導入を始めた。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189785"
+  },
   {
    "title": "Qwen4 vs Gemini 4 Pro：3つのモデル、Proティアは存在しない",
    "summary": "Gemini 4 Pro は存在しません。Google の実際の Gemini 4 シリーズは Carbon、Neon、Helium であり、Qwen4-Max はそれぞれと異なる比較結果になります。価格、スコア、評価。",
@@ -9,22 +15,16 @@
    "url": "https://www.orcarouter.ai/ja/blog/qwen-4-vs-gemini-4-pro"
   },
   {
-   "title": "中国初の人工知能法案、6章81条を第一読会に提出",
-   "summary": "全人代は中国の議会にあたり、3000人近い代表が年に1回全体会議を開く。全体会議の合間の立法は、年に複数回開かれる少人数の常務委員会が担う。草案は政府である国務院が提出したもので、北京で12月31日まで開かれる第14期全人代常務委員会の第26回会議にかけられた。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/49360/china-unveils-draft-of-its-first-artificial-intelligence-law-ja"
+   "title": "アンソロピック【ANT】：株価・株式情報",
+   "summary": "アンソロピック【ANT】の株式チャート推移をご覧いただけます。前日終値、高値、安値はもちろんのこと出来高や売買代金もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/quote/ANT"
   },
   {
    "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/d0370073-47fb-4fed-8e2e-ecaae6d4b78c"
-  },
-  {
-   "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch）",
-   "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa"
+   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/"
   }
  ]
 }
