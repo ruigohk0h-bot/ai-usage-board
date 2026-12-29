@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T05:05:12+09:00",
+ "updated_at": "2026-12-30T06:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-   "summary": "親愛なる読者の皆さまへ。ご存じの通り価格高騰などの悪影響でサーバー運営がとても苦しい状態です。回線や台数を整理し見直せる部分は全て見直しましたが、やはりまだ危険水域です。このままだと1ページを10分割ぐらいして無理矢理PVを増やさざるを得なくなってしまいます。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261229-codex-iphone-app/"
+   "title": "AI競争、メディアも飲み込む 26年読まれた連載企画",
+   "summary": "アイスランドの街頭にある壁画（2013年2月、レイキャビク）=ロイターデジタル技術の進化はあらゆる業界や領域に変化をもたらしています。人工知能（AI）モデルはどれを使うべきか。メディア業界への影響は。広告業界への余波は。音声AIとは何か。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC258BY0V21C26A2000000"
   },
   {
-   "title": "グーグル、クリスマス休暇中にハッカー侵入 Gemini 4の2モデルのコードが窃取",
-   "summary": "グーグル （Google）は、クリスマス休暇期間中にサイバー侵入を受け、攻撃者が同社の人工知能（AI）モデル2製品「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーを窃取したことを確認した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/544125ec-8f3e-4877-9cb5-eef3697ba689"
+   "title": "GPT-6.3 Astra vs Gemini 4 Hydrogen：実際のタスク請求額",
+   "summary": "Gemini 4 Hydrogenはトークンあたりのコストが5.3分の1なのに、xhighでのインデックスタスク1件あたり$3.74で、GPT-6.3 Astraの$3.38を上回ります。速度、出力上限、そしてルーティングの分割について。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/gpt-6-3-astra-vs-gemini-4-hydrogen"
   },
   {
-   "title": "北朝鮮、今年の仮想資産窃取額が過去最高の69.5億ドル 生成AIがハッカーを高度化",
-   "summary": "韓国国家情報院（NIS）が火曜日に発表した年次報告書によると、北朝鮮が今年海外企業から窃取した仮想資産の規模は9.3兆ウォン（約69.5億ドル、約1.1兆円）に達し、過去最高を記録した。",
+   "title": "OpenAIがArenaチャットボットランキング首位に、Geminiはトークン単価半分で猛追",
+   "summary": "OpenAIのGPT-6.3 Astraは12月11日の公開後数日でArenaチャットボットランキング首位に立ち、Google Geminiを2位に押し下げた。ただしリードはわずか6ポイントで…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/0f2121da-779b-487b-a289-3b69eb840737"
+   "url": "https://finance.biggo.jp/news/ecea98e5-00e0-4421-a9ce-14a276d8c94a"
   },
   {
-   "title": "1万7000超のコードリポジトリが「NO CLAUDE」ライセンスを採用、Anthropicが世界の開発者からボイコット",
-   "summary": "米国の人工知能（AI）企業 Anthropic は最近、世界の開発者コミュニティから集団的なボイコットに直面している。第三者の追跡プラットフォームの統計によると、12月28日時点で、世界的なコードホスティングプラットフォームGitHub上で1万7000超の公開コードリポジトリが…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/592a5f90-7682-4542-ba0e-5f40808f283e"
+   "title": "Googleは、ハッカーがGemini 4 HydrogenおよびGemini 4 Carbonモデルのテスト環境からソフトウェアコードを盗んだと発表しました",
+   "summary": "Googleは火曜日、クラウド上のテスト環境への攻撃で、人工知能モデル「Gemini 4 Hydrogen」および「Gemini 4 Carbon」に関連するソフトウェアコードをハッカーが入手したと発表した。",
+   "source": "Informat.ro",
+   "url": "https://informat.ro/ja/itc-knowledge-ja/google-announces-theft-of-code-from-gemini-ai-models-154204-ja"
   }
  ]
 }
