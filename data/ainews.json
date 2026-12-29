@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T23:05:12+09:00",
+ "updated_at": "2026-12-30T00:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに",
-   "summary": "グーグル（Google DeepMind）は12月27日、生成AI「Gemini」を使って広く使われる暗号の安全性を下げる行為を禁止する方針を、利用ポリシーに明文化すると発表した。暗号解読に特化した安全対策も最新モデルで導入を始めた。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189785"
+   "title": "アンソロピックの月額200ドル「Claude Ultra」プラン、1月3日までに2万2926ドル相当の計算資源を提供",
+   "summary": "SemiAnalysisの調査によると、アンソロピックの月額200ドルのClaude Ultraプランの利用上限は、1月3日までAPI価格換算でOpus 5.6のトークン2万2926ドル（約370万…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/4453e6b8-9e0e-4935-81e1-1c202def2b97"
   },
   {
-   "title": "Qwen4 vs Gemini 4 Pro：3つのモデル、Proティアは存在しない",
-   "summary": "Gemini 4 Pro は存在しません。Google の実際の Gemini 4 シリーズは Carbon、Neon、Helium であり、Qwen4-Max はそれぞれと異なる比較結果になります。価格、スコア、評価。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/qwen-4-vs-gemini-4-pro"
+   "title": "Gemma 4ベース。「Gemini」オフラインチャット対応へ【アプリ解析】",
+   "summary": "「Gemini」アプリが、インターネット接続なしでもテキストチャットができるオフラインチャット機能「Chat offline」に対応する模様。",
+   "source": "Jetstream",
+   "url": "https://jetstream.blog/2026/12/29/gemini-chat-offline-gemma-4-app-teardown/"
   },
   {
-   "title": "アンソロピック【ANT】：株価・株式情報",
-   "summary": "アンソロピック【ANT】の株式チャート推移をご覧いただけます。前日終値、高値、安値はもちろんのこと出来高や売買代金もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/quote/ANT"
+   "title": "アリババ、歌声を模倣する音楽生成AI「HappyShrimp 2.0」公開―最長10分、他人の声には利用許諾が必要",
+   "summary": "アリババ集団は12月25日、アップロードされた音声を基に歌手の歌声や歌い方を模倣できるAI音楽生成モデル「HappyShrimp 2.0」を公開した。中国ではWeb版とAndroid版を提供し、開発者向けのAPIも公開した。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261229/884964.html"
   },
   {
-   "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。",
+   "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+   "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・Grokなどさまざ…",
    "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/"
+   "url": "https://gigazine.net/news/20261229-openbot/"
   }
  ]
 }
