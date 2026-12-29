@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T16:05:13+09:00",
- "stale": true,
+ "updated_at": "2026-12-29T18:05:11+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "Anthropic、Claude Desktopの端末情報収集試験を停止 修正版でコード削除",
-   "summary": "Anthropicは、AIサービス「Claude」のデスクトップアプリ「Claude Desktop」で実施していた端末情報収集試験を停止した。外部開発者の解析で、アプリに広範な端末情報を調べられる機能が組み込まれていた...",
-   "source": "NOVAIST",
-   "url": "https://novaist.jp/articles/claude-device-data-trial-ends/"
+   "title": "耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来｜嗣江建栄",
+   "summary": "量子コンピューターの技術開発が進む中、次世代の情報セキュリティ技術として注目されているのが、PQC（Post-Quantum Cryptography）、日本語で「耐量子計算機暗号」である。将来、高性能な量子コンピューターが実用化されれば、現在広く利用さ...",
+   "source": "mbp-japan.com",
+   "url": "https://mbp-japan.com/tokyo/viewsend-ict/column/5250878/"
   },
   {
-   "title": "「読書感想文に生成ＡＩ」思考力を損なわない使い方は？妙高市の小中学校で一斉授業",
-   "summary": "妙高市の小中学生が生成ＡＩ（人工知能）との向き合い方を考える授業が、市内の小中学校１０校で一斉に行われた。児童生徒が勉強や悩みごとの相談などで触れる機会が増えている、生成ＡＩの適切な利用方法について学んだ。 生成ＡＩなどデジタル技術...",
-   "source": "新潟日報",
-   "url": "https://www.niigata-nippo.co.jp/articles/-/961879"
+   "title": "Anthropic、Claude Codeに「ハーネス監査」を標準搭載、陳腐化したAI向け指示を検出",
+   "summary": "AnthropicのClaude Codeに、コーディングエージェントを取り巻く足場（ハーネス）を検査し、新しいモデルではもはや不要となった可能性のある指示を指摘する公式の診断スキルが標準搭載された。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/33983ea1-a7d8-4f79-bd46-082984da068b"
   },
   {
-   "title": "腫瘍学における人工知能（AI）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア、およびサービス）・分析レポートを発表",
-   "summary": "株式会社マーケットリサーチセンターのプレスリリース:腫瘍学における人工知能（AI）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア、およびサービス）・分析レポートを発表",
-   "source": "アットプレス",
-   "url": "https://www.atpress.ne.jp/news/8293798"
+   "title": "グーグル、音楽生成AI「Lyria 4」リリース | ニュース | IT×エンタメの最前線を届ける",
+   "summary": "グーグルは12月25日、音楽生成モデルの最新バージョン「」をリリース。自社の音楽制作プラットフォーム「（旧）」、、、アプリで提供を開始した。同社によると、はスタジオでの共同制作パートナーのように機能するよう設計。ユーザー自身の録音を基に楽曲",
+   "source": "MEDIAMIXI",
+   "url": "https://mediamixi.jp/news/22662/"
   },
   {
-   "title": "ベルトラー5日続伸 「VELTRAクルーズ」をChatGPTとClaudeで提供開始(トレーダーズ・ウェブ)",
-   "summary": "ベルトラ< 7048 >が変わらず挟み5日続伸。同社は29日、クルーズ旅行予約サービス「VELTRAクルーズ」のクルーズ検索を、対話型AIの「ChatGPT」と「Claude」の中で使えるアプリ（ChatGPTでは「プラグイン」、Claudeでは「コネクタ」）として提供を開始し…",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/429161838e7014fbb6dc09f9b5cfb22e4086d59f"
+   "title": "Claude Code GitHub Action: 偽の[bot]と1件のイシュー",
+   "summary": "GMO Flatt SecurityのRyotaK氏は、任意のGitHub Appからの1件のGitHub issueがClaude Code GitHub Actionの権限チェックを回避し、OIDCトークンを露出させた方法を明らかにしました。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/2026-06-01-flatt-claude-code-action-bot-bypass"
   }
  ]
 }
