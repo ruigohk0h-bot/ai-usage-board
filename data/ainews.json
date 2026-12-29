@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T06:05:12+09:00",
+ "updated_at": "2026-12-30T07:05:09+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AI競争、メディアも飲み込む 26年読まれた連載企画",
-   "summary": "アイスランドの街頭にある壁画（2013年2月、レイキャビク）=ロイターデジタル技術の進化はあらゆる業界や領域に変化をもたらしています。人工知能（AI）モデルはどれを使うべきか。メディア業界への影響は。広告業界への余波は。音声AIとは何か。",
-   "source": "日本経済新聞",
-   "url": "https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC258BY0V21C26A2000000"
+   "title": "米IT大手で初か、Googleが「Gemini 4」のコード盗難を公表",
+   "summary": "Googleは29日、AIモデル「Gemini 4」のコードがハッカーに盗まれたと明らかにしました。対象は「Hydrogen」と「Carbon」の2種類です。攻撃者は従業員の認証情報に関わる弱点を悪用し、24日から25日にかけてテスト用のクラウド環境へ侵入しました。…",
+   "source": "crypto-times.jp",
+   "url": "https://crypto-times.jp/news-google-gemini-code-theft-1230/"
   },
   {
-   "title": "GPT-6.3 Astra vs Gemini 4 Hydrogen：実際のタスク請求額",
-   "summary": "Gemini 4 Hydrogenはトークンあたりのコストが5.3分の1なのに、xhighでのインデックスタスク1件あたり$3.74で、GPT-6.3 Astraの$3.38を上回ります。速度、出力上限、そしてルーティングの分割について。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/gpt-6-3-astra-vs-gemini-4-hydrogen"
+   "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理",
+   "summary": "生成AIの利用が部署やプロジェクト単位で広がる一方、利用料の内訳や業務データの送信先を把握しきれない企業もある。DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加し、費用管理と情報統制を支援する。",
+   "source": "キーマンズネット",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/"
   },
   {
-   "title": "OpenAIがArenaチャットボットランキング首位に、Geminiはトークン単価半分で猛追",
-   "summary": "OpenAIのGPT-6.3 Astraは12月11日の公開後数日でArenaチャットボットランキング首位に立ち、Google Geminiを2位に押し下げた。ただしリードはわずか6ポイントで…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/ecea98e5-00e0-4421-a9ce-14a276d8c94a"
+   "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
+   "summary": "米OpenAIは、AI開発ツール「Codex」を使ってiPhoneだけでiPhone向けアプリを作り、ブラウザー上で動作を試せる機能を発表した。動作確認のためにMacの開発環境「Xcode」を用意する必要はない。",
+   "source": "CNET Japan",
+   "url": "https://japan.cnet.com/article/35257138/"
   },
   {
-   "title": "Googleは、ハッカーがGemini 4 HydrogenおよびGemini 4 Carbonモデルのテスト環境からソフトウェアコードを盗んだと発表しました",
-   "summary": "Googleは火曜日、クラウド上のテスト環境への攻撃で、人工知能モデル「Gemini 4 Hydrogen」および「Gemini 4 Carbon」に関連するソフトウェアコードをハッカーが入手したと発表した。",
-   "source": "Informat.ro",
-   "url": "https://informat.ro/ja/itc-knowledge-ja/google-announces-theft-of-code-from-gemini-ai-models-154204-ja"
+   "title": "Geminiの未来を作るデザインチームが挑む、シンプルさと高機能の綱渡り…グーグルは「次の10億人」獲得を目指す",
+   "summary": "コメディアン、ジャーナリスト、そして受賞歴のあるアクアスケーパーに共通するものは何だろうか？グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に | Business Insider Japan",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-google-gemini-ai-design-challenges-and-agents/"
   }
  ]
 }
