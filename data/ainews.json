@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T07:05:09+09:00",
- "stale": true,
+ "updated_at": "2026-12-29T09:05:13+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "「ChatGPTのお店」ができる？ OpenAIがハードウェア販売に向けて人材募集",
-   "summary": "OpenAIが米国や日本、韓国で消費者向けハードウェアの販売に向けた人材を募集している。Googleの旗艦店やMetaの体験イベントを例に、AI企業が実店舗を通じてユーザーとの接点を持つ意味を考える。",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/465/4465005/"
+   "title": "Claude Desktopに未文書のデバイス情報収集モジュール「Umber Finch」、リバースエンジニアリングで発覚しAnthropicが削除",
+   "summary": "12月29日、BleepingComputerが「Anthropic removes Claude app system scanner after privacy backlash」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b32e35c511c2372e172bcee"
   },
   {
-   "title": "生成AIに慣れた今だからこそ確認したい活用の基本ルール （横須賀輝尚 経営コンサルタント）（シェアーズカフェ・オンライン）",
-   "summary": "「AIに仕事を奪われる」。生成AIの台頭で、この危機感がすでに現実のものとなりつつある昨今。さらに、自ら考え自律的に行動するAIエージェントの登場により、税理士や社会保険労務士といったいわゆる「士業」の仕事は、どんどん代替されていく可能性が高まっています。",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/02869d5fde3fefe7dd1ee7da0e288435f358dbc7"
+   "title": "AWSがOpenAIエージェントの「配管工事」を丸ごと肩代わり — IAM認証・CloudTrail監査つきでマネージド実行が可能に",
+   "summary": "12月29日、AWSが「Introducing Amazon Bedrock Managed Agents for OpenAI (preview)」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b32e398511c2372e172bd14"
   },
   {
-   "title": "Claude Opus 5.6 vs Nemotron 3.5 Super：レンタル vs 所有のウェイト",
-   "summary": "Claude Opus 5.6は1タスクあたり$11.54で65点、Nemotron 3.5 Super VLは$0.70で13点。H100を4基使う120Bのオープンウェイトモデルにおける、内製か購入かの採算計算。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/claude-opus-5-6-vs-nemotron-3-5-super"
+   "title": "AnthropicのIPOが史上最大を更新、中国では半導体が+353% — 米・中・印のAI上場ラッシュ2026を総括する",
+   "summary": "12月28日、Analytics India Magazineが「Three Markets, Three Playbooks: How US, China, India AI IPOs Fared in 2026」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b32e516511c2372e172bd6c"
   },
   {
-   "title": "【2026年総括】ビッグテックの現場を一変させた“Claude Code革命” | その仕事、スケールするの？",
-   "summary": "2026年、世界のテクノロジー業界はかつてない地殻変動を経験した。「AIを使えば仕事が楽になるかもしれない」という漠然とした期待のフェーズが終わり、いよいよ「どのAIが本当にビジネスとして儲かり、現場の生産性を劇的に変えるのか」というシビアな現実が突きつけられた一年だった。",
-   "source": "ダイヤモンド・オンライン",
-   "url": "https://diamond.jp/articles/-/405247"
+   "title": "AnthropicのClaude研究ノートに誤り指摘 暗号研究者が10件公表",
+   "summary": "暗号研究者のナディム・コベイシ氏は、Anthropicが公開したClaudeの暗号研究ノート222件を検証し、重大とみた問題10件を公表した。数学的証明の有効性や評価手法に疑問を呈している。",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/jp/view/144733/anthropic-claude-cryptography-research-flaws-cryptographer-releases-10-problem-cases"
   }
  ]
 }
