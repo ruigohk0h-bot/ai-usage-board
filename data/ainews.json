@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T18:05:11+09:00",
+ "updated_at": "2026-12-29T19:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来｜嗣江建栄",
-   "summary": "量子コンピューターの技術開発が進む中、次世代の情報セキュリティ技術として注目されているのが、PQC（Post-Quantum Cryptography）、日本語で「耐量子計算機暗号」である。将来、高性能な量子コンピューターが実用化されれば、現在広く利用さ...",
-   "source": "mbp-japan.com",
-   "url": "https://mbp-japan.com/tokyo/viewsend-ict/column/5250878/"
+   "title": "中国初の人工知能法案、6章81条を第一読会に提出",
+   "summary": "全人代は中国の議会にあたり、3000人近い代表が年に1回全体会議を開く。全体会議の合間の立法は、年に複数回開かれる少人数の常務委員会が担う。草案は政府である国務院が提出したもので、北京で12月31日まで開かれる第14期全人代常務委員会の第26回会議にかけられた。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/49360/china-unveils-draft-of-its-first-artificial-intelligence-law-ja"
   },
   {
-   "title": "Anthropic、Claude Codeに「ハーネス監査」を標準搭載、陳腐化したAI向け指示を検出",
-   "summary": "AnthropicのClaude Codeに、コーディングエージェントを取り巻く足場（ハーネス）を検査し、新しいモデルではもはや不要となった可能性のある指示を指摘する公式の診断スキルが標準搭載された。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/33983ea1-a7d8-4f79-bd46-082984da068b"
+   "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/"
   },
   {
-   "title": "グーグル、音楽生成AI「Lyria 4」リリース | ニュース | IT×エンタメの最前線を届ける",
-   "summary": "グーグルは12月25日、音楽生成モデルの最新バージョン「」をリリース。自社の音楽制作プラットフォーム「（旧）」、、、アプリで提供を開始した。同社によると、はスタジオでの共同制作パートナーのように機能するよう設計。ユーザー自身の録音を基に楽曲",
-   "source": "MEDIAMIXI",
-   "url": "https://mediamixi.jp/news/22662/"
+   "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+   "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。",
+   "source": "Impress Watch",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168731.html"
   },
   {
-   "title": "Claude Code GitHub Action: 偽の[bot]と1件のイシュー",
-   "summary": "GMO Flatt SecurityのRyotaK氏は、任意のGitHub Appからの1件のGitHub issueがClaude Code GitHub Actionの権限チェックを回避し、OIDCトークンを露出させた方法を明らかにしました。",
+   "title": "LLaDA3.0-Live 対 Gemini 4 Argon：片方は消え、片方は語る",
+   "summary": "Gemini 4 Argonは2026年12月15日に提供終了となり、現在はCarbonにルーティングされます。LLaDA3.0-Liveは新しいセルフホスト型の音声モデルです。共通のベンチマークはないため、それぞれに何ができるかを示します。",
    "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/2026-06-01-flatt-claude-code-action-bot-bypass"
+   "url": "https://www.orcarouter.ai/ja/blog/llada-3-0-live-vs-gemini-4-argon"
   }
  ]
 }
