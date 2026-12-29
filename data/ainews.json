@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T00:05:11+09:00",
+ "updated_at": "2026-12-30T01:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表",
+   "summary": "グーグルは12月29日、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで明らかにした。12月24～25日に攻撃者が従業員の認証情報に絡む脆弱性を悪用し、Gemini 4 HydrogenとCarbonのコードの複製を取得したという。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189788"
+  },
+  {
+   "title": "Google、クラウドテスト環境からのGemini 4コード窃取を公表",
+   "summary": "攻撃者は、2026年12月24日と25日に、独立したGoogleのクラウドテスト環境へ不正にアクセスした後、Gemini 4 HydrogenとGemini 4 Carbonの各バージョンからコードをコピーした。",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/google-discloses-gemini-4-code-theft-from-cloud-testing-environment/"
+  },
+  {
+   "title": "Claudeデスクトップ版の不正利用対策テストに疑問の声 Anthropic、コードの権限が過剰だったと認め収集データを削除",
+   "summary": "人工知能事業者の Anthropic は、Claudeデスクトップ版アプリ内で実施していた不正利用対策テストを全面的に中止し、テスト期間中に収集したデータの削除を開始したと発表した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/34881c68-1197-4d0b-9b0a-f5dc64126610"
+  },
   {
    "title": "アンソロピックの月額200ドル「Claude Ultra」プラン、1月3日までに2万2926ドル相当の計算資源を提供",
    "summary": "SemiAnalysisの調査によると、アンソロピックの月額200ドルのClaude Ultraプランの利用上限は、1月3日までAPI価格換算でOpus 5.6のトークン2万2926ドル（約370万…",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/4453e6b8-9e0e-4935-81e1-1c202def2b97"
-  },
-  {
-   "title": "Gemma 4ベース。「Gemini」オフラインチャット対応へ【アプリ解析】",
-   "summary": "「Gemini」アプリが、インターネット接続なしでもテキストチャットができるオフラインチャット機能「Chat offline」に対応する模様。",
-   "source": "Jetstream",
-   "url": "https://jetstream.blog/2026/12/29/gemini-chat-offline-gemma-4-app-teardown/"
-  },
-  {
-   "title": "アリババ、歌声を模倣する音楽生成AI「HappyShrimp 2.0」公開―最長10分、他人の声には利用許諾が必要",
-   "summary": "アリババ集団は12月25日、アップロードされた音声を基に歌手の歌声や歌い方を模倣できるAI音楽生成モデル「HappyShrimp 2.0」を公開した。中国ではWeb版とAndroid版を提供し、開発者向けのAPIも公開した。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261229/884964.html"
-  },
-  {
-   "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-   "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・Grokなどさまざ…",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261229-openbot/"
   }
  ]
 }
