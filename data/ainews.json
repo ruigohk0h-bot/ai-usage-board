@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T15:05:15+09:00",
+ "updated_at": "2026-12-29T16:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAI、Codex CloudでiPhoneアプリをブラウザで試せる Xcode不要、実機導入はMac要",
-   "summary": "OpenAIは12月29日、クラウド型のコーディングサービス「Codex Cloud」で、iPhoneとiPad向けアプリのライブプレビューを始めた。アプリを言葉で説明すると、動くプレビューを操作しながら改良でき、Xcodeのセットアップは不要。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189775"
+   "title": "Anthropic、Claude Desktopの端末情報収集試験を停止 修正版でコード削除",
+   "summary": "Anthropicは、AIサービス「Claude」のデスクトップアプリ「Claude Desktop」で実施していた端末情報収集試験を停止した。外部開発者の解析で、アプリに広範な端末情報を調べられる機能が組み込まれていた...",
+   "source": "NOVAIST",
+   "url": "https://novaist.jp/articles/claude-device-data-trial-ends/"
   },
   {
-   "title": "上海が「模塑申城」方案を発表：2028年に人工知能産業規模8,500億元（約20.7兆円）を目指す",
-   "summary": "上海はスマート経済に明確な定量目標を設定した。上海市人民政府弁公庁は12月29日、「模塑申城」の深入推进によるスマート経済の発展加速に関する実施方案を発表し、2028年までに人工知能産業規模を8,500億元（約20.7兆円）超に引き上げ、複数の新型スマート端末の出荷台数を1,0…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/8262e6c0-bfec-47f7-ae90-d679b472834d"
+   "title": "「読書感想文に生成ＡＩ」思考力を損なわない使い方は？妙高市の小中学校で一斉授業",
+   "summary": "妙高市の小中学生が生成ＡＩ（人工知能）との向き合い方を考える授業が、市内の小中学校１０校で一斉に行われた。児童生徒が勉強や悩みごとの相談などで触れる機会が増えている、生成ＡＩの適切な利用方法について学んだ。 生成ＡＩなどデジタル技術...",
+   "source": "新潟日報",
+   "url": "https://www.niigata-nippo.co.jp/articles/-/961879"
   },
   {
-   "title": "Anthropicのエンジニア責任者、AIに「専門家」の肩書きを与えるのは逆効果の可能性と警告",
-   "summary": "Anthropic のエンジニア責任者フェリックス・リーゼバーグ（Felix Rieseberg）氏は最近のポッドキャストインタビューで、開発者が長年慣れ親しんできた「あなたはシニアプログラマーだ」といったロールプロンプトはすでに時代遅れの可能性があり、モデルの性能をかえって悪…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/af625f2f-9603-43be-89c7-2ae01eb46476"
+   "title": "腫瘍学における人工知能（AI）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア、およびサービス）・分析レポートを発表",
+   "summary": "株式会社マーケットリサーチセンターのプレスリリース:腫瘍学における人工知能（AI）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア、およびサービス）・分析レポートを発表",
+   "source": "アットプレス",
+   "url": "https://www.atpress.ne.jp/news/8293798"
   },
   {
-   "title": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除",
-   "summary": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュ... （CNET Japan）（チバテレ+プラス）",
-   "source": "千葉テレビ放送株式会社",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122368452"
+   "title": "ベルトラー5日続伸 「VELTRAクルーズ」をChatGPTとClaudeで提供開始(トレーダーズ・ウェブ)",
+   "summary": "ベルトラ< 7048 >が変わらず挟み5日続伸。同社は29日、クルーズ旅行予約サービス「VELTRAクルーズ」のクルーズ検索を、対話型AIの「ChatGPT」と「Claude」の中で使えるアプリ（ChatGPTでは「プラグイン」、Claudeでは「コネクタ」）として提供を開始し…",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/news/detail/429161838e7014fbb6dc09f9b5cfb22e4086d59f"
   }
  ]
 }
