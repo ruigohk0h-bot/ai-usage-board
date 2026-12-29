@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T01:05:14+09:00",
+ "updated_at": "2026-12-30T02:05:14+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で",
+   "summary": "【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。従業員の認証情報に関わる脆弱性を悪用されたという。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/"
+  },
+  {
+   "title": "Gemini 4 CarbonとHydrogenのコード窃取、Googleが不正侵入を確認",
+   "summary": "Googleは2026年12月29日、自社のテスト環境への不正侵入を確認した。12月24日と25日の侵入で、AIモデルのGemini 4 HydrogenとGemini 4 Carbonの各バージョンからコードが複製された。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/49513/google-gemini-4-code-stolen-ja"
+  },
+  {
+   "title": "アンソロピック株、AI支出が明暗を分けアルファベットを上回る",
+   "summary": "アンソロピック （ANT）と アルファベット （GOOGL）は同じ人工知能（AI）の波に乗っているが、過去1カ月の株価は大きく異なる軌道をたどった。アンソロピック株は44.9%上昇した一方、アルファベットは1.6%下落した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/e4fe1e91-b795-4fa8-81bd-fc7110feb18a"
+  },
   {
    "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表",
    "summary": "グーグルは12月29日、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで明らかにした。12月24～25日に攻撃者が従業員の認証情報に絡む脆弱性を悪用し、Gemini 4 HydrogenとCarbonのコードの複製を取得したという。",
    "source": "ビジネス+IT",
    "url": "https://www.sbbit.jp/article/cont1/189788"
-  },
-  {
-   "title": "Google、クラウドテスト環境からのGemini 4コード窃取を公表",
-   "summary": "攻撃者は、2026年12月24日と25日に、独立したGoogleのクラウドテスト環境へ不正にアクセスした後、Gemini 4 HydrogenとGemini 4 Carbonの各バージョンからコードをコピーした。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/google-discloses-gemini-4-code-theft-from-cloud-testing-environment/"
-  },
-  {
-   "title": "Claudeデスクトップ版の不正利用対策テストに疑問の声 Anthropic、コードの権限が過剰だったと認め収集データを削除",
-   "summary": "人工知能事業者の Anthropic は、Claudeデスクトップ版アプリ内で実施していた不正利用対策テストを全面的に中止し、テスト期間中に収集したデータの削除を開始したと発表した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/34881c68-1197-4d0b-9b0a-f5dc64126610"
-  },
-  {
-   "title": "アンソロピックの月額200ドル「Claude Ultra」プラン、1月3日までに2万2926ドル相当の計算資源を提供",
-   "summary": "SemiAnalysisの調査によると、アンソロピックの月額200ドルのClaude Ultraプランの利用上限は、1月3日までAPI価格換算でOpus 5.6のトークン2万2926ドル（約370万…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/4453e6b8-9e0e-4935-81e1-1c202def2b97"
   }
  ]
 }
