@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T14:05:11+09:00",
+ "updated_at": "2026-12-29T15:05:15+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261228-amazon-instinct/"
+   "title": "OpenAI、Codex CloudでiPhoneアプリをブラウザで試せる Xcode不要、実機導入はMac要",
+   "summary": "OpenAIは12月29日、クラウド型のコーディングサービス「Codex Cloud」で、iPhoneとiPad向けアプリのライブプレビューを始めた。アプリを言葉で説明すると、動くプレビューを操作しながら改良でき、Xcodeのセットアップは不要。",
+   "source": "ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189775"
+  },
+  {
+   "title": "上海が「模塑申城」方案を発表：2028年に人工知能産業規模8,500億元（約20.7兆円）を目指す",
+   "summary": "上海はスマート経済に明確な定量目標を設定した。上海市人民政府弁公庁は12月29日、「模塑申城」の深入推进によるスマート経済の発展加速に関する実施方案を発表し、2028年までに人工知能産業規模を8,500億元（約20.7兆円）超に引き上げ、複数の新型スマート端末の出荷台数を1,0…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/8262e6c0-bfec-47f7-ae90-d679b472834d"
+  },
+  {
+   "title": "Anthropicのエンジニア責任者、AIに「専門家」の肩書きを与えるのは逆効果の可能性と警告",
+   "summary": "Anthropic のエンジニア責任者フェリックス・リーゼバーグ（Felix Rieseberg）氏は最近のポッドキャストインタビューで、開発者が長年慣れ親しんできた「あなたはシニアプログラマーだ」といったロールプロンプトはすでに時代遅れの可能性があり、モデルの性能をかえって悪…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/af625f2f-9603-43be-89c7-2ae01eb46476"
   },
   {
    "title": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除",
-   "summary": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュリティ設定などを調べ、その結果を同社のサーバーに送信する非公表の機能が組み込まれていたことが分かった。外部の開発者がアプリを解析して発見した。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35257123/"
-  },
-  {
-   "title": "クロード・モデル、2月にアマゾンが1万人削減の確率55%と予測",
-   "summary": "Alpha AIの最高経営責任者（CEO）ケビン・シュー氏の依頼でAnthropicのクロード・Opus 5.6が実施したAI予測演習は、アマゾンが2月に少なくとも1万人の人員削減を…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/61324207-1c1c-46be-ba27-da512853f62d"
-  },
-  {
-   "title": "徳島県内企業の生成AI活用率27・6％、34都道府県中29位 四国の中小企業は全国平均下回る",
-   "summary": "ネクストスケール（愛媛県）は、官公庁や調査会社などが公表した生成AIに関する調査7件を地域別、企業規模別に整理した分析結果を公表した。帝国データバンクの2026年3月の調査では、生成AIを業務で活用している徳島県内企業の割合は27・6％で、全国の34・5％を下回った。",
-   "source": "徳島新聞デジタル",
-   "url": "https://www.topics.or.jp/articles/-/1543583"
+   "summary": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュ... （CNET Japan）（チバテレ+プラス）",
+   "source": "千葉テレビ放送株式会社",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122368452"
   }
  ]
 }
