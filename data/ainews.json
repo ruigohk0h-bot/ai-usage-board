@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T13:05:16+09:00",
+ "updated_at": "2026-12-29T14:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "【ノーコード】iPhoneでiPhoneアプリの開発が可能に〜OpenAIの「Codex Cloud」で",
-   "summary": "OpenAIが、iPhoneから言葉で頼むだけでiPhoneアプリを作り、その場で動かして試せる機能を「Codex Cloud」に追加しました。 MacとXcode iPhoneアプリの開発には、基本的にMacとAppleの開発ツール「Xc",
-   "source": "Touch Lab",
-   "url": "https://touchlab.jp/2026/12/codex-iphone-app-mochitsuki/"
+   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261228-amazon-instinct/"
   },
   {
-   "title": "ママは2026年に何を検索した？ 地震、物価高、ChatGPTなど世の中の話題TOP10【ママリ】 (2026年12月29日掲載)",
-   "summary": "子育てQ＆Aアプリ「ママリ」でママたちが検索したワードから、2026年注目の世の中の話題TOP10を発表します。1位は「地震」、2位は「物価高」。ガソリンや備蓄など、暮らしや安全に関わる話題が上位に並びました。",
-   "source": "ライブドアニュース",
-   "url": "https://news.livedoor.com/topics/detail/33180455/"
+   "title": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除",
+   "summary": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュリティ設定などを調べ、その結果を同社のサーバーに送信する非公表の機能が組み込まれていたことが分かった。外部の開発者がアプリを解析して発見した。",
+   "source": "CNET Japan",
+   "url": "https://japan.cnet.com/article/35257123/"
   },
   {
-   "title": "人工知能画像検査市場は、2025年に317億7,000万米ドルと推定され、2036年までに2,988億2,000万米ドルに達すると予測されており、予測期間（2026年～2...",
-   "summary": "Panorama Data Insights Ltd.のプレスリリース:人工知能画像検査市場は、2025年に317億7,000万米ドルと推定され、2036年までに2,988億2,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "source": "アットプレス",
-   "url": "https://www.atpress.ne.jp/news/4626849"
+   "title": "クロード・モデル、2月にアマゾンが1万人削減の確率55%と予測",
+   "summary": "Alpha AIの最高経営責任者（CEO）ケビン・シュー氏の依頼でAnthropicのクロード・Opus 5.6が実施したAI予測演習は、アマゾンが2月に少なくとも1万人の人員削減を…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/61324207-1c1c-46be-ba27-da512853f62d"
   },
   {
-   "title": "2027年春までにClaudeで「事業を立ち上げる」 5つの実践プロンプト",
-   "summary": "あなたの人生は、90日後には見違えるほど変わっているかもしれない。初日にすべてを構築することはできないし、その必要もない。だが、90日あれば、習慣を身につけ、うまくいっていない点を修正し、努力の成果を確認できる。",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/231017b7d8d27753ad9d7f58cfb95b9ea0817ed1"
+   "title": "徳島県内企業の生成AI活用率27・6％、34都道府県中29位 四国の中小企業は全国平均下回る",
+   "summary": "ネクストスケール（愛媛県）は、官公庁や調査会社などが公表した生成AIに関する調査7件を地域別、企業規模別に整理した分析結果を公表した。帝国データバンクの2026年3月の調査では、生成AIを業務で活用している徳島県内企業の割合は27・6％で、全国の34・5％を下回った。",
+   "source": "徳島新聞デジタル",
+   "url": "https://www.topics.or.jp/articles/-/1543583"
   }
  ]
 }
