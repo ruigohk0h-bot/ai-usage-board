@@ -1,18 +1,12 @@
 {
- "updated_at": "2026-12-29T21:05:14+09:00",
+ "updated_at": "2026-12-29T22:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「ChatGPT」誕生から5年目突入、AIブーム終息機運で挽回期待の出遅れ新興株6選 ＜株探トップ特集",
-   "summary": "ChatGPT誕生から5年目に入り、株探が出遅れた23年IPO組の新興株6選を紹介した。AIブームの持続性への懸念で非AI株に資金が向かい始め、27年は復活が期待される。30年適用のグロース市場の時価総額100億円基準を前に、好業績株の株価上昇に注目",
-   "source": "ライブドアニュース",
-   "url": "https://news.livedoor.com/article/detail/33183158/"
-  },
-  {
-   "title": "「来年の春、日本から1週間」と話しかけるだけでクルーズ探し！ベルトラ、「VELTRAクルーズ」をChatGPTとClaudeで提供開始",
-   "summary": "ログイン不要・5言語対応。寄港地の滞在時間や船内設備まで、会話で比較 現地体験型アクティビティ専門予約サイト『ベルトラ』を運営するベルトラ株式会社（本社：東京都中央区、代表取締役社長：二木 渉）は、クルーズ旅行予約サービス「VELTRAクルーズ」のクルーズ検索を、対話型AIの「…",
-   "source": "CLASSY.[クラッシィ]",
-   "url": "https://classy-online.jp/prtimes/item-241796/"
+   "title": "Qwen4 vs Gemini 4 Pro：3つのモデル、Proティアは存在しない",
+   "summary": "Gemini 4 Pro は存在しません。Google の実際の Gemini 4 シリーズは Carbon、Neon、Helium であり、Qwen4-Max はそれぞれと異なる比較結果になります。価格、スコア、評価。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/qwen-4-vs-gemini-4-pro"
   },
   {
    "title": "中国初の人工知能法案、6章81条を第一読会に提出",
@@ -22,9 +16,15 @@
   },
   {
    "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/"
+   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/d0370073-47fb-4fed-8e2e-ecaae6d4b78c"
+  },
+  {
+   "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch）",
+   "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa"
   }
  ]
 }
