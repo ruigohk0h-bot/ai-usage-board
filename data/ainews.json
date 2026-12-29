@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-29T16:05:13+09:00",
- "stale": false,
+ "stale": true,
  "items": [
   {
    "title": "Anthropic、Claude Desktopの端末情報収集試験を停止 修正版でコード削除",
