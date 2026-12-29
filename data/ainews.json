@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-29T10:05:11+09:00",
+ "updated_at": "2026-12-29T11:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "月額3万円の最強ChatGPTに「電源で音質が変わるか」と聞いたら意外な展開に【再掲】",
-   "summary": "近年度肝を抜かれたのが、月額200ドル（日本円で3万円以上）もする超高性能なAI「ChatGPT o1 pro mode」の登場である。オーディオについても、我々人間に深い知見を授けてくれるのではないかと期待し、質問してみた。",
-   "source": "PHILE WEB",
-   "url": "https://www.phileweb.com/review/column/202612/29/3291.html"
+   "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」",
+   "summary": "2026年の教育分野では、生成AIの利用が広がるなか、そのリスクへの対応に加え、学びにどう生かすかという議論が深まった。",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/6c00de57-f56e-415d-b922-d1c37ba8ab17"
   },
   {
-   "title": "Claudeの無断情報収集疑惑、転売対策に開発者反発",
-   "summary": "人工知能（AI）モデル「Claude」の開発元Anthropicが、利用者の同意なしにコンピューターの使用履歴や端末情報などを収集したとの疑惑が浮上した。Anthropic側はアカウントの違法な転売を摘発するための措置だったと説明したが、開発者の反発が続いている。",
-   "source": "Chosunbiz",
-   "url": "https://biz.chosun.com/jp/jp-it/2026/12/29/4JHVKJYPK5EWHFOZOCOO2HQRKQ/"
+   "title": "年収1億円超を提示しても人が足りない。AIセーフティの研究機関が、OpenAIやアンソロピックと人材を奪い合っている",
+   "summary": "METRやアポロ・リサーチなどAI安全性の研究機関で、求人が急増しています。最高1億円超の年収を提示しても人材は足りず、OpenAIやアンソロピックと限られた人材を奪い合っています。",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-metr-apollo-compete-with-openai-anthropic-safety-staff/"
   },
   {
-   "title": "「人工知能サービスの国際的な信頼性を確保」…LH、AIマネジメントシステムの国際規格認証を取得",
-   "summary": "韓国土地住宅公社（LH）が、人工知能（AI）サービスの国際的な信頼性を確保した。LHは29日、「ビジョンAIを活用した維持管理のワンストップ申請サービス（ネジプソクソク）」を通じて「ISO/IEC 42001」の認証を取得したと発表した。",
+   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261228-amazon-instinct/"
+  },
+  {
+   "title": "ChatGPT、配達の民族を抜き韓国人がよく使ったアプリの10位に…1位はカカオトーク",
+   "summary": "生成AIアプリのChatGPTがペダルミンジョクを抜き、今年、韓国人が最も多く利用したアプリの10位に入った。1位は月平均4,762万人が利用したカカオトークだった。",
    "source": "매일경제",
-   "url": "https://www.mk.co.kr/jp/realestate/12244812"
-  },
-  {
-   "title": "AWS、OpenAIのAIエージェント運用基盤をプレビュー公開 推論はBedrock、実行は自社環境で",
-   "summary": "AWSは12月28日、OpenAIのモデルで長時間動くAIエージェントを運用できる「Amazon Bedrock Managed Agents for OpenAI」をプレビュー公開した。OpenAIのCodexの実…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/1e19a7d9-2af8-4de3-b93c-d550123e3989"
+   "url": "https://www.mk.co.kr/jp/it/12244837"
   }
  ]
 }
