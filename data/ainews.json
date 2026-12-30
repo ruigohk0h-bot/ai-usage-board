@@ -1,13 +1,7 @@
 {
- "updated_at": "2026-12-30T20:05:14+09:00",
+ "updated_at": "2026-12-30T21:05:12+09:00",
  "stale": false,
  "items": [
-  {
-   "title": "グーグルの生成AIコード、サイバー攻撃で盗難 システムに侵入",
-   "summary": "米IT大手グーグルは29日、人工知能（AI）をテストするシステムがサイバー攻撃を受け、生成AI「ジェミニ」の一部モデルのコード（プログラムの記述）を盗まれたと発表した。従業員の認証情報に関する弱点が悪用されたという。",
-   "source": "毎日新聞",
-   "url": "https://mainichi.jp/articles/20261230/kyd/00m/040/003000c"
-  },
   {
    "title": "職種別の無料AI講座ガイド、修了証とバッジの一覧",
    "summary": "無料で学べるAI講座108本を職種別に整理しました。修了証やバッジをもらえる条件と所要時間を、GoogleやOpenAI、Anthropic、Microsoftなどの公式ページで2026年12月30日に確認しています。",
@@ -25,6 +19,12 @@
    "summary": "$アンソロピック (ANT.US)$ Anthropicは長期的な企業価値に対して構造的な脅威に直面しています。オープンウェイトAIモデルの急速な進歩、エヌビディアのモデル開発への積極的な参入、そして最近のUmber Finchプライバシー論争が相まって、同社の競争優位性（モー…",
    "source": "Moomoo",
    "url": "https://www.moomoo.com/ja/community/feed/the-bear-case-for-anthropic-open-weight-ai-nvidia-and-117874538119178"
+  },
+  {
+   "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される",
+   "summary": "グーグル（Google）は29日（現地時間）、同社生成AIの「Gemini」をホストする独立したクラウド上のテスト環境がサイバー攻撃を受け、2つのAIモデルのコードのコピーが不正に持ち出されたと発表した。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html"
   }
  ]
 }
