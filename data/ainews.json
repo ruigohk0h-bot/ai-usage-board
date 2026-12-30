@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-31T03:05:15+09:00",
+ "updated_at": "2026-12-31T04:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "アンソロピックが侵入未遂を阻止、グーグルはGemini 4モデルのコード盗難を確認",
+   "summary": "事情に詳しい関係者によると、 アンソロピック は、 グーグル が最新の人工知能（AI）モデル2つのコード盗難を開示したのと同じ時期に、自社システムへの侵入未遂を検知し阻止した。同社は何かが持ち出された形跡は見つかっていないとしている。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/13aececf-10f3-4c05-8680-4381886f1372"
+  },
   {
    "title": "エンジニアがAnthropicのAIでGrokを訓練かとの報道受け、SpaceX株が3%下落",
    "summary": "ニューヨーク・タイムズが、SpaceXのエンジニアがAnthropicのAIモデルを使ってチャットボット「Grok」を訓練していたと報じたことを受け、SpaceX株は3%超下落し…",
@@ -19,12 +25,6 @@
    "summary": "Open UniversityのAI fluencyは、Microsoftが執筆した約5時間の無料講座です。Microsoft Learnの日本語版の使い方、7つのセッションの内容、参加証明とバッジの違い、古くなったCopilotの説明、AnthropicのAI Fluency…",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/50449/ai-fluency-from-the-open-university-a-guide-to-ja"
-  },
-  {
-   "title": "Gemini at Work 101ガイド、講座の中身と日本語対応の状況",
-   "summary": "Google Skillsの講座Gemini at Work 101は45分で、言語は英語のみです。5つのモジュールの内容、YouTubeで自動翻訳字幕を使う方法、Workspaceの各機能の日本語対応状況、必要なプラン、修了バッジの扱い、仕事のデータを扱う際の注意点をまとめて…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50447/gemini-at-work-101-a-guide-to-google-s-ja"
   }
  ]
 }
