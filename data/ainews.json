@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T17:05:14+09:00",
- "stale": true,
+ "updated_at": "2026-12-30T19:05:11+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "グーグル、Gemini 4のコードをコピーされる。ハッキングがセキュリティAIの追い風になる理由",
-   "summary": "クリスマスに、グーグル（Google）がハッキングされた。狙われたのはGeminiモデルを置くクラウドのテスト環境で、コードがコピーされている。大規模言語モデルの土台となる論文を書いた会社にとって、なんとも皮肉な話だ。",
-   "source": "Business Insider Japan",
-   "url": "https://www.businessinsider.jp/article/2612-news-googles-ai-models-got-hacked-on-christmas/"
+   "title": "Anthropicのベアケース：オープンウェイトAI、エヌビディア、そして信頼の侵食",
+   "summary": "$アンソロピック (ANT.US)$ Anthropicは長期的な企業価値に対して構造的な脅威に直面しています。オープンウェイトAIモデルの急速な進歩、エヌビディアのモデル開発への積極的な参入、そして最近のUmber Finchプライバシー論争が相まって、同社の競争優位性（モー…",
+   "source": "Moomoo",
+   "url": "https://www.moomoo.com/ja/community/feed/the-bear-case-for-anthropic-open-weight-ai-nvidia-and-117874538119178"
   },
   {
-   "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-   "summary": "親愛なる読者の皆さまへ。ご存じの通り価格高騰などの悪影響でサーバー運営がとても苦しい状態です。回線や台数を整理し見直せる部分は全て見直しましたが、やはりまだ危険水域です。このままだと1ページを10分割ぐらいして無理矢理PVを増やさざるを得なくなってしまいます。",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261230-google-gemini-attack/"
+   "title": "グーグルＡＩのコード盗難 従業員認証悪用で侵入",
+   "summary": "【ニューヨーク共同】米ＩＴ大手グーグルは２９日、人工知能（ＡＩ）をテストするシステムがサイバー攻撃を受け、生成ＡＩ「ジェミニ」の一部モ...",
+   "source": "東京新聞",
+   "url": "https://www.tokyo-np.co.jp/article/538220"
   },
   {
-   "title": "フランク・パローネは、人工知能の規則に関する公聴会にサム・アルトマン、マーク・ザッカーバーグ、スンダー・ピチャイ、ダリオ・アモデイ、イーロン・マスクを招集",
-   "summary": "主要な人工知能企業のトップが、フランク・パローネ氏の主導により、2月9日に米国議会で証言する。パローネ氏は、下院エネルギー・商業委員会の新委員長。公聴会は、AIシステムのリスクや、連邦規則の必要性への懸念が高まる中で開かれる。",
-   "source": "Informat.ro",
-   "url": "https://informat.ro/ja/international-ja/altman-zuckerberg-and-musk-called-to-congress-for-ai-hearing-154231-ja"
+   "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される",
+   "summary": "グーグル（Google）は29日（現地時間）、同社生成AIの「Gemini」をホストする独立したクラウド上のテスト環境がサイバー攻撃を受け、2つのAIモデルのコードのコピーが不正に持ち出されたと発表した。",
+   "source": "ケータイ Watch",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html"
   },
   {
-   "title": "OpenAI、クラウド上のCodex開発タスク「Codex Cloud」にiPhoneおよびiPadアプリのライブプレビュー機能を追加",
-   "summary": "CodexCloudOpenAIが、バグの調査から機能の実装まで、クラウド上のCodexに開発タスクを任せられる「CodexCloud」にiPhoneおよびiPadアプリのライブプレビュー機能を追加し...",
-   "source": "Excite エキサイト",
-   "url": "https://www.excite.co.jp/news/article/Macotakara_macotakara_52715/"
+   "title": "Anthropic、『Claude Desktop』の端末情報収集テストを停止しデータ削除へ",
+   "summary": "Anthropicは、2026年12月27日まで『Claude Desktop』で行った不正防止テストを停止したと説明しました。端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。PCMagは、Anthro",
+   "source": "AppBank",
+   "url": "https://www.appbank.net/2026/12/30/iphone-news/3218888.php"
   }
  ]
 }
