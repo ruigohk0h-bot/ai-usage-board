@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T09:05:11+09:00",
+ "updated_at": "2026-12-30T10:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "生成ＡＩ「ジェミニ」のプログラムコード盗まれる、サイバー攻撃で サービスは正常稼働",
-   "summary": "【ニューヨーク共同】米ＩＴ大手グーグルは２９日、人工知能（ＡＩ）をテストするシステムがサイバー攻撃を受け、生成ＡＩ「ジェミニ」の一部モデルのプログラムコードを盗まれたと発表した。従業員の認証情報に関 ...",
-   "source": "47NEWS",
-   "url": "https://www.47news.jp/15452166.html"
+   "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果",
+   "summary": "様々なシーンで生成AI画像が使われることも今では珍しくなくなった昨今。ファイルウェブでも以前「ヘッドホンを着けたネコ耳美少女」をAIに描かせてみていたが、あれから4年、AIの画力はどれくらい向上したのか？ 同じお題であらためて試してみた",
+   "source": "PHILE WEB",
+   "url": "https://www.phileweb.com/review/column/202612/30/3301.html"
   },
   {
-   "title": "カリフォルニア州が生成AI審査を5軸評価に刷新 — 低リスク案件の申請義務廃止とOpenAI・Anthropicとの州全体契約が同時進行",
-   "summary": "12月28日、StateScoop が「California revises AI oversight rules as agencies prepare for emerging technologies」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b343994511c2372e1732d7a"
+   "title": "文科省の生成AIガイドライン素案、一律禁止はせず――高校生の47%が利用経験",
+   "summary": "文部科学省が、学校向けの生成AIガイドラインの改定素案を12月23日の中央教育審議会デジタル学習基盤特別委員会(第12回)で示しました。 2024年12月公表のVer.2.0から、Ver.2.1への改定です。 こどもとI […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17307/"
   },
   {
-   "title": "XcodeなしでiOSアプリをブラウザ上で動かせる — OpenAI Codex Cloudがライブプレビューに対応、プロトタイピングの常識が変わるか",
-   "summary": "12月29日、The Decoderが「OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b3436b1511c2372e1732ccb"
+   "title": "Fortinet株、Gemini 4のコード窃取開示で2.6%上昇",
+   "summary": "フォーティネットの株価は、アルファベットがGemini 4 HydrogenとGemini 4 Carbonのコードがコピーされたことを開示した後、2026年12月29日に2.57%上昇して208.01ドルとなった。",
+   "source": "OrcaRouter",
+   "url": "https://www.orcarouter.ai/ja/blog/why-fortinet-stock-was-up-today-nasdaq"
   },
   {
-   "title": "OpenAIがIPOに向けて「ユーザー数より収益」へ方針転換 — 評価額1.25兆ドルに投資家の懐疑論も",
-   "summary": "12月29日、The Decoderが「OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b343514511c2372e1732bf4"
+   "title": "グーグルに不正侵入、Geminiのコード一部流出",
+   "summary": "グーグルの人工知能（AI）モデル「Gemini」2種のコードの一部がハッキングにより盗まれた。米巨大IT企業の最先端AIモデルのコードが流出したことが公に知られた初の事例だ。",
+   "source": "Chosunbiz",
+   "url": "https://biz.chosun.com/jp/jp-it/2026/12/30/JVAQK7RX7RHMXCLX33IQKO6YRQ/"
   }
  ]
 }
