@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T06:05:11+09:00",
+ "updated_at": "2026-12-31T07:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AI Prompting for Everyone受講ガイド、Andrew Ng氏のYouTube講座",
-   "summary": "Andrew Ng氏の講座AI Prompting for Everyoneを解説します。YouTubeで見られる範囲と有料のProが必要な範囲、日本語字幕の使い方、全21レッスンの開始時間、情報源の指定や採点表などの技法を日本語の依頼文の例とともに紹介します。",
+   "title": "OpenAIのAI Leadership講座ガイド、AI導入を判断する人へ",
+   "summary": "OpenAI Academyの無料講座AI Leadershipを解説します。約3時間の構成と20問の評価テスト、バッジの取得条件に加え、優先課題から取り組みを選ぶ方法、ガバナンス、導入の可否を判断する根拠の集め方、90日間のロードマップ作りまで紹介します。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50567/ai-prompting-for-everyone-a-guide-to-andrew-ng-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50735/openai-s-ai-leadership-a-guide-to-the-course-ja"
   },
   {
-   "title": "CiscoのAI入門講座「Introduction to Modern AI」受講ガイド",
-   "summary": "Cisco Networking Academyの6時間のAI入門講座を解説します。日本語版がない点、全2モジュールの内容、演習で使うツールの年齢制限、試験に合格して得るデジタルバッジの取得方法と、次に学べる無料の実践講座まで、登録前に知りたい情報をまとめました。",
+   "title": "OpenAI・Google・Meta・AnthropicのCEOが米議会で証言 — 2025年2月9日、AI規制の行方を問う公聴会が開催された",
+   "summary": "12月30日、CBS Newsが「AI CEOs to testify before Congress in February」と題した記事を公開した。AI産業を代表する5社のトップが一堂に米議会へ召集されるという、当時としては異例の事態を伝えるものだ。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b343536511c2372e1732c1a"
+  },
+  {
+   "title": "GrokはClaudeで訓練されたのか？Musk氏が遮断を認めNYTを攻撃",
+   "summary": "New York Timesによると、SpaceXSIは1年以上にわたり、Grokの訓練にClaudeの回答も使っていたという。Elon Musk氏はXで、ごく少数のコード例にすぎないと反論し、社内でのAnthropic利用を数日間止めたのは自分だと明かした。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50564/cisco-s-introduction-to-modern-ai-a-guide-to-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50651/grok-claude-kunren-giwaku-musk-hanron-nyt"
   },
   {
-   "title": "海外クリエイター、生成AIで103分もの『鬼滅の刃』非公式アニメを制作 “ファンメイドを謳うもソニーの著作権申し立てで削除",
-   "summary": "生成AIを用いて制作された漫画『鬼滅の刃』の非公式アニメが、著作権侵害の申し立てを受けてYouTubeから削除された。【画像】YouTubeの動画ページには削除の記載がこの動画は、海外のクリエイター",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/78f4bb94ad2ee2f6beeba1907d2eed8653d2d1ec"
-  },
-  {
-   "title": "Anthropic、スパイウェア批判を受け非開示のClaude追跡ツールを無効化",
-   "summary": "Anthropic PBCは、ユーザーの端末に関するデータを収集していた非開示のツールをClaudeデスクトップアプリ内で無効化した。このツールの発覚を受け、スパイウェアとの指摘を含む批判が相次いでいた。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/3de89784-9651-4954-98b3-307dc354fa0f"
+   "title": "【2027年大予想】Anthropic売上5兆円でも「持続不可能」？ AIの主戦場と、日本企業が生き残る唯一の戦略",
+   "summary": "2026年、AI業界では「Claude Code」の成功によりB2B市場への期待が爆発し、「SaaSの死」という言葉が飛び交った。一方で、現場ではハルシネーション（嘘）による訴訟リスクや、膨大なデータセンター投資を回収できるのかという冷静な議論も始まっている。",
+   "source": "ダイヤモンド・オンライン",
+   "url": "https://diamond.jp/articles/-/405252"
   }
  ]
 }
