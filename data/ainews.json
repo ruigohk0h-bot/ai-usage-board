@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T13:05:12+09:00",
+ "updated_at": "2026-12-30T14:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "オラクル、OpenAI向け「ハラペーニョ」AIチップ購入に160億ドルの融資を手配",
-   "summary": "The Informationの報道によると、オラクルはブロードコムがOpenAI向けに設計しているカスタムAIチップ「ハラペーニョ」を購入するため、約160億ドル（約2.6兆円…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/6960175a-93fc-4eba-9095-ca50604a28c1"
+   "title": "MacなしでiPhoneアプリを試作、ChatGPTのCodex Cloudがプレビュー対応",
+   "summary": "ChatGPTのCodex Cloudで、iPhoneとiPadのアプリをブラウザ上で試作し、触って直せるようになりました。対象のプランや非公開リンクでの確認方法、WebAssemblyで動かす仕組み、インストールにはXcodeを入れたMacが必要という限界まで、公式情報をもと…",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/126476/"
   },
   {
-   "title": "オラクル、157億ドル（約2.6兆円）のサプライヤーファイナンスを手配 OpenAI向けカスタムチップを調達",
-   "summary": "オラクル （ORCL）は最大157億ドル（約2.6兆円）のサプライヤーファイナンス枠を手配し、 ブロードコム （AVGO）がOpenAI向けにカスタム設計したデータセンター向けチップの調達に充てる。米メディア「The Information」が関係者の話として伝えた。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/db53422d-30e1-4ab4-9cb7-6e3b352c9cc0"
-  },
-  {
-   "title": "グーグルのAIモデル「Gemini 4」コード流出―従業員認証情報の脆弱性突かれる",
-   "summary": "グーグルは29日、クリスマス休暇中のサイバー攻撃でAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが盗まれたと公表した。顧客データへのアクセスを示す証拠はないという。",
+   "title": "Claude CodeとClaude Coworkでファイル欠落・破損の恐れ―12月27日夜の利用者に確認を要請",
+   "summary": "アンソロピックは12月27日のクラウド障害を受け、同日19時40分から20時30分までに利用されたClaude CodeとClaude Coworkのセッションのファイル確認を求めた。",
    "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261230/885031.html"
+   "url": "https://www.zaikei.co.jp/article/20261230/885046.html"
   },
   {
-   "title": "Geminiのコード流出、利用者の情報は大丈夫？Googleの発表を整理（Masumi｜ライター） - エキスパート",
-   "summary": "GoogleのAI「Gemini」のコードがコピーされ、盗まれた。ただ、Googleの発表によると、利用者のデータに不正アクセスされた兆しは見つかっていない。利用者に急ぎの対応を求める案内も出ていない",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/35769f459ca519bba738f56db98b83404e0c13aa"
+   "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開",
+   "summary": "『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開した。",
+   "source": "AUTOMATON",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487841/"
+  },
+  {
+   "title": "Google、Geminiのコードがテスト用クラウド環境から盗まれたと公表",
+   "summary": "Googleは2026年12月29日、2つのGeminiモデルに関わるコードが盗まれたと公表した。対象はGemini 4 HydrogenとGemini 4 Carbonで、開発インフラのセキュリティーに注目が集まっている。",
+   "source": "remio",
+   "url": "https://www.remio.ai/ja/articles/google-reports-gemini-code-theft-from-test-cloud"
   }
  ]
 }
