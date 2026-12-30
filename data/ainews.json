@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T16:05:10+09:00",
+ "updated_at": "2026-12-30T17:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "グーグル、Geminiの暗号解読支援を制限―数学研究にも影響する可能性",
-   "summary": "グーグル・ディープマインドは2026年12月27日、最新のGeminiモデル「Carbon」と「Neon」を使って広く利用されている暗号方式を破ることを防ぐため、安全対策の導入を開始した。暗号の安全性に関わる数学研究にも制限が及ぶ可能性がある。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261230/885074.html"
+   "title": "グーグル、Gemini 4のコードをコピーされる。ハッキングがセキュリティAIの追い風になる理由",
+   "summary": "クリスマスに、グーグル（Google）がハッキングされた。狙われたのはGeminiモデルを置くクラウドのテスト環境で、コードがコピーされている。大規模言語モデルの土台となる論文を書いた会社にとって、なんとも皮肉な話だ。",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-news-googles-ai-models-got-hacked-on-christmas/"
   },
   {
-   "title": "年末特集：人工知能新時代、「エージェンティックＡＩ」が問う勝ち組条件(ウエルスアドバイザー)",
-   "summary": "人が細かな指示を出さなくても、自ら判断して仕事をこなすＡＩ（人工知能）が身近になってきた。米メタが提供する個人向けＡＩエージェント「Ｍｕｓｅ（ミューズ）」は、旅行の予約やメールの送信、ネット通販での買い物などを利用者に代わって実行する。",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/bbf74bcca6fd062f60261a8d126cba3695c8f59d"
+   "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+   "summary": "親愛なる読者の皆さまへ。ご存じの通り価格高騰などの悪影響でサーバー運営がとても苦しい状態です。回線や台数を整理し見直せる部分は全て見直しましたが、やはりまだ危険水域です。このままだと1ページを10分割ぐらいして無理矢理PVを増やさざるを得なくなってしまいます。",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261230-google-gemini-attack/"
   },
   {
-   "title": "オラクル、ブロードコム支援の157億ドル融資でOpenAI向けチップ調達へ―株価は2001年以来の年間下落率に",
-   "summary": "オラクル （Oracle Corp.、ティッカー：ORCL）は、OpenAI向けに設計されたカスタムAIチップの購入資金に充てるため、最大157億ドル（約2.5兆円）の遅延引出型タームローンを確保した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/002068b0-16d7-4ecd-aeef-6a3b46174250"
+   "title": "フランク・パローネは、人工知能の規則に関する公聴会にサム・アルトマン、マーク・ザッカーバーグ、スンダー・ピチャイ、ダリオ・アモデイ、イーロン・マスクを招集",
+   "summary": "主要な人工知能企業のトップが、フランク・パローネ氏の主導により、2月9日に米国議会で証言する。パローネ氏は、下院エネルギー・商業委員会の新委員長。公聴会は、AIシステムのリスクや、連邦規則の必要性への懸念が高まる中で開かれる。",
+   "source": "Informat.ro",
+   "url": "https://informat.ro/ja/international-ja/altman-zuckerberg-and-musk-called-to-congress-for-ai-hearing-154231-ja"
   },
   {
-   "title": "セキュリティー関連株上昇、アズジェントは年初来高値―グーグルの生成ＡＩコード流出が刺激(ウエルスアドバイザー)",
-   "summary": "米グーグルの生成ＡＩ（人工知能）「Ｇｅｍｉｎｉ（ジェミニ）」のプログラムコードが、不正アクセスで外部に流出した。巨大Ｉ...",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/372c8d004b5768b3933d6950c141e220505af0a2"
+   "title": "OpenAI、クラウド上のCodex開発タスク「Codex Cloud」にiPhoneおよびiPadアプリのライブプレビュー機能を追加",
+   "summary": "CodexCloudOpenAIが、バグの調査から機能の実装まで、クラウド上のCodexに開発タスクを任せられる「CodexCloud」にiPhoneおよびiPadアプリのライブプレビュー機能を追加し...",
+   "source": "Excite エキサイト",
+   "url": "https://www.excite.co.jp/news/article/Macotakara_macotakara_52715/"
   }
  ]
 }
