@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T14:05:12+09:00",
+ "updated_at": "2026-12-30T15:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "オラクル、ブロードコム支援の157億ドル融資でOpenAI向けチップ調達へ―株価は2001年以来の年間下落率に",
+   "summary": "オラクル （Oracle Corp.、ティッカー：ORCL）は、OpenAI向けに設計されたカスタムAIチップの購入資金に充てるため、最大157億ドル（約2.5兆円）の遅延引出型タームローンを確保した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/002068b0-16d7-4ecd-aeef-6a3b46174250"
+  },
+  {
+   "title": "セキュリティー関連株上昇、アズジェントは年初来高値―グーグルの生成ＡＩコード流出が刺激(ウエルスアドバイザー)",
+   "summary": "米グーグルの生成ＡＩ（人工知能）「Ｇｅｍｉｎｉ（ジェミニ）」のプログラムコードが、不正アクセスで外部に流出した。巨大Ｉ...",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/news/detail/372c8d004b5768b3933d6950c141e220505af0a2"
+  },
+  {
+   "title": "Anthropicのデータポリシー転換で企業顧客の信頼に警鐘、OpenAIは暗号化ソリューションで顧客獲得を狙う",
+   "summary": "Anthropicは新モデルClaude Opus 5.6でデータポリシーを調整し、API経由で呼び出す顧客のデータをデフォルトで30日間保持する方針に変更した。これはOpusシリー…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/762fb0aa-8a64-4adb-a214-9d09d4e57bf9"
+  },
   {
    "title": "MacなしでiPhoneアプリを試作、ChatGPTのCodex Cloudがプレビュー対応",
    "summary": "ChatGPTのCodex Cloudで、iPhoneとiPadのアプリをブラウザ上で試作し、触って直せるようになりました。対象のプランや非公開リンクでの確認方法、WebAssemblyで動かす仕組み、インストールにはXcodeを入れたMacが必要という限界まで、公式情報をもと…",
    "source": "innovaTopia",
    "url": "https://innovatopia.jp/ai/ai-news/126476/"
-  },
-  {
-   "title": "Claude CodeとClaude Coworkでファイル欠落・破損の恐れ―12月27日夜の利用者に確認を要請",
-   "summary": "アンソロピックは12月27日のクラウド障害を受け、同日19時40分から20時30分までに利用されたClaude CodeとClaude Coworkのセッションのファイル確認を求めた。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261230/885046.html"
-  },
-  {
-   "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開",
-   "summary": "『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開した。",
-   "source": "AUTOMATON",
-   "url": "https://automaton-media.com/articles/newsjp/20261230-487841/"
-  },
-  {
-   "title": "Google、Geminiのコードがテスト用クラウド環境から盗まれたと公表",
-   "summary": "Googleは2026年12月29日、2つのGeminiモデルに関わるコードが盗まれたと公表した。対象はGemini 4 HydrogenとGemini 4 Carbonで、開発インフラのセキュリティーに注目が集まっている。",
-   "source": "remio",
-   "url": "https://www.remio.ai/ja/articles/google-reports-gemini-code-theft-from-test-cloud"
   }
  ]
 }
