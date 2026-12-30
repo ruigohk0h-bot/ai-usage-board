@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T07:05:11+09:00",
+ "updated_at": "2026-12-31T08:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAIのAI Leadership講座ガイド、AI導入を判断する人へ",
-   "summary": "OpenAI Academyの無料講座AI Leadershipを解説します。約3時間の構成と20問の評価テスト、バッジの取得条件に加え、優先課題から取り組みを選ぶ方法、ガバナンス、導入の可否を判断する根拠の集め方、90日間のロードマップ作りまで紹介します。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50735/openai-s-ai-leadership-a-guide-to-the-course-ja"
+   "title": "Google、アンソロピックとOpenAIに続いて、Geminiの暗号研究を制限",
+   "summary": "Googleによると、同社のAI「Gemini」は今後、暗号研究に関連する一部の問い合わせをブロックする。今回の制限導入により、GoogleはアンソロピックおよびOpenAIに追随する形となった。検索・AI大手である同社は、その理由として最近の米国家安全保障局による発表を挙げた。",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-google-gemini-cryptography-research-restrictions-anthropic-openai-math/"
   },
   {
-   "title": "OpenAI・Google・Meta・AnthropicのCEOが米議会で証言 — 2025年2月9日、AI規制の行方を問う公聴会が開催された",
-   "summary": "12月30日、CBS Newsが「AI CEOs to testify before Congress in February」と題した記事を公開した。AI産業を代表する5社のトップが一堂に米議会へ召集されるという、当時としては異例の事態を伝えるものだ。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b343536511c2372e1732c1a"
+   "title": "SpaceXとAnthropicの対立でAI関連相場に動揺、懐疑論深まる S&P500は3日続落",
+   "summary": "米国株式市場は水曜日、3日連続で下落した。人工知能（AI）モデルの利用を巡る SpaceX と Anthropic の対立が、AI関連相場の持続性に対する疑念を一層強めたほか、投資家はタカ派的な米連邦準備制度理事会（FRB）の会合議事要旨の内容を精査した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/947abdbd-c588-4311-8e39-c8826a610aaf"
   },
   {
-   "title": "GrokはClaudeで訓練されたのか？Musk氏が遮断を認めNYTを攻撃",
-   "summary": "New York Timesによると、SpaceXSIは1年以上にわたり、Grokの訓練にClaudeの回答も使っていたという。Elon Musk氏はXで、ごく少数のコード例にすぎないと反論し、社内でのAnthropic利用を数日間止めたのは自分だと明かした。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50651/grok-claude-kunren-giwaku-musk-hanron-nyt"
+   "title": "アンソロピック、物議を醸したテストで収集したデバイスデータの情報を明らかにする",
+   "summary": "アンソロピックは、「Claude」の不正検知テスト中に利用者から収集した情報を明らかにした。同社は、モバイルアプリの利用者を含むClaudeアカウントの10％未満を対象にテストを実施したと述べた。",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2612-anthropic-collected-data-mobile-apps-controversial-claude-fraud-test/"
   },
   {
-   "title": "【2027年大予想】Anthropic売上5兆円でも「持続不可能」？ AIの主戦場と、日本企業が生き残る唯一の戦略",
-   "summary": "2026年、AI業界では「Claude Code」の成功によりB2B市場への期待が爆発し、「SaaSの死」という言葉が飛び交った。一方で、現場ではハルシネーション（嘘）による訴訟リスクや、膨大なデータセンター投資を回収できるのかという冷静な議論も始まっている。",
-   "source": "ダイヤモンド・オンライン",
-   "url": "https://diamond.jp/articles/-/405252"
+   "title": "AIを使いこなす小学生たち…学校で進むデジタル教育 専門家に聞く｢子どもの向き合い方｣",
+   "summary": "デジタル技術の進化や生成AIの普及は子どもたちの教育にも大きな変化をもたらそうとしています。文部科学省は今月、約10年ぶりに改訂される学習指導要領の具体的な内容を公表しました。大幅に拡充されるのが情報活用能力を育む｢情報教育｣です。さらに、教科書も変わります。",
+   "source": "日テレNEWS NNN",
+   "url": "https://news.ntv.co.jp/n/kyt/category/society/ky0c1106bee99c425f8afdef75beddaad2"
   }
  ]
 }
