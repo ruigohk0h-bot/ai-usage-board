@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T11:05:13+09:00",
+ "updated_at": "2026-12-30T12:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "人工知能文章生成市場は、2025年に8億1,000万米ドルと推定され、2036年までに51億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "summary": "人工知能文章生成市場は、2025年に8億1,000万米ドルと推定され、2036年までに51億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は18.38％となる見込みです。",
+   "title": "人工知能ロボット市場は、2025年に147億米ドルと推定され、2036年までに2,527億3,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+   "summary": "人工知能ロボット市場は、2025年に147億米ドルと推定され、2036年までに2,527億3,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は29.51％となる見込みです。",
    "source": "Newscast.jp",
-   "url": "https://newscast.jp/smart/news/5914610"
+   "url": "https://newscast.jp/smart/news/9905704"
   },
   {
-   "title": "Android「Gemini」Computer Use展開へ【アプリ解析】",
-   "summary": "Android 版「Gemini」アプリが、クリックや文字入力などの画面操作を「Gemini」に任せられる機能「Computer Use」に、ついに対応する模様。",
-   "source": "jetstream.blog",
-   "url": "https://jetstream.blog/2026/12/30/android-gemini-computer-use-app-teardown/"
+   "title": "OpenAIとAnthropicの元研究者7名が宣誓供述書でAI安全審査の形骸化を証言 — CEOが安全対策を「安全ピンとガムテープ」と認識",
+   "summary": "12月29日、Analytics India Magazineが「Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b3434e9511c2372e1732bb2"
   },
   {
-   "title": "イースターエッグ！Gemini版「恐竜ゲーム」展開へ【アプリ解析】",
-   "summary": "「Gemini」アプリ、オフライン時に遊べる、Google ではおなじみの「恐竜ゲーム」が展開される模様。Android 版「Google」アプリ v17.86.10 アップデートのアプリファイルを解析した結果、「Gemini」アプリの「恐竜ゲーム」に関するリソースコードが追加…",
-   "source": "Jetstream",
-   "url": "https://jetstream.blog/2026/12/30/gemini-offline-dino-game-app-teardown/"
+   "title": "オープンソースツールを無断利用され、原作者は逆にブロックされる：Anthropicが生命科学界から集団的ボイコットを受ける",
+   "summary": "韓国・ソウル大学生命科学科のマーティン・シュタイネッガー（Martin Steinegger）教授は12月27日、書面インタビューを通じて、自身の研究室は Anthropic のClaudeを全面的に使用停止し、自前のサーバー上でオープンウェイトモデルを運用する方針を明らかにし…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/9005923c-5527-4cf5-bcf3-3e5d2c5f2cc9"
   },
   {
-   "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果",
-   "summary": "様々なシーンで生成AI画像が使われることも今では珍しくなくなった昨今。ファイルウェブでも以前「ヘッドホンを着けたネコ耳美少女」をAIに描かせてみていたが、あれから4年、AIの画力はどれくらい向上したのか？ 同じお題であらためて試してみた",
-   "source": "PHILE WEB",
-   "url": "https://www.phileweb.com/review/column/202612/30/3301.html"
+   "title": "ゴールドマン・サックス：AIセキュリティ支出は年率50%増、サイバーセキュリティは企業の「不可避の勘定科目」に",
+   "summary": "ゴールドマン・サックスのセールス・トレーディング部門は最新の見通しで、世界のサイバーセキュリティ支出が「先送り可能なITアップグレード」から「延期が難しい不可避の投資」へと性質を変えつつあると判断した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/de423c68-a24c-4bd0-8030-58f7a4dcbb03"
   }
  ]
 }
