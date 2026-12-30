@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-30T15:05:11+09:00",
+ "updated_at": "2026-12-30T16:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "グーグル、Geminiの暗号解読支援を制限―数学研究にも影響する可能性",
+   "summary": "グーグル・ディープマインドは2026年12月27日、最新のGeminiモデル「Carbon」と「Neon」を使って広く利用されている暗号方式を破ることを防ぐため、安全対策の導入を開始した。暗号の安全性に関わる数学研究にも制限が及ぶ可能性がある。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261230/885074.html"
+  },
+  {
+   "title": "年末特集：人工知能新時代、「エージェンティックＡＩ」が問う勝ち組条件(ウエルスアドバイザー)",
+   "summary": "人が細かな指示を出さなくても、自ら判断して仕事をこなすＡＩ（人工知能）が身近になってきた。米メタが提供する個人向けＡＩエージェント「Ｍｕｓｅ（ミューズ）」は、旅行の予約やメールの送信、ネット通販での買い物などを利用者に代わって実行する。",
+   "source": "Yahoo!ファイナンス",
+   "url": "https://finance.yahoo.co.jp/news/detail/bbf74bcca6fd062f60261a8d126cba3695c8f59d"
+  },
   {
    "title": "オラクル、ブロードコム支援の157億ドル融資でOpenAI向けチップ調達へ―株価は2001年以来の年間下落率に",
    "summary": "オラクル （Oracle Corp.、ティッカー：ORCL）は、OpenAI向けに設計されたカスタムAIチップの購入資金に充てるため、最大157億ドル（約2.5兆円）の遅延引出型タームローンを確保した。",
@@ -13,18 +25,6 @@
    "summary": "米グーグルの生成ＡＩ（人工知能）「Ｇｅｍｉｎｉ（ジェミニ）」のプログラムコードが、不正アクセスで外部に流出した。巨大Ｉ...",
    "source": "Yahoo!ファイナンス",
    "url": "https://finance.yahoo.co.jp/news/detail/372c8d004b5768b3933d6950c141e220505af0a2"
-  },
-  {
-   "title": "Anthropicのデータポリシー転換で企業顧客の信頼に警鐘、OpenAIは暗号化ソリューションで顧客獲得を狙う",
-   "summary": "Anthropicは新モデルClaude Opus 5.6でデータポリシーを調整し、API経由で呼び出す顧客のデータをデフォルトで30日間保持する方針に変更した。これはOpusシリー…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/762fb0aa-8a64-4adb-a214-9d09d4e57bf9"
-  },
-  {
-   "title": "MacなしでiPhoneアプリを試作、ChatGPTのCodex Cloudがプレビュー対応",
-   "summary": "ChatGPTのCodex Cloudで、iPhoneとiPadのアプリをブラウザ上で試作し、触って直せるようになりました。対象のプランや非公開リンクでの確認方法、WebAssemblyで動かす仕組み、インストールにはXcodeを入れたMacが必要という限界まで、公式情報をもと…",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/126476/"
   }
  ]
 }
