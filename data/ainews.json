@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T10:05:11+09:00",
+ "updated_at": "2026-12-30T11:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "人工知能文章生成市場は、2025年に8億1,000万米ドルと推定され、2036年までに51億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+   "summary": "人工知能文章生成市場は、2025年に8億1,000万米ドルと推定され、2036年までに51億8,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は18.38％となる見込みです。",
+   "source": "Newscast.jp",
+   "url": "https://newscast.jp/smart/news/5914610"
+  },
+  {
+   "title": "Android「Gemini」Computer Use展開へ【アプリ解析】",
+   "summary": "Android 版「Gemini」アプリが、クリックや文字入力などの画面操作を「Gemini」に任せられる機能「Computer Use」に、ついに対応する模様。",
+   "source": "jetstream.blog",
+   "url": "https://jetstream.blog/2026/12/30/android-gemini-computer-use-app-teardown/"
+  },
+  {
+   "title": "イースターエッグ！Gemini版「恐竜ゲーム」展開へ【アプリ解析】",
+   "summary": "「Gemini」アプリ、オフライン時に遊べる、Google ではおなじみの「恐竜ゲーム」が展開される模様。Android 版「Google」アプリ v17.86.10 アップデートのアプリファイルを解析した結果、「Gemini」アプリの「恐竜ゲーム」に関するリソースコードが追加…",
+   "source": "Jetstream",
+   "url": "https://jetstream.blog/2026/12/30/gemini-offline-dino-game-app-teardown/"
+  },
   {
    "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果",
    "summary": "様々なシーンで生成AI画像が使われることも今では珍しくなくなった昨今。ファイルウェブでも以前「ヘッドホンを着けたネコ耳美少女」をAIに描かせてみていたが、あれから4年、AIの画力はどれくらい向上したのか？ 同じお題であらためて試してみた",
    "source": "PHILE WEB",
    "url": "https://www.phileweb.com/review/column/202612/30/3301.html"
-  },
-  {
-   "title": "文科省の生成AIガイドライン素案、一律禁止はせず――高校生の47%が利用経験",
-   "summary": "文部科学省が、学校向けの生成AIガイドラインの改定素案を12月23日の中央教育審議会デジタル学習基盤特別委員会(第12回)で示しました。 2024年12月公表のVer.2.0から、Ver.2.1への改定です。 こどもとI […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/17307/"
-  },
-  {
-   "title": "Fortinet株、Gemini 4のコード窃取開示で2.6%上昇",
-   "summary": "フォーティネットの株価は、アルファベットがGemini 4 HydrogenとGemini 4 Carbonのコードがコピーされたことを開示した後、2026年12月29日に2.57%上昇して208.01ドルとなった。",
-   "source": "OrcaRouter",
-   "url": "https://www.orcarouter.ai/ja/blog/why-fortinet-stock-was-up-today-nasdaq"
-  },
-  {
-   "title": "グーグルに不正侵入、Geminiのコード一部流出",
-   "summary": "グーグルの人工知能（AI）モデル「Gemini」2種のコードの一部がハッキングにより盗まれた。米巨大IT企業の最先端AIモデルのコードが流出したことが公に知られた初の事例だ。",
-   "source": "Chosunbiz",
-   "url": "https://biz.chosun.com/jp/jp-it/2026/12/30/JVAQK7RX7RHMXCLX33IQKO6YRQ/"
   }
  ]
 }
