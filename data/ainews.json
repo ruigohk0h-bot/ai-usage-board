@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T00:05:13+09:00",
+ "updated_at": "2026-12-31T01:05:15+09:00",
  "stale": false,
  "items": [
   {
-   "title": "ChatGPTが『ポートピア』の真犯人ヤスを看破、検索禁止でも推理成立――前後編で97万再生",
-   "summary": "ネット検索を一切禁じたChatGPTに、1983年のアドベンチャーゲーム『ポートピア連続殺人事件』の捜査情報だけを渡して真犯人を推理させる検証動画が、公開8日で約97万6,000回再生されています。 結末を知らないはずの […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/17322/"
+   "title": "米国株、寄り付きはAI関連株が一斉高 サイバーセキュリティー株が主導、CrowdStrikeは3.67%上昇",
+   "summary": "米国株式市場は12月30日の寄り付きで主要3指数がまちまちとなり、ダウ工業株30種平均は0.03%下落、S&P 500種指数は0.07%上昇、ナスダック総合指数は0.18%上昇し…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/027ef1b0-9a18-4e3b-a424-93d8c1b90267"
   },
   {
-   "title": "人気漫画「スキップ・ビート！」、生成AI使用疑惑で炎上＝中国ネット「痕跡がはっきり」「話を早く進めて」",
-   "summary": "「スキップ・ビート！」は仲村佳樹氏による少女漫画。02年に白泉社の少女漫画雑誌「花とゆめ」で連載が始まり、20年以上にわたって続いている長期連載作品だ。",
-   "source": "ｄメニューニュース",
-   "url": "https://topics.smt.docomo.ne.jp/amp/article/recordchina/business/recordchina-RC_1003853"
-  },
-  {
-   "title": "イスタンブールの宿敵3クラブが同時発表 Google「Gemini」が狙う広告枠を超えたファンとの日常的接点",
-   "summary": "イスタンブールの宿敵であるガラタサライ、フェネルバフチェ、ベシクタシュの3クラブが、GoogleのAI「Gemini」と公式パートナーシップを締結した。12月27日に各クラブのSNSで発表され、12月29日には『Football Business News』が詳細を報じている。",
-   "source": "FanPiece",
-   "url": "https://football.fanpiece.com/jp/%E3%82%A4%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%96%E3%83%BC%E3%83%AB%E3%81%AE%E5%AE%BF%E6%95%B53%E3%82%AF%E3%83%A9%E3%83%96%E3%81%8C%E5%90%8C%E6%99%82%E7%99%BA%E8%A1%A8-Google-Gemini-%E3%81%8C%E7%8B%99%E3%81%86%E5%BA%83%E5%91%8A%E6%9E%A0%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%83%95%E3%82%A1%E3%83%B3%E3%81%A8%E3%81%AE%E6%97%A5%E5%B8%B8%E7%9A%84%E6%8E%A5%E7%82%B9-c1525334.html"
-  },
-  {
-   "title": "AIの能力と限界を学ぶ、Anthropic講座の受講ガイド",
-   "summary": "チャットボットがある回答は当てて次の回答は外すのはなぜか。Claudeを開発するAnthropicが解説する無料講座を、全13レッスンと9本の動画、日本語で試せる演習用プロンプト、80%で合格する最終クイズ、修了バッジまで順にたどる日本語ガイドです。",
+   "title": "Claude Platform 101の日本語ガイド、Claude API講座を解説",
+   "summary": "Claude Platform 101の全13レッスンを解説します。最初のAPIリクエストからマネージドエージェントまでの流れ、受講に必要な前提知識、APIの費用と月次クレジット、現行モデルと料金の違い、ベータ版の機能、クイズと修了バッジまでをまとめました。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50228/ai-capabilities-and-limitations-a-guide-to-anthropic-s-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50337/claude-platform-101-a-guide-to-the-course-on-ja"
+  },
+  {
+   "title": "Model Context Protocol講座の日本語ガイド、Anthropicのコースを解説",
+   "summary": "AnthropicのIntroduction to Model Context Protocol講座を解説します。全10レッスン、Pythonで作る最初のサーバーのコード、Inspectorでの確認方法、クイズと修了バッジ、そして提供終了の告知と後継講座の違いまでをまとめました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/50334/model-context-protocol-a-guide-to-anthropic-s-mcp-ja"
+  },
+  {
+   "title": "Claude API講座ガイド、Anthropicの開発者向けコースを解説",
+   "summary": "Building with the Claude APIを詳しく解説します。全67レッスンと8つのクイズの構成、演習にかかるAPI費用、動画の収録後に変わったパラメーターやライブラリの注意点、修了バッジの条件、そして告知された提供終了と後継の4講座までをまとめました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/50335/claude-api-a-guide-to-anthropic-s-developer-course-ja"
   }
  ]
 }
