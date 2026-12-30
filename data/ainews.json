@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T05:05:15+09:00",
+ "updated_at": "2026-12-31T06:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "アンソロピックが侵入未遂を阻止、グーグルはGemini 4モデルのコード盗難を確認",
-   "summary": "事情に詳しい関係者によると、 アンソロピック は、 グーグル が最新の人工知能（AI）モデル2つのコード盗難を開示したのと同じ時期に、自社システムへの侵入未遂を検知し阻止した。同社は何かが持ち出された形跡は見つかっていないとしている。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/13aececf-10f3-4c05-8680-4381886f1372"
-  },
-  {
-   "title": "エンジニアがAnthropicのAIでGrokを訓練かとの報道受け、SpaceX株が3%下落",
-   "summary": "ニューヨーク・タイムズが、SpaceXのエンジニアがAnthropicのAIモデルを使ってチャットボット「Grok」を訓練していたと報じたことを受け、SpaceX株は3%超下落し…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/5e712f1c-7612-408b-95de-785beccc2fde"
-  },
-  {
-   "title": "OpenAIのAI Foundationsガイド、講座の中身とバッジの取り方",
-   "summary": "OpenAIの講座AI Foundationsは約70分。20問の評価で80%以上を取るとデジタルバッジがもらえます。日本語で学ぶ際の注意点、2つのモジュールの内容、ChatGPTアカウントでの登録方法、バッジが届かないときの対処、認定資格との違いをまとめました。",
+   "title": "AI Prompting for Everyone受講ガイド、Andrew Ng氏のYouTube講座",
+   "summary": "Andrew Ng氏の講座AI Prompting for Everyoneを解説します。YouTubeで見られる範囲と有料のProが必要な範囲、日本語字幕の使い方、全21レッスンの開始時間、情報源の指定や採点表などの技法を日本語の依頼文の例とともに紹介します。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50446/ai-foundations-by-openai-a-guide-to-the-course-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50567/ai-prompting-for-everyone-a-guide-to-andrew-ng-ja"
   },
   {
-   "title": "Open UniversityのAI fluencyガイド、講座と日本語版の学び方",
-   "summary": "Open UniversityのAI fluencyは、Microsoftが執筆した約5時間の無料講座です。Microsoft Learnの日本語版の使い方、7つのセッションの内容、参加証明とバッジの違い、古くなったCopilotの説明、AnthropicのAI Fluency…",
+   "title": "CiscoのAI入門講座「Introduction to Modern AI」受講ガイド",
+   "summary": "Cisco Networking Academyの6時間のAI入門講座を解説します。日本語版がない点、全2モジュールの内容、演習で使うツールの年齢制限、試験に合格して得るデジタルバッジの取得方法と、次に学べる無料の実践講座まで、登録前に知りたい情報をまとめました。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50449/ai-fluency-from-the-open-university-a-guide-to-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50564/cisco-s-introduction-to-modern-ai-a-guide-to-ja"
+  },
+  {
+   "title": "海外クリエイター、生成AIで103分もの『鬼滅の刃』非公式アニメを制作 “ファンメイドを謳うもソニーの著作権申し立てで削除",
+   "summary": "生成AIを用いて制作された漫画『鬼滅の刃』の非公式アニメが、著作権侵害の申し立てを受けてYouTubeから削除された。【画像】YouTubeの動画ページには削除の記載がこの動画は、海外のクリエイター",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/78f4bb94ad2ee2f6beeba1907d2eed8653d2d1ec"
+  },
+  {
+   "title": "Anthropic、スパイウェア批判を受け非開示のClaude追跡ツールを無効化",
+   "summary": "Anthropic PBCは、ユーザーの端末に関するデータを収集していた非開示のツールをClaudeデスクトップアプリ内で無効化した。このツールの発覚を受け、スパイウェアとの指摘を含む批判が相次いでいた。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/3de89784-9651-4954-98b3-307dc354fa0f"
   }
  ]
 }
