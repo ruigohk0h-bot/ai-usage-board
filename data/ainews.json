@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T02:05:14+09:00",
+ "updated_at": "2026-12-31T03:05:15+09:00",
  "stale": false,
  "items": [
   {
-   "title": "米国株、寄り付きはAI関連株が一斉高 サイバーセキュリティー株が主導、CrowdStrikeは3.67%上昇",
-   "summary": "米国株式市場は12月30日の寄り付きで主要3指数がまちまちとなり、ダウ工業株30種平均は0.03%下落、S&P 500種指数は0.07%上昇、ナスダック総合指数は0.18%上昇し…",
+   "title": "エンジニアがAnthropicのAIでGrokを訓練かとの報道受け、SpaceX株が3%下落",
+   "summary": "ニューヨーク・タイムズが、SpaceXのエンジニアがAnthropicのAIモデルを使ってチャットボット「Grok」を訓練していたと報じたことを受け、SpaceX株は3%超下落し…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/027ef1b0-9a18-4e3b-a424-93d8c1b90267"
+   "url": "https://finance.biggo.jp/news/5e712f1c-7612-408b-95de-785beccc2fde"
   },
   {
-   "title": "Claude Platform 101の日本語ガイド、Claude API講座を解説",
-   "summary": "Claude Platform 101の全13レッスンを解説します。最初のAPIリクエストからマネージドエージェントまでの流れ、受講に必要な前提知識、APIの費用と月次クレジット、現行モデルと料金の違い、ベータ版の機能、クイズと修了バッジまでをまとめました。",
+   "title": "OpenAIのAI Foundationsガイド、講座の中身とバッジの取り方",
+   "summary": "OpenAIの講座AI Foundationsは約70分。20問の評価で80%以上を取るとデジタルバッジがもらえます。日本語で学ぶ際の注意点、2つのモジュールの内容、ChatGPTアカウントでの登録方法、バッジが届かないときの対処、認定資格との違いをまとめました。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50337/claude-platform-101-a-guide-to-the-course-on-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50446/ai-foundations-by-openai-a-guide-to-the-course-ja"
   },
   {
-   "title": "Model Context Protocol講座の日本語ガイド、Anthropicのコースを解説",
-   "summary": "AnthropicのIntroduction to Model Context Protocol講座を解説します。全10レッスン、Pythonで作る最初のサーバーのコード、Inspectorでの確認方法、クイズと修了バッジ、そして提供終了の告知と後継講座の違いまでをまとめました。",
+   "title": "Open UniversityのAI fluencyガイド、講座と日本語版の学び方",
+   "summary": "Open UniversityのAI fluencyは、Microsoftが執筆した約5時間の無料講座です。Microsoft Learnの日本語版の使い方、7つのセッションの内容、参加証明とバッジの違い、古くなったCopilotの説明、AnthropicのAI Fluency…",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50334/model-context-protocol-a-guide-to-anthropic-s-mcp-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50449/ai-fluency-from-the-open-university-a-guide-to-ja"
   },
   {
-   "title": "Claude API講座ガイド、Anthropicの開発者向けコースを解説",
-   "summary": "Building with the Claude APIを詳しく解説します。全67レッスンと8つのクイズの構成、演習にかかるAPI費用、動画の収録後に変わったパラメーターやライブラリの注意点、修了バッジの条件、そして告知された提供終了と後継の4講座までをまとめました。",
+   "title": "Gemini at Work 101ガイド、講座の中身と日本語対応の状況",
+   "summary": "Google Skillsの講座Gemini at Work 101は45分で、言語は英語のみです。5つのモジュールの内容、YouTubeで自動翻訳字幕を使う方法、Workspaceの各機能の日本語対応状況、必要なプラン、修了バッジの扱い、仕事のデータを扱う際の注意点をまとめて…",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50335/claude-api-a-guide-to-anthropic-s-developer-course-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/50447/gemini-at-work-101-a-guide-to-google-s-ja"
   }
  ]
 }
