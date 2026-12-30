@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T12:05:10+09:00",
+ "updated_at": "2026-12-30T13:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "人工知能ロボット市場は、2025年に147億米ドルと推定され、2036年までに2,527億3,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "summary": "人工知能ロボット市場は、2025年に147億米ドルと推定され、2036年までに2,527億3,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は29.51％となる見込みです。",
-   "source": "Newscast.jp",
-   "url": "https://newscast.jp/smart/news/9905704"
-  },
-  {
-   "title": "OpenAIとAnthropicの元研究者7名が宣誓供述書でAI安全審査の形骸化を証言 — CEOが安全対策を「安全ピンとガムテープ」と認識",
-   "summary": "12月29日、Analytics India Magazineが「Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b3434e9511c2372e1732bb2"
-  },
-  {
-   "title": "オープンソースツールを無断利用され、原作者は逆にブロックされる：Anthropicが生命科学界から集団的ボイコットを受ける",
-   "summary": "韓国・ソウル大学生命科学科のマーティン・シュタイネッガー（Martin Steinegger）教授は12月27日、書面インタビューを通じて、自身の研究室は Anthropic のClaudeを全面的に使用停止し、自前のサーバー上でオープンウェイトモデルを運用する方針を明らかにし…",
+   "title": "オラクル、OpenAI向け「ハラペーニョ」AIチップ購入に160億ドルの融資を手配",
+   "summary": "The Informationの報道によると、オラクルはブロードコムがOpenAI向けに設計しているカスタムAIチップ「ハラペーニョ」を購入するため、約160億ドル（約2.6兆円…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/9005923c-5527-4cf5-bcf3-3e5d2c5f2cc9"
+   "url": "https://finance.biggo.jp/news/6960175a-93fc-4eba-9095-ca50604a28c1"
   },
   {
-   "title": "ゴールドマン・サックス：AIセキュリティ支出は年率50%増、サイバーセキュリティは企業の「不可避の勘定科目」に",
-   "summary": "ゴールドマン・サックスのセールス・トレーディング部門は最新の見通しで、世界のサイバーセキュリティ支出が「先送り可能なITアップグレード」から「延期が難しい不可避の投資」へと性質を変えつつあると判断した。",
+   "title": "オラクル、157億ドル（約2.6兆円）のサプライヤーファイナンスを手配 OpenAI向けカスタムチップを調達",
+   "summary": "オラクル （ORCL）は最大157億ドル（約2.6兆円）のサプライヤーファイナンス枠を手配し、 ブロードコム （AVGO）がOpenAI向けにカスタム設計したデータセンター向けチップの調達に充てる。米メディア「The Information」が関係者の話として伝えた。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/de423c68-a24c-4bd0-8030-58f7a4dcbb03"
+   "url": "https://finance.biggo.jp/news/db53422d-30e1-4ab4-9cb7-6e3b352c9cc0"
+  },
+  {
+   "title": "グーグルのAIモデル「Gemini 4」コード流出―従業員認証情報の脆弱性突かれる",
+   "summary": "グーグルは29日、クリスマス休暇中のサイバー攻撃でAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが盗まれたと公表した。顧客データへのアクセスを示す証拠はないという。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261230/885031.html"
+  },
+  {
+   "title": "Geminiのコード流出、利用者の情報は大丈夫？Googleの発表を整理（Masumi｜ライター） - エキスパート",
+   "summary": "GoogleのAI「Gemini」のコードがコピーされ、盗まれた。ただ、Googleの発表によると、利用者のデータに不正アクセスされた兆しは見つかっていない。利用者に急ぎの対応を求める案内も出ていない",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/expert/articles/35769f459ca519bba738f56db98b83404e0c13aa"
   }
  ]
 }
