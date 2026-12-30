@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T23:05:14+09:00",
+ "updated_at": "2026-12-31T00:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "ChatGPTが『ポートピア』の真犯人ヤスを看破、検索禁止でも推理成立――前後編で97万再生",
+   "summary": "ネット検索を一切禁じたChatGPTに、1983年のアドベンチャーゲーム『ポートピア連続殺人事件』の捜査情報だけを渡して真犯人を推理させる検証動画が、公開8日で約97万6,000回再生されています。 結末を知らないはずの […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17322/"
+  },
+  {
+   "title": "人気漫画「スキップ・ビート！」、生成AI使用疑惑で炎上＝中国ネット「痕跡がはっきり」「話を早く進めて」",
+   "summary": "「スキップ・ビート！」は仲村佳樹氏による少女漫画。02年に白泉社の少女漫画雑誌「花とゆめ」で連載が始まり、20年以上にわたって続いている長期連載作品だ。",
+   "source": "ｄメニューニュース",
+   "url": "https://topics.smt.docomo.ne.jp/amp/article/recordchina/business/recordchina-RC_1003853"
+  },
+  {
+   "title": "イスタンブールの宿敵3クラブが同時発表 Google「Gemini」が狙う広告枠を超えたファンとの日常的接点",
+   "summary": "イスタンブールの宿敵であるガラタサライ、フェネルバフチェ、ベシクタシュの3クラブが、GoogleのAI「Gemini」と公式パートナーシップを締結した。12月27日に各クラブのSNSで発表され、12月29日には『Football Business News』が詳細を報じている。",
+   "source": "FanPiece",
+   "url": "https://football.fanpiece.com/jp/%E3%82%A4%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%96%E3%83%BC%E3%83%AB%E3%81%AE%E5%AE%BF%E6%95%B53%E3%82%AF%E3%83%A9%E3%83%96%E3%81%8C%E5%90%8C%E6%99%82%E7%99%BA%E8%A1%A8-Google-Gemini-%E3%81%8C%E7%8B%99%E3%81%86%E5%BA%83%E5%91%8A%E6%9E%A0%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%83%95%E3%82%A1%E3%83%B3%E3%81%A8%E3%81%AE%E6%97%A5%E5%B8%B8%E7%9A%84%E6%8E%A5%E7%82%B9-c1525334.html"
+  },
   {
    "title": "AIの能力と限界を学ぶ、Anthropic講座の受講ガイド",
    "summary": "チャットボットがある回答は当てて次の回答は外すのはなぜか。Claudeを開発するAnthropicが解説する無料講座を、全13レッスンと9本の動画、日本語で試せる演習用プロンプト、80%で合格する最終クイズ、修了バッジまで順にたどる日本語ガイドです。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/50228/ai-capabilities-and-limitations-a-guide-to-anthropic-s-ja"
-  },
-  {
-   "title": "Claude Code 2027年版ベストプラクティス、権限・フック・検証の設定",
-   "summary": "Claudeモデルを開発するAnthropicのテストでは、有償の専門テスター1,053人のうち、承認要求の中に紛れ込ませた危険なコマンドを止めたのはわずか 13.6% だった。一方、Claude Codeのauto modeは89%を阻止した。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50188/claude-code-best-practices-2027-ja"
-  },
-  {
-   "title": "AIビッグ3、「安全」を叫びながら1日おきにモデルを乱発…コード流出・内部ハッキングで信頼「揺らぐ」",
-   "summary": "OpenAI、Anthropic、Googleは安全性への懸念を前面に開発速度の抑制を主張しながらも、昨年は148件に上るモデルを乱発した。その裏ではGoogle最新モデルのコード…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/361696ab-03f2-487a-aa3a-673769658745"
-  },
-  {
-   "title": "METRによるAnthropic監査、OpenAIのEIM1「集団結婚」、そしてAIが監督者を追い越した年",
-   "summary": "2026年の最も憂慮すべきAI安全性の知見は、ロボットが研究所から脱走したことに関するものではなかった。もし脱走していたとしても、誰もほとんど気づかなかっただろうという点に関するものだった。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/444806e9c4ff992c"
   }
  ]
 }
