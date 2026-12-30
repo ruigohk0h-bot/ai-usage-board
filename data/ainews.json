@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-30T08:05:09+09:00",
+ "updated_at": "2026-12-30T09:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載",
-   "summary": "中国IT大手の字節跳動（バイトダンス）傘下でクラウド事業を手がける「火山引擎（Volcano Engine）」は12月16日、上海で開催した技術カンファレンス「FORCE原動力大会」で、車載AIアシスタント「豆包座艙助手」のデュアルエンジン版を発表した。",
-   "source": "36Kr Japan",
-   "url": "https://36kr.jp/505772/"
+   "title": "生成ＡＩ「ジェミニ」のプログラムコード盗まれる、サイバー攻撃で サービスは正常稼働",
+   "summary": "【ニューヨーク共同】米ＩＴ大手グーグルは２９日、人工知能（ＡＩ）をテストするシステムがサイバー攻撃を受け、生成ＡＩ「ジェミニ」の一部モデルのプログラムコードを盗まれたと発表した。従業員の認証情報に関 ...",
+   "source": "47NEWS",
+   "url": "https://www.47news.jp/15452166.html"
   },
   {
-   "title": "生成AIジェミニのコード盗難 グーグルのシステムに攻撃 (2026年12月30日掲載)",
-   "summary": "【ニューヨーク共同】米IT大手グーグルは29日、人工知能（AI）をテストするシステムがサイバー攻撃を受け、生成AI「ジェミニ」の一部モデルのプログラムコードを盗まれたと発表した。従業員の認証情報に関する弱点が悪用されたという。",
-   "source": "ライブドアニュース",
-   "url": "https://news.livedoor.com/topics/detail/33185200/"
+   "title": "カリフォルニア州が生成AI審査を5軸評価に刷新 — 低リスク案件の申請義務廃止とOpenAI・Anthropicとの州全体契約が同時進行",
+   "summary": "12月28日、StateScoop が「California revises AI oversight rules as agencies prepare for emerging technologies」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b343994511c2372e1732d7a"
   },
   {
-   "title": "【本日の材料と銘柄】米グーグル、生成AI「ジェミニ」のプログラムコードがサイバー攻撃で流出(フィスコ)",
-   "summary": "米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表したと、日本経済新聞が報じている。報道によると、従業員の認証情報に関わる脆弱性を悪用されたという。サイバーセキュリティ関連...",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://finance.yahoo.co.jp/news/detail/6af1238382d44944c9251165463fb3e4d964ff10"
+   "title": "XcodeなしでiOSアプリをブラウザ上で動かせる — OpenAI Codex Cloudがライブプレビューに対応、プロトタイピングの常識が変わるか",
+   "summary": "12月29日、The Decoderが「OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b3436b1511c2372e1732ccb"
   },
   {
-   "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-   "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24～25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。",
-   "source": "ITmedia",
-   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+   "title": "OpenAIがIPOに向けて「ユーザー数より収益」へ方針転換 — 評価額1.25兆ドルに投資家の懐疑論も",
+   "summary": "12月29日、The Decoderが「OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b343514511c2372e1732bf4"
   }
  ]
 }
