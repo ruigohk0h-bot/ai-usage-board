@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T19:05:13+09:00",
- "stale": true,
+ "updated_at": "2026-12-31T21:05:14+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "サブスクにしては高すぎる。でも月110ドルのClaudeは今年のベストバイだと言い張りたい",
-   "summary": "でも、今年「買ってよかったもの」をひとつ選ぶなら、これになりました。AIサービス「Claude」の Maxプラン （定価は月100ドルで、日本だと消費税が10%つきます） 。ほかのギズモード編集部員は、きっと手に取れるモノをいろいろ挙げてくれるはず。",
+   "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
+   "summary": "2026年、僕がいちばんお金を払ってよかったと思っているものは、 ChatGPT です。今年もAI界隈は目まぐるしく変化していましたが、個人的には昨年以上に大きな変化を感じた1年でした。というのも、僕自身のAIの使い方がかなり変わったんですよね。",
    "source": "Gizmodo",
-   "url": "https://www.gizmodo.jp/article/claude-max-best-buy-2026/"
+   "url": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/"
   },
   {
-   "title": "チップ輸出法案、トランプ大統領の署名なしで成立 グーグルはGeminiコード窃取を開示",
-   "summary": "ドナルド・トランプ大統領は署名を行わずに輸出管理近代化法を金曜日に発効させる。この措置により、 エヌビディア （NVDA）は最先端のBlackwellプロセッサーを中華人民共和国に販売することが禁止され、新たなチップ追跡要件が課される。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/b13ea90b-eec1-4bdc-83e8-b9bcaf6bfea1"
-  },
-  {
-   "title": "ソフトバンクグループ、646億ドルをOpenAIに投じる―孫正義氏は社債発行で資金調達に転換、年間利息は最大60億ドルに",
-   "summary": "ソフトバンクグループ （SoftBank Group）はOpenAIへの出資約束を履行するため、今年9月、銀行のつなぎ融資に代えて外貨建てハイイールド債を発行し、返済期限を最長7年半まで延長した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/63d154d2-cb00-41f3-b122-d6c58e6daa81"
-  },
-  {
-   "title": "BasecampとHEYでデータ漏えい、約7万6000件のアカウント情報が流出",
-   "summary": "2026年12月30日、何者かが37signalsの内部キーを使い、Basecamp、HEY、Fizzy、そして同社の旧製品を合わせた約 7万6000件のアカウント の情報を読み取りました。このキーは誤って公開コードに含まれ、1年以上にわたって誰でも見られる状態になっていました。",
+   "title": "SteamのAI使用ゲーム比率が過去最高、12月の新作は10本中6本",
+   "summary": "Steamでは、2026年12月に発売された 新作ゲーム10本のうち6本 が、生成AIで作った素材を含むと申告している。1日から30日までの4,704本のうち2,784本で、割合は59.2%。期間の最後の3日間に限ると67.1%に上がる。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50774/basecamp-hey-data-rouei-76000"
+   "url": "https://pasqualepillitteri.it/ja/news/50974/steam-ai-game-kako-saiko-12gatsu"
+  },
+  {
+   "title": "Anthropicの禁止後、SPVがSECに4億5100万ドルを申告",
+   "summary": "AnthropicはSPVを認めないとしています。2月11日以降、同社名を冠する19の投資ビークルがSECに4億5100万ドルを申告しました。届出書で分かることと分からないことを整理します。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/50950/anthropic-spv-4-5-oku-doru-sec-form-d"
+  },
+  {
+   "title": "アリババがQwen-Audio-4を発表、日本語の文字起こしと音声合成に対応",
+   "summary": "Qwenは12月30日、Qwen-Audio-4を発表した。リアルタイムで会話するモデル、153言語の発話を文字に起こすモデル、138言語でテキストを読み上げるモデルの3本立てである。日本語は文字起こしと音声合成の公式リストに載っている。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/50936/qwen-audio-4-nihongo-onsei-ai"
   }
  ]
 }
