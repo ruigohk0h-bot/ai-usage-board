@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T13:05:11+09:00",
+ "updated_at": "2026-12-31T14:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "スペースX、Claudeで「Grok」を訓練か―NYT報道にマスク氏「半分真実で全くのうそ」と反論",
-   "summary": "スペースXの技術者が1年以上、アンソロピックのClaudeを使ってGrokを訓練していたとNYTが報じた。マスク氏は報道を「半分真実で全くのうそ」と批判し、アンソロピックとの対立は解決済みだと主張した。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261231/885136.html"
+   "title": "Claude Codeの地味なストレスを消す4つのコマンド — ミスの巻き戻し、重さの原因把握、セッション管理まで最初から備わっていた",
+   "summary": "12月31日、Yadullah Abidiが「These 4 commands make Claude Code much less frustrating to use, and I wish I had learned them sooner」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b3587ee511c2372e173af08"
   },
   {
-   "title": "職場環境における人工知能市場は、2025年に99億2,000万米ドルと推定され、2036年までに1,155億9,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "summary": "職場環境における人工知能市場は、2025年に99億2,000万米ドルと推定され、2036年までに1,155億9,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は25.01％となる見込みです。",
-   "source": "Newscast.jp",
-   "url": "https://newscast.jp/smart/news/3805544"
+   "title": "韓国の個人投資家、12月にAnthropicへ9,500億ウォン投入…SOXLの純買いは4位に後退",
+   "summary": "韓国の個人投資家が12月の米国株で最も多く純買いしたのはAnthropicだった。12月1～30日の純買い額は7億1,612万ドル（約1,200億円）で、NvidiaとPalo Alto…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/c3662fe0-99b2-48fa-96d8-bb770b93235a"
   },
   {
-   "title": "スペースX、Claudeをひそかに使いGrokを学習か｜米紙報道",
-   "summary": "スペースXの社員がアンソロピックのAI「Claude」をひそかに使い、自社のAI「Grok」を学習させていた疑いが浮上しました。米ニューヨーク・タイムズが30日に現職と元社員の話をもとに明らかにしました。",
-   "source": "crypto-times.jp",
-   "url": "https://crypto-times.jp/news-spacex-claude-grok-1231/"
+   "title": "Anthropic、ユーザーの反発を受け追跡コードを無効化",
+   "summary": "Anthropicは、Claude Desktopに組み込まれていた未公表の追跡コードを無効化した。コードの発見を受け、ユーザーから反発が広がり、スパイウェアだとする批判も出ていた。",
+   "source": "remio",
+   "url": "https://www.remio.ai/ja/articles/anthropic-tracking-code-pulled-after-backlash"
   },
   {
-   "title": "Anthropicのセキュリティ対策強化、モデル開発を遅らせる可能性",
-   "summary": "Anthropicは新年の最優先課題をセキュリティとし、モデル開発が遅れるとしても、2027年1月にはその取り組みを強化する計画だと、CEOのDario Amodei氏は2026年12月30日に述べた。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/anthropics-expanded-security-push-may-slow-model-development/"
+   "title": "openai-python v3.77.0でモデル一覧のページネーションに対応",
+   "summary": "openai-python v3.77.0はモデル一覧のページネーション、エージェントセッションの入力、組織管理機能を拡充。Python開発チームが更新前に確認したい互換性上の注意点を解説",
+   "source": "remio",
+   "url": "https://www.remio.ai/ja/articles/openai-python-v3-77-0-adds-model-pagination"
   }
  ]
 }
