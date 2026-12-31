@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-31T10:05:11+09:00",
+ "updated_at": "2026-12-31T11:05:13+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "Google、Gemini 4コード流出 テスト環境侵入でSEC報告",
+   "summary": "米Googleは現地時間2026年12月29日、人工知能（AI）モデル「Gemini」をホストしていた独立したクラウドのテスト環境に不正侵入があり、広く提供されている「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のバージョンのコードのコピーが持ち出さ…",
+   "source": "東京報道新聞",
+   "url": "https://tokyonewsmedia.com/archives/32434"
+  },
+  {
+   "title": "OpenAIハードウェア担当副社長が示唆、自社ウエハー工場建設も排除せず AIがエンジニアリングの「孤島」を打破",
+   "summary": "OpenAIのハードウェア部門担当副社長リチャード・ホー氏はこのほど、米メディア《Semafor》のインタビューで、人工知能（AI）がチップ設計やデータセンター計画においてますます重要な役割を担うにつれ、OpenAIが将来的に自社ウエハー工場を建設する可能性を排除しないと述べた。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/124d73df-a3be-4d0e-8b88-e28e2e5a178b"
+  },
   {
    "title": "真鍋大度が明かす、生成AIへの“相反する感情” 進化するアウトプットと人間回帰という予想の間で思うこと（リアルサウンド）",
    "summary": "昨今、生成AIが生み出すアウトプットはどんどん「整ったもの」になりつつある。動画生成AIの初期に登場したウィル・スミスがパスタをほおばる映像は、ひどくカオスなものだった。しかし、現在ではまるで映画の",
@@ -13,18 +25,6 @@
    "summary": "SpaceXのエンジニアが、Anthropicの「Claude」が出した回答を、xAIの「Grok」の学習に1年以上使っていました。 The New York Timesが2026年12月30日、現職・元職のSpaceX […]",
    "source": "shiritomo",
    "url": "https://hashout.jp/ai/17329/"
-  },
-  {
-   "title": "米AI企業にサイバー攻撃相次ぐ アンソロピックは侵入遮断",
-   "summary": "グーグルがハッキングにより最新の人工知能（AI）モデルのコードの一部を盗まれるなか、競合のAnthropicも同様のサイバー攻撃を受けていたことが分かった。ただ、攻撃を遮断し、現時点までに情報が流出した形跡はないと伝えられた。",
-   "source": "Chosunbiz",
-   "url": "https://biz.chosun.com/jp/jp-it/2026/12/31/G4XVQNEYIRFZDDCSNVRQJVO2YQ/"
-  },
-  {
-   "title": "スペースX、アンソロピックのClaudeで自社AIのGrokを「密かに訓練」か",
-   "summary": "ニューヨーク・タイムズの報道によると、Anthropic（アンソロピック）は2026年11月、スペースXとTeslaのエンジニアによるClaudeへのアクセスを遮断した。",
-   "source": "Forbes JAPAN",
-   "url": "https://forbesjapan.com/articles/detail/110258"
   }
  ]
 }
