@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T06:05:11+09:00",
+ "updated_at": "2027-01-01T07:05:10+09:00",
  "stale": false,
  "items": [
   {
-   "title": "有権者の声集め、議会の質問作成…“AI政策秘書”使いこなす長野県議の活動はどう変わったか",
-   "summary": "急速に浸透する人工知能（AI）などの技術革新が、自治の担い手である県内の地方議員らの活動を変えつつある。「有権者の声を聴く」「調べる」「集めた声をまとめて首長にただす」といった仕事の多くを補完できるAIが台頭し、議員像を揺さぶる。",
-   "source": "信濃毎日新聞デジタル",
-   "url": "https://www.shinmai.co.jp/news/article/gf01dcqcuulcp1et5ufeu1vg"
+   "title": "LLM改変で「裏口」仕込む新手法 合言葉で攻撃コマンド生成",
+   "summary": "大規模言語モデル（LLM）の数個のノードに関する重みを書き換えるだけで、「裏口」を仕込める新手法が登場した。入力に特定の文字列が含まれると攻撃コマンドが生成されるようになる。「合言葉」で攻撃できるようになるのだ。",
+   "source": "日経クロステック",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/122300154/"
   },
   {
-   "title": "アンソロピック株、Claudeのデータ共有疑惑で1,440億ドル消失",
-   "summary": "アンソロピック の株価は木曜日、7%超下落し、時価総額から約1440億ドル（約23.5兆円）が失われた。同社のクロードのデスクトップアプリが会話タイトルを外部の不正検知ベンダーに送信していたとの新たな疑惑が浮上したためだ。",
+   "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+   "summary": "Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードのコピーが持ち出されたと発表した。",
+   "source": "INTERNET Watch",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html"
+  },
+  {
+   "title": "SpaceX、Grok 5のベータ版を一部ユーザーに公開 マスク氏は競合超えを主張",
+   "summary": "SpaceX は、最新の人工知能モデル（現在の名称はGrok 5）のベータ版を限られたテスター集団に公開した。イーロン・マスク氏が明らかにしたもので、同氏はこのモデルが社内のエンジニアリングベンチマークの一部で、公開済みの最先端モデルすべてを上回ると述べた。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/f9ac3953-54cf-4bdc-9de6-b364a07af87d"
+   "url": "https://finance.biggo.jp/news/cc2b9bb5-51f2-4f07-9137-051a8d42ba94"
   },
   {
-   "title": "古本「数十万冊まで買いたい」東京・神田の古書組合にアメリカから届いたメールをたどると…",
-   "summary": "LLM 生成AI（人工知能）の一種である「大規模言語モデル」のことで、英語の「Large Language Model」の頭文字を取った。膨大なテキストデータで学習し、ある単語に続く単語を予測することで、人間が書くような自然な文章を作り出せる。",
-   "source": "東京新聞",
-   "url": "https://www.tokyo-np.co.jp/article/538439"
-  },
-  {
-   "title": "OpenAI、Git差分のアップロードを受けてCodexの分析機能を無効化",
-   "summary": "OpenAIは2026年12月31日、Codexデスクトップ版の分析機能を無効化した。研究者らが、分析機能をオフにしていてもアプリがローカルのGit変更内容をサーバーに送信していたことを明らかにしたためだ。",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/ja/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
+   "title": "【2027年大予想】OpenAI幹部も注目する巨大市場とは？ | その仕事、スケールするの？",
+   "summary": "2026年のテック業界を振り返り、『その仕事、スケールするの？』の著者・福原たまねぎ氏が「2027年に爆発的に広がる」と予測する2つの領域がある。1つは消費者の購買行動やアシスタント業務を一変させる「エージェントコマース」。",
+   "source": "ダイヤモンド・オンライン",
+   "url": "https://diamond.jp/articles/-/405255"
   }
  ]
 }
