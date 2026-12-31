@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T16:05:11+09:00",
- "stale": true,
+ "updated_at": "2026-12-31T18:05:11+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "生成AIで揺れた2026年のアニメ業界 最も恐るべき脅威は…（河村鳴紘） - エキスパート",
-   "summary": "2026年のアニメ業界を振り返ると、生成AIが単なる懸念にとどまらず、想定以上の「現実の脅威」になった一年でした。これまでも議論は続いてきましたが、技術の飛躍的な向上によって、著作権侵害はもちろん、",
+   "title": "Claudeが知らぬ間にPCの情報を収集 ウイルス対策ソフトやVPNの利用状況まで（アスキー）",
+   "summary": "米Anthropicが、生成AI「Claude」のデスクトップアプリに、ユーザーの端末情報を収集する非公表の機能を組み込んでいたことが明らかになった。批判を受け、同社はこの機能を削除したが、ユーザー",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/38d9c31161cf3013c2826456a2ed46383e928e93"
+   "url": "https://news.yahoo.co.jp/articles/fb9c4876fc121b2b0d6da265151db19f2700b3aa"
   },
   {
-   "title": "グーグル、Gemini 4の2モデルでコード流出―AIの安全性を左右する「重み」の流出有無は不明",
-   "summary": "グーグルは2026年12月29日、クラウドの試験環境がサイバー攻撃を受け、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。同社は攻撃者のアクセスを遮断し、法執行機関と協力して調査を進めている。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261231/885146.html"
-  },
-  {
-   "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査",
-   "summary": "NTTドコモ モバイル社会研究所の調査によると、私用で生成AIの有料版を使う人は前年比2ポイント増の7.7％だった。低価格プランが登場するなか、有料版のメリットをどう伝えるかが普及のカギになりそうだ。",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/465/4465255/"
-  },
-  {
-   "title": "Googleに続きAnthropicもハッキング試行…AI技術窃取への懸念でサイバーセキュリティ株が急騰",
-   "summary": "Googleの最新AIモデルのコード窃取に続き、Anthropicも同様のシステム侵入を阻止したことが明らかになり、AI技術流出への懸念が高まっている。Anthropicはソース…",
+   "title": "スマートフォン市場縮小の中、Samsung ElectronicsとAppleはAIサービス収益化で勝負",
+   "summary": "生成AI対応スマートフォンの比率は2027年に52%まで上昇するものの、全体の出荷台数は2026年に10億8,000万台へと13.9%減少し、2027年も6%減となる見通しだ。Samsu…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/ea45dc79-afa5-4c3f-8aa3-1ac73519e967"
+   "url": "https://finance.biggo.jp/news/b8c1618e-ee28-4492-8442-17a2b3a89c89"
+  },
+  {
+   "title": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？（アスキー）",
+   "summary": "小説の新人賞への応募が増えている。河出書房新社が主催する2026年の「第63回文藝賞」には、過去最多となる2607作品の応募があった。前年の応募総数は1959作品だったから、わずか1年で約33％も増",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/f0e7f7d8913622eff9116c49ea025fb4158a0e05"
+  },
+  {
+   "title": "韓国HyperAccel、最大256GBのLPDDR5Xを搭載するAIアクセラレータ「Bertha 500」",
+   "summary": "HyperAccel Inc.（本社：韓国・ソウル）は2026年12月28日（現地時間）、大規模言語モデル（LLM）の推論に特化したAIアクセラレータ 「Bertha 500」 をCES 2027で公開すると発表した。2027年第3四半期の本格量産開始を目指す。",
+   "source": "エルミタージュ秋葉原",
+   "url": "https://www.gdm.or.jp/pressrelease/2026/1231/667641"
   }
  ]
 }
