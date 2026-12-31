@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T03:05:13+09:00",
+ "updated_at": "2027-01-01T04:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Oracle、Broadcomから20.9兆ウォン借入…OpenAI向けカスタムチップを購入へ",
-   "summary": "OracleがBroadcomから最大157億ドル（約20.9兆ウォン、約2.6兆円）を年5.5%の固定金利で借り入れ、OpenAIが自社設計した推論用AIチップ「Jalapeño」を購入する。…",
+   "title": "アンソロピック株が6.9%下落、アモデイCEO「速度より安全を優先」発言で",
+   "summary": "アンソロピック（Anthropic PBC）の株価は6.90%下落し142.79ドル（約2.3万円）となった。ダリオ・アモデイCEOが、モデル開発の速度よりもセキュリティを優先する…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/f0dcdb1e-7450-4e25-bb3b-b10eabd481e9"
+   "url": "https://finance.biggo.jp/news/27ea217f-113a-44d9-ad1d-e73435f1979f"
   },
   {
-   "title": "AI不安でAdobeの時価総額が780億ドル減少、売上高は過去最高",
-   "summary": "クリエイティブソフト、写真素材、フリーランスの仕事仲介、オンライン学習を手がける7社の時価総額は、2022年末に合計1690億ドルだったが、現在は870億ドルにとどまる。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51348/adobe-ai-jika-sougaku-780-oku-doru-genshou"
+   "title": "イーロン・マスク氏、AI企業の「ラボ」呼称に猛反発「研究員と自称するな、実態は営利企業だ」",
+   "summary": "SpaceX （SPCX-US）の最高経営責任者（CEO）イーロン・マスク氏が、人工知能（AI）業界の用語に再び矛先を向けた。同氏は水曜日、Xプラットフォームに投稿し、世間で当然のように使われている「AIラボ」という表現は実態に全く合致せず、こうした人々が研究員と自称するのは「…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/07a34879-3d32-4dfa-9aa1-ff0129f69be5"
   },
   {
-   "title": "GitHub Actionsの脆弱性を緊急修正、ワークフローで確認すべき点",
-   "summary": "GitHubはActionsのセキュリティ上の欠陥を緊急で修正した。同社の最高技術責任者によると、攻撃者が 一部のワークフローを侵害できる おそれがあった。修正の展開中、サービスは処理能力を落とした状態で稼働した。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51300/github-actions-security-flaw-workflow-check"
+   "title": "アンソロピックのIPO急騰、2027年に試練―予算成長とバリュエーションの衝突",
+   "summary": "アンソロピックは2026年を1株約160ドルで終え、11月中旬のIPO価格83ドルから急騰した。第3四半期の売上高が前年同期比1,100%超増の170億ドル（約2.8兆円）となっ…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/40dfa2e5-bee1-47a4-81af-d3b46f26a79c"
   },
   {
-   "title": "llama.cpp 1.3.0が公開、VRAM 12-24 GBの環境で何が変わるのか",
-   "summary": "llama.cpp 1.3.0が公開されました。MoEキャッシュにRAM階層と起動時の自動充填、パラメータ自動選択が加わり、llama serveはサービス化されます。",
+   "title": "FrostWire、AIエージェント向けBitTorrentクライアント「fw」を公開",
+   "summary": "FrostWireは2026年12月31日、 FrostWire CLI のバージョン0.1.5を公開した。コマンドラインで動くBitTorrentクライアントで、AIエージェントが自分だけでファイルを検索し、ダウンロードして共有できる。プログラム名は fw 。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51290/llama-cpp-1-3-0-koukai-moe-kyasshu-vram-12-24gb"
+   "url": "https://pasqualepillitteri.it/ja/news/51358/frostwire-cli-fw-bittorrent-ai-agent"
   }
  ]
 }
