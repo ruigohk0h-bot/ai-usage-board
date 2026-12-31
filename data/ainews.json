@@ -1,7 +1,13 @@
 {
- "updated_at": "2027-01-01T04:05:11+09:00",
+ "updated_at": "2027-01-01T05:05:12+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "古本「数十万冊まで買いたい」東京・神田の古書組合にアメリカから届いたメールをたどると…",
+   "summary": "LLM 生成AI（人工知能）の一種である「大規模言語モデル」のことで、英語の「Large Language Model」の頭文字を取った。膨大なテキストデータで学習し、ある単語に続く単語を予測することで、人間が書くような自然な文章を作り出せる。",
+   "source": "東京新聞",
+   "url": "https://www.tokyo-np.co.jp/article/538439"
+  },
   {
    "title": "アンソロピック株が6.9%下落、アモデイCEO「速度より安全を優先」発言で",
    "summary": "アンソロピック（Anthropic PBC）の株価は6.90%下落し142.79ドル（約2.3万円）となった。ダリオ・アモデイCEOが、モデル開発の速度よりもセキュリティを優先する…",
@@ -19,12 +25,6 @@
    "summary": "アンソロピックは2026年を1株約160ドルで終え、11月中旬のIPO価格83ドルから急騰した。第3四半期の売上高が前年同期比1,100%超増の170億ドル（約2.8兆円）となっ…",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/40dfa2e5-bee1-47a4-81af-d3b46f26a79c"
-  },
-  {
-   "title": "FrostWire、AIエージェント向けBitTorrentクライアント「fw」を公開",
-   "summary": "FrostWireは2026年12月31日、 FrostWire CLI のバージョン0.1.5を公開した。コマンドラインで動くBitTorrentクライアントで、AIエージェントが自分だけでファイルを検索し、ダウンロードして共有できる。プログラム名は fw 。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51358/frostwire-cli-fw-bittorrent-ai-agent"
   }
  ]
 }
