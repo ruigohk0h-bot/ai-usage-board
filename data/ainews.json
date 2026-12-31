@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T18:05:11+09:00",
+ "updated_at": "2026-12-31T19:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Claudeが知らぬ間にPCの情報を収集 ウイルス対策ソフトやVPNの利用状況まで（アスキー）",
-   "summary": "米Anthropicが、生成AI「Claude」のデスクトップアプリに、ユーザーの端末情報を収集する非公表の機能を組み込んでいたことが明らかになった。批判を受け、同社はこの機能を削除したが、ユーザー",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/fb9c4876fc121b2b0d6da265151db19f2700b3aa"
+   "title": "サブスクにしては高すぎる。でも月110ドルのClaudeは今年のベストバイだと言い張りたい",
+   "summary": "でも、今年「買ってよかったもの」をひとつ選ぶなら、これになりました。AIサービス「Claude」の Maxプラン （定価は月100ドルで、日本だと消費税が10%つきます） 。ほかのギズモード編集部員は、きっと手に取れるモノをいろいろ挙げてくれるはず。",
+   "source": "Gizmodo",
+   "url": "https://www.gizmodo.jp/article/claude-max-best-buy-2026/"
   },
   {
-   "title": "スマートフォン市場縮小の中、Samsung ElectronicsとAppleはAIサービス収益化で勝負",
-   "summary": "生成AI対応スマートフォンの比率は2027年に52%まで上昇するものの、全体の出荷台数は2026年に10億8,000万台へと13.9%減少し、2027年も6%減となる見通しだ。Samsu…",
+   "title": "チップ輸出法案、トランプ大統領の署名なしで成立 グーグルはGeminiコード窃取を開示",
+   "summary": "ドナルド・トランプ大統領は署名を行わずに輸出管理近代化法を金曜日に発効させる。この措置により、 エヌビディア （NVDA）は最先端のBlackwellプロセッサーを中華人民共和国に販売することが禁止され、新たなチップ追跡要件が課される。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/b8c1618e-ee28-4492-8442-17a2b3a89c89"
+   "url": "https://finance.biggo.jp/news/b13ea90b-eec1-4bdc-83e8-b9bcaf6bfea1"
   },
   {
-   "title": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？（アスキー）",
-   "summary": "小説の新人賞への応募が増えている。河出書房新社が主催する2026年の「第63回文藝賞」には、過去最多となる2607作品の応募があった。前年の応募総数は1959作品だったから、わずか1年で約33％も増",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/f0e7f7d8913622eff9116c49ea025fb4158a0e05"
+   "title": "ソフトバンクグループ、646億ドルをOpenAIに投じる―孫正義氏は社債発行で資金調達に転換、年間利息は最大60億ドルに",
+   "summary": "ソフトバンクグループ （SoftBank Group）はOpenAIへの出資約束を履行するため、今年9月、銀行のつなぎ融資に代えて外貨建てハイイールド債を発行し、返済期限を最長7年半まで延長した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/63d154d2-cb00-41f3-b122-d6c58e6daa81"
   },
   {
-   "title": "韓国HyperAccel、最大256GBのLPDDR5Xを搭載するAIアクセラレータ「Bertha 500」",
-   "summary": "HyperAccel Inc.（本社：韓国・ソウル）は2026年12月28日（現地時間）、大規模言語モデル（LLM）の推論に特化したAIアクセラレータ 「Bertha 500」 をCES 2027で公開すると発表した。2027年第3四半期の本格量産開始を目指す。",
-   "source": "エルミタージュ秋葉原",
-   "url": "https://www.gdm.or.jp/pressrelease/2026/1231/667641"
+   "title": "BasecampとHEYでデータ漏えい、約7万6000件のアカウント情報が流出",
+   "summary": "2026年12月30日、何者かが37signalsの内部キーを使い、Basecamp、HEY、Fizzy、そして同社の旧製品を合わせた約 7万6000件のアカウント の情報を読み取りました。このキーは誤って公開コードに含まれ、1年以上にわたって誰でも見られる状態になっていました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/50774/basecamp-hey-data-rouei-76000"
   }
  ]
 }
