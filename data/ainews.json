@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T23:05:15+09:00",
+ "updated_at": "2027-01-01T00:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "AI 2027は何が当たったか、2026年末時点の現在地",
-   "summary": "AI 2027 は、人工知能が数年のうちに人間を超えるまでの道筋を、2025年4月に月単位で描いてみせたシナリオである。2026年12月31日の今なら、最初の本格的な採点ができる。今月までの日付が付いた予測は、すでに確かめられるからだ。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51216/ai-2027-what-came-true-state-of-the-art-ja"
+   "title": "習近平氏、中国の人工知能分野の進展を称賛し、2026年の経済成長率を4.6％と予測",
+   "summary": "中国の習近平国家主席は木曜日の新年演説で、人工知能分野における中国の進展と、国産技術に基づく計算能力の拡大を強調した。北京の指導者は、米国との技術競争を背景に、大規模モデルが継続的に開発・改良されていると述べた。",
+   "source": "Informat.ro",
+   "url": "https://informat.ro/ja/international-ja/xi-jinping-praises-chinas-progress-in-artificial-intelligence-154384-ja"
   },
   {
-   "title": "2026年のローカルAI、モデル・ツール・VRAMを月ごとに振り返る",
-   "summary": "2026年のローカルAIは、オープンウェイトモデルが大きく伸びる一方でハードウェアが高騰した。1月から12月までのモデル、llama.cppやOllamaなどのツール、メモリ価格の動きを月ごとに整理し、VRAM 8GBから512GBまで今動かせるモデルを表にまとめた。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51190/local-ai-in-2026-a-month-by-month-look-ja"
+   "title": "グーグルアプリのコードが示すオフラインGeminiチャット、2.6GBのGemma 4ダウンロードで実現へ",
+   "summary": "グーグルアプリのバージョン17.88.13のコードに「Chat offline」オプションが含まれており、Androidユーザーが約2.6GBと推定されるGemma 4モデルをダウンロード…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/7518a4c6-3d2c-42f5-a162-1afe29a1c64b"
   },
   {
-   "title": "GoogleアナリティクスとGoogle広告をMCPでClaudeに接続する方法",
-   "summary": "MCP は AI アシスタントを外部のプログラムにつなぐ標準規格で、 MCP サーバーのガイド で解説しています。自然検索の結果については Search Console を接続する方法 のガイドがあり、Facebook と Instagram のキャンペーンには Meta Ad…",
+   "title": "2026年AI進化の年表、月ごとの動きと年末の最先端",
+   "summary": "2026年、人工知能は質問に答えるチャットボットから、複数の手順にわたる仕事を自力でこなすエージェントへと移った。年末の時点で、OpenAI、Anthropic、Google、Metaはいずれも、仕事を任せた本人に代わってコンピューターを操作できるシステムを提供している。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51162/how-to-connect-google-analytics-and-google-ads-to-claude-with-mcp-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/51252/2026-nen-ai-shinka-nenpyo"
   },
   {
-   "title": "GitHubをMCPサーバーでClaude Codeに接続する方法",
-   "summary": "GitHub は、個人用アクセストークンとターミナルに貼り付けるコマンド1つで Claude Code に接続できます。接続すると、Claude は選んだプロジェクトのコードと issue を読めるようになります。重要なのはトークンです。",
+   "title": "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず",
+   "summary": "DrivingBenchのコーン走行テスト2種目の両方で、 実車のTeslaをゴールまで運べたチャットボットはGoogleのGemini 4 Carbonだけだった 。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51120/how-to-connect-github-to-claude-code-with-the-mcp-server-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/51236/gemini-4-carbon-tesla-driving-test"
   }
  ]
 }
