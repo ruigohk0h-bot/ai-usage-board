@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T12:05:15+09:00",
+ "updated_at": "2026-12-31T13:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "スマホがオフライン時でもGeminiとチャット可能に??——Googleがオフラインチャット機能を準備中",
-   "summary": "Android Authorityによると、GoogleはAndroid版の「Gemini」向けにオフラインチャット機能を開発中であることが分かりました。 「Gemini」は多機能であるものの、インターネットに接続されていない状態で「旅行の",
-   "source": "気になる、記になる…",
-   "url": "https://taisy0.com/2026/12/31/232647.html"
+   "title": "スペースX、Claudeで「Grok」を訓練か―NYT報道にマスク氏「半分真実で全くのうそ」と反論",
+   "summary": "スペースXの技術者が1年以上、アンソロピックのClaudeを使ってGrokを訓練していたとNYTが報じた。マスク氏は報道を「半分真実で全くのうそ」と批判し、アンソロピックとの対立は解決済みだと主張した。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261231/885136.html"
   },
   {
-   "title": "イ・ドンチョル与信金融協会長「ステーブルコイン・人工知能（AI）決済を新たな成長エンジンに」",
-   "summary": "イ・ドンチョル与信金融協会長は、新年にカード会社がステーブルコイン事業に参入するための制度的根拠を整備し、人工知能（AI）エージェント決済に備えた業界共通基準の策定に乗り出すと明らかにした。",
-   "source": "매일경제",
-   "url": "https://www.mk.co.kr/jp/economy/12246815"
+   "title": "職場環境における人工知能市場は、2025年に99億2,000万米ドルと推定され、2036年までに1,155億9,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+   "summary": "職場環境における人工知能市場は、2025年に99億2,000万米ドルと推定され、2036年までに1,155億9,000万米ドルに達すると予測されており、予測期間（2026年～2036年）の年平均成長率は25.01％となる見込みです。",
+   "source": "Newscast.jp",
+   "url": "https://newscast.jp/smart/news/3805544"
   },
   {
-   "title": "教育分野における人工知能市場は、2025年に484億5,000万米ドルと推定され、2036年までに1兆6,575億3,000万米ドルに達すると予測されており、予測期間（2...",
-   "summary": "Panorama Data Insights Ltd.のプレスリリース:教育分野における人工知能市場は、2025年に484億5,000万米ドルと推定され、2036年までに1兆6,575億3,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
-   "source": "アットプレス",
-   "url": "https://www.atpress.ne.jp/news/5245041"
+   "title": "スペースX、Claudeをひそかに使いGrokを学習か｜米紙報道",
+   "summary": "スペースXの社員がアンソロピックのAI「Claude」をひそかに使い、自社のAI「Grok」を学習させていた疑いが浮上しました。米ニューヨーク・タイムズが30日に現職と元社員の話をもとに明らかにしました。",
+   "source": "crypto-times.jp",
+   "url": "https://crypto-times.jp/news-spacex-claude-grok-1231/"
   },
   {
-   "title": "SpaceX、Claudeの回答をGrokの学習に使ったとの報道 マスク氏は「ごくわずか」と反論",
-   "summary": "SpaceXがAnthropicのClaudeの回答をGrokの学習に使っていたと米紙が報じました。マスク氏は量は「ごくわずか」と反論しています。報道、本人の投稿、Anthropicの規約を分けて整理し、蒸留の意味と、AIを業務で使う会社が確かめたい点を解説します。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/126786/"
+   "title": "Anthropicのセキュリティ対策強化、モデル開発を遅らせる可能性",
+   "summary": "Anthropicは新年の最優先課題をセキュリティとし、モデル開発が遅れるとしても、2027年1月にはその取り組みを強化する計画だと、CEOのDario Amodei氏は2026年12月30日に述べた。",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ja/anthropics-expanded-security-push-may-slow-model-development/"
   }
  ]
 }
