@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T21:05:14+09:00",
+ "updated_at": "2026-12-31T22:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
-   "summary": "2026年、僕がいちばんお金を払ってよかったと思っているものは、 ChatGPT です。今年もAI界隈は目まぐるしく変化していましたが、個人的には昨年以上に大きな変化を感じた1年でした。というのも、僕自身のAIの使い方がかなり変わったんですよね。",
-   "source": "Gizmodo",
-   "url": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/"
+   "title": "GitHubをMCPサーバーでClaude Codeに接続する方法",
+   "summary": "GitHub は、個人用アクセストークンとターミナルに貼り付けるコマンド1つで Claude Code に接続できます。接続すると、Claude は選んだプロジェクトのコードと issue を読めるようになります。重要なのはトークンです。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51120/how-to-connect-github-to-claude-code-with-the-mcp-server-ja"
   },
   {
-   "title": "SteamのAI使用ゲーム比率が過去最高、12月の新作は10本中6本",
-   "summary": "Steamでは、2026年12月に発売された 新作ゲーム10本のうち6本 が、生成AIで作った素材を含むと申告している。1日から30日までの4,704本のうち2,784本で、割合は59.2%。期間の最後の3日間に限ると67.1%に上がる。",
+   "title": "SupabaseをClaude Codeに読み取り専用で接続する方法",
+   "summary": "Supabase には公式の MCP サーバーがあり、Claude Code からプロジェクトのテーブルとログを読み取れます。アドレスにパラメータを2つ追加するだけで、Claude に見えるのは1つのプロジェクトだけになり、データベースを変更できなくなります。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50974/steam-ai-game-kako-saiko-12gatsu"
+   "url": "https://pasqualepillitteri.it/ja/news/51134/how-to-connect-supabase-to-claude-code-in-read-only-mode-ja"
   },
   {
-   "title": "Anthropicの禁止後、SPVがSECに4億5100万ドルを申告",
-   "summary": "AnthropicはSPVを認めないとしています。2月11日以降、同社名を冠する19の投資ビークルがSECに4億5100万ドルを申告しました。届出書で分かることと分からないことを整理します。",
+   "title": "オフライン版Wikipediaの6記事からAI向けの隠しプロンプト見つかる",
+   "summary": "Kiwixが配布する2026年6月版の英語版Wikipediaで、6記事にAI向けの隠し指示が残っていることを確認した。画面に表示されないUnicodeのタグ文字で書かれ、宣伝用の外部リンクを要約に加えるよう求めている。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50950/anthropic-spv-4-5-oku-doru-sec-form-d"
+   "url": "https://pasqualepillitteri.it/ja/news/51012/hidden-ai-prompts-found-in-six-offline-wikipedia-articles-ja"
   },
   {
-   "title": "アリババがQwen-Audio-4を発表、日本語の文字起こしと音声合成に対応",
-   "summary": "Qwenは12月30日、Qwen-Audio-4を発表した。リアルタイムで会話するモデル、153言語の発話を文字に起こすモデル、138言語でテキストを読み上げるモデルの3本立てである。日本語は文字起こしと音声合成の公式リストに載っている。",
+   "title": "Claude DesktopがアカウントIDをSiftに送信、公開ファイルでチャットの題名も判明",
+   "summary": "Claude DesktopはSiftにアカウントIDと約80項目の端末データを送っている。AI研究に携わるDavid Bellamy氏が2026年12月31日に公開したファイルには、非公開チャット1件の題名も含まれていた。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50936/qwen-audio-4-nihongo-onsei-ai"
+   "url": "https://pasqualepillitteri.it/ja/news/50984/claude-desktop-sends-your-account-id-to-sift-and-one-user-ja"
   }
  ]
 }
