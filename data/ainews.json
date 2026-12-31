@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T22:05:13+09:00",
+ "updated_at": "2026-12-31T23:05:15+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "AI 2027は何が当たったか、2026年末時点の現在地",
+   "summary": "AI 2027 は、人工知能が数年のうちに人間を超えるまでの道筋を、2025年4月に月単位で描いてみせたシナリオである。2026年12月31日の今なら、最初の本格的な採点ができる。今月までの日付が付いた予測は、すでに確かめられるからだ。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51216/ai-2027-what-came-true-state-of-the-art-ja"
+  },
+  {
+   "title": "2026年のローカルAI、モデル・ツール・VRAMを月ごとに振り返る",
+   "summary": "2026年のローカルAIは、オープンウェイトモデルが大きく伸びる一方でハードウェアが高騰した。1月から12月までのモデル、llama.cppやOllamaなどのツール、メモリ価格の動きを月ごとに整理し、VRAM 8GBから512GBまで今動かせるモデルを表にまとめた。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51190/local-ai-in-2026-a-month-by-month-look-ja"
+  },
+  {
+   "title": "GoogleアナリティクスとGoogle広告をMCPでClaudeに接続する方法",
+   "summary": "MCP は AI アシスタントを外部のプログラムにつなぐ標準規格で、 MCP サーバーのガイド で解説しています。自然検索の結果については Search Console を接続する方法 のガイドがあり、Facebook と Instagram のキャンペーンには Meta Ad…",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51162/how-to-connect-google-analytics-and-google-ads-to-claude-with-mcp-ja"
+  },
   {
    "title": "GitHubをMCPサーバーでClaude Codeに接続する方法",
    "summary": "GitHub は、個人用アクセストークンとターミナルに貼り付けるコマンド1つで Claude Code に接続できます。接続すると、Claude は選んだプロジェクトのコードと issue を読めるようになります。重要なのはトークンです。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/51120/how-to-connect-github-to-claude-code-with-the-mcp-server-ja"
-  },
-  {
-   "title": "SupabaseをClaude Codeに読み取り専用で接続する方法",
-   "summary": "Supabase には公式の MCP サーバーがあり、Claude Code からプロジェクトのテーブルとログを読み取れます。アドレスにパラメータを2つ追加するだけで、Claude に見えるのは1つのプロジェクトだけになり、データベースを変更できなくなります。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51134/how-to-connect-supabase-to-claude-code-in-read-only-mode-ja"
-  },
-  {
-   "title": "オフライン版Wikipediaの6記事からAI向けの隠しプロンプト見つかる",
-   "summary": "Kiwixが配布する2026年6月版の英語版Wikipediaで、6記事にAI向けの隠し指示が残っていることを確認した。画面に表示されないUnicodeのタグ文字で書かれ、宣伝用の外部リンクを要約に加えるよう求めている。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51012/hidden-ai-prompts-found-in-six-offline-wikipedia-articles-ja"
-  },
-  {
-   "title": "Claude DesktopがアカウントIDをSiftに送信、公開ファイルでチャットの題名も判明",
-   "summary": "Claude DesktopはSiftにアカウントIDと約80項目の端末データを送っている。AI研究に携わるDavid Bellamy氏が2026年12月31日に公開したファイルには、非公開チャット1件の題名も含まれていた。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/50984/claude-desktop-sends-your-account-id-to-sift-and-one-user-ja"
   }
  ]
 }
