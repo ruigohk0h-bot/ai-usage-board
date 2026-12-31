@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-31T08:05:14+09:00",
- "stale": true,
+ "updated_at": "2026-12-31T10:05:11+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "Google、アンソロピックとOpenAIに続いて、Geminiの暗号研究を制限",
-   "summary": "Googleによると、同社のAI「Gemini」は今後、暗号研究に関連する一部の問い合わせをブロックする。今回の制限導入により、GoogleはアンソロピックおよびOpenAIに追随する形となった。検索・AI大手である同社は、その理由として最近の米国家安全保障局による発表を挙げた。",
-   "source": "Business Insider Japan",
-   "url": "https://www.businessinsider.jp/article/2612-google-gemini-cryptography-research-restrictions-anthropic-openai-math/"
+   "title": "真鍋大度が明かす、生成AIへの“相反する感情” 進化するアウトプットと人間回帰という予想の間で思うこと（リアルサウンド）",
+   "summary": "昨今、生成AIが生み出すアウトプットはどんどん「整ったもの」になりつつある。動画生成AIの初期に登場したウィル・スミスがパスタをほおばる映像は、ひどくカオスなものだった。しかし、現在ではまるで映画の",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/02441757d1ac00984322f01bc97e84c8e03dfb1a"
   },
   {
-   "title": "SpaceXとAnthropicの対立でAI関連相場に動揺、懐疑論深まる S&P500は3日続落",
-   "summary": "米国株式市場は水曜日、3日連続で下落した。人工知能（AI）モデルの利用を巡る SpaceX と Anthropic の対立が、AI関連相場の持続性に対する疑念を一層強めたほか、投資家はタカ派的な米連邦準備制度理事会（FRB）の会合議事要旨の内容を精査した。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/947abdbd-c588-4311-8e39-c8826a610aaf"
+   "title": "SpaceX、Claudeを1年以上Grok学習に転用とNYT報道――遮断の経緯、マスク氏の説明とズレ",
+   "summary": "SpaceXのエンジニアが、Anthropicの「Claude」が出した回答を、xAIの「Grok」の学習に1年以上使っていました。 The New York Timesが2026年12月30日、現職・元職のSpaceX […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17329/"
   },
   {
-   "title": "アンソロピック、物議を醸したテストで収集したデバイスデータの情報を明らかにする",
-   "summary": "アンソロピックは、「Claude」の不正検知テスト中に利用者から収集した情報を明らかにした。同社は、モバイルアプリの利用者を含むClaudeアカウントの10％未満を対象にテストを実施したと述べた。",
-   "source": "Business Insider Japan",
-   "url": "https://www.businessinsider.jp/article/2612-anthropic-collected-data-mobile-apps-controversial-claude-fraud-test/"
+   "title": "米AI企業にサイバー攻撃相次ぐ アンソロピックは侵入遮断",
+   "summary": "グーグルがハッキングにより最新の人工知能（AI）モデルのコードの一部を盗まれるなか、競合のAnthropicも同様のサイバー攻撃を受けていたことが分かった。ただ、攻撃を遮断し、現時点までに情報が流出した形跡はないと伝えられた。",
+   "source": "Chosunbiz",
+   "url": "https://biz.chosun.com/jp/jp-it/2026/12/31/G4XVQNEYIRFZDDCSNVRQJVO2YQ/"
   },
   {
-   "title": "AIを使いこなす小学生たち…学校で進むデジタル教育 専門家に聞く｢子どもの向き合い方｣",
-   "summary": "デジタル技術の進化や生成AIの普及は子どもたちの教育にも大きな変化をもたらそうとしています。文部科学省は今月、約10年ぶりに改訂される学習指導要領の具体的な内容を公表しました。大幅に拡充されるのが情報活用能力を育む｢情報教育｣です。さらに、教科書も変わります。",
-   "source": "日テレNEWS NNN",
-   "url": "https://news.ntv.co.jp/n/kyt/category/society/ky0c1106bee99c425f8afdef75beddaad2"
+   "title": "スペースX、アンソロピックのClaudeで自社AIのGrokを「密かに訓練」か",
+   "summary": "ニューヨーク・タイムズの報道によると、Anthropic（アンソロピック）は2026年11月、スペースXとTeslaのエンジニアによるClaudeへのアクセスを遮断した。",
+   "source": "Forbes JAPAN",
+   "url": "https://forbesjapan.com/articles/detail/110258"
   }
  ]
 }
