@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T00:05:14+09:00",
- "stale": true,
+ "updated_at": "2027-01-01T02:05:14+09:00",
+ "stale": false,
  "items": [
   {
-   "title": "習近平氏、中国の人工知能分野の進展を称賛し、2026年の経済成長率を4.6％と予測",
-   "summary": "中国の習近平国家主席は木曜日の新年演説で、人工知能分野における中国の進展と、国産技術に基づく計算能力の拡大を強調した。北京の指導者は、米国との技術競争を背景に、大規模モデルが継続的に開発・改良されていると述べた。",
-   "source": "Informat.ro",
-   "url": "https://informat.ro/ja/international-ja/xi-jinping-praises-chinas-progress-in-artificial-intelligence-154384-ja"
+   "title": "FrostWire、AIエージェント向けBitTorrentクライアント「fw」を公開",
+   "summary": "FrostWireは2026年12月31日、 FrostWire CLI のバージョン0.1.5を公開した。コマンドラインで動くBitTorrentクライアントで、AIエージェントが自分だけでファイルを検索し、ダウンロードして共有できる。プログラム名は fw 。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51358/frostwire-cli-fw-bittorrent-ai-agent"
   },
   {
-   "title": "グーグルアプリのコードが示すオフラインGeminiチャット、2.6GBのGemma 4ダウンロードで実現へ",
-   "summary": "グーグルアプリのバージョン17.88.13のコードに「Chat offline」オプションが含まれており、Androidユーザーが約2.6GBと推定されるGemma 4モデルをダウンロード…",
+   "title": "Oracle、Broadcomから20.9兆ウォン借入…OpenAI向けカスタムチップを購入へ",
+   "summary": "OracleがBroadcomから最大157億ドル（約20.9兆ウォン、約2.6兆円）を年5.5%の固定金利で借り入れ、OpenAIが自社設計した推論用AIチップ「Jalapeño」を購入する。…",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/7518a4c6-3d2c-42f5-a162-1afe29a1c64b"
+   "url": "https://finance.biggo.jp/news/f0dcdb1e-7450-4e25-bb3b-b10eabd481e9"
   },
   {
-   "title": "2026年AI進化の年表、月ごとの動きと年末の最先端",
-   "summary": "2026年、人工知能は質問に答えるチャットボットから、複数の手順にわたる仕事を自力でこなすエージェントへと移った。年末の時点で、OpenAI、Anthropic、Google、Metaはいずれも、仕事を任せた本人に代わってコンピューターを操作できるシステムを提供している。",
+   "title": "AI不安でAdobeの時価総額が780億ドル減少、売上高は過去最高",
+   "summary": "クリエイティブソフト、写真素材、フリーランスの仕事仲介、オンライン学習を手がける7社の時価総額は、2022年末に合計1690億ドルだったが、現在は870億ドルにとどまる。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51252/2026-nen-ai-shinka-nenpyo"
+   "url": "https://pasqualepillitteri.it/ja/news/51348/adobe-ai-jika-sougaku-780-oku-doru-genshou"
   },
   {
-   "title": "Gemini 4 CarbonはTeslaをゴールまで運転、GPT-6 Astraは届かず",
-   "summary": "DrivingBenchのコーン走行テスト2種目の両方で、 実車のTeslaをゴールまで運べたチャットボットはGoogleのGemini 4 Carbonだけだった 。",
+   "title": "GitHub Actionsの脆弱性を緊急修正、ワークフローで確認すべき点",
+   "summary": "GitHubはActionsのセキュリティ上の欠陥を緊急で修正した。同社の最高技術責任者によると、攻撃者が 一部のワークフローを侵害できる おそれがあった。修正の展開中、サービスは処理能力を落とした状態で稼働した。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51236/gemini-4-carbon-tesla-driving-test"
+   "url": "https://pasqualepillitteri.it/ja/news/51300/github-actions-security-flaw-workflow-check"
   }
  ]
 }
