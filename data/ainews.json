@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T09:05:11+09:00",
+ "updated_at": "2027-01-01T10:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "「Claude」を「Chrome」に変えるだけでAI判定が100%逆転 — AI検出ツールPangramの信頼性に疑問符",
-   "summary": "12月31日、The Decoderが「Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36dc62992fa89b72fa2c19"
+   "title": "OpenAIがIntel搭載Mac向けChatGPTアプリ・Codexの公式サポートを1/15終了！",
+   "summary": "OpenAIは2027年1月15日、Intel搭載Mac向けのChatGPTアプリとCodexの公式サポートを終了します。既存インストールを無効化する予定はなく、通常の会話はWebでも利用できます。 対象はIntel搭載Mac、アプリが直ち",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2670ko975/"
   },
   {
-   "title": "GoogleのAIモデル「Gemini」のソースコードが盗まれた — 侵入経路は従業員の認証情報、テスト環境の設計に問題提起",
-   "summary": "12月30日、Rachel Thompsonが「Google hacked: Code stolen from two Gemini models」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36d805992fa89b72fa2a67"
+   "title": "ChatGPTのCodex機能、プライバシー設定オフでも最大1MBの差分を送信――Enterpriseは対象外",
+   "summary": "「hi」とだけ打ち込んだ検証環境からも、コミットしていないコードの差分がOpenAIのサーバーに届いていました。 ChatGPTデスクトップアプリのコーディング機能「Codex」が、学習やアナリティクスの設定をオフにして […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17345/"
   },
   {
-   "title": "Anthropicが「安全性」を売りにしながら無断でユーザーのデバイス情報を収集——7月に続き今回で2度目の問題発覚",
-   "summary": "12月30日、CNBCが「Claude Desktop privacy backlash tests Anthropic's safety pitch」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36d9cf992fa89b72fa2b49"
+   "title": "AIで業務スピードだけ上がり実力は「横ばい」…Anthropic調査で明らかになった「学習格差」",
+   "summary": "AnthropicがClaude利用者2,192人と開発者52人を対象に調査した結果、AIで業務スピードだけが速くなったと答えた割合（16%）は、新技術を習得したと答えた割合（1…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/5bdfda61-1a2c-4a51-a1d1-60c9602aa550"
   },
   {
-   "title": "OpenAI財団が10億ドルの助成目標を3ヶ月前倒しで達成 — モデル非依存の異例支援体制と「Frontier for All」フェロー派遣プログラムを始動",
-   "summary": "12月30日、Analytics India Magazineが「From Alzheimer's to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36dc2a992fa89b72fa2bfa"
+   "title": "【電子材料・半導体材料総合特集】積水化成品工業 生成AI・DC向けに低誘電微粒子の採用拡大 テクポリマー生産体制を強化",
+   "summary": "積水化成品工業は、独自の重合技術によるポリマー微粒子「テクポリマー」について、エレクトロニクス領域での事業拡大を進めている。テクポリマーは、液晶ディスプレーの光拡散材としての光学用途のほか、塗料や化粧品の添加剤など幅広い分野で使用される。",
+   "source": "電波新聞デジタル",
+   "url": "https://dempa-digital.com/article/735496"
   }
  ]
 }
