@@ -1,7 +1,19 @@
 {
- "updated_at": "2027-01-01T18:05:14+09:00",
+ "updated_at": "2027-01-01T19:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "東京藝大の生成AI講座にAiHUBが協力、クリエイター向け教育事業を展開",
+   "summary": "東京藝術大学 映像リサーチセンターDoCKが主催する生成AI講座に、AiHUBがカリキュラム制作と運営で協力した。LoRAやComfyUI、著作権まで扱う全6回の内容を展開、2027年1月17日に個人向けベータ版の公開を予定している。",
+   "source": "Brand New Creativity",
+   "url": "https://branc.jp/article/2027/01/01/3442.html"
+  },
+  {
+   "title": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大",
+   "summary": "米国時間2026年12月31日夜遅く、生成AI「Claude」を開発するアンソロピック（Anthropic）は、データを意図せず外部に送信していたと顧客に通知した。送信先は偽アカウントや不正行為の検",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/997f8cf7a5e931016ffb04a15361cce973d0d31b"
+  },
   {
    "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
    "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・",
@@ -9,22 +21,10 @@
    "url": "https://article.auone.jp/348e471c-7a1c-4eab-ae04-536dceeba9e1"
   },
   {
-   "title": "YouTube動画「SolidCraft×Claude Code入門」を配信しました",
-   "summary": "FabScene公式YouTubeチャンネルで、無料の3D CAD「SolidCraft」とAIの「Claude Code」を使い、文章を送るだけでiPhone用スタンドを設計する入門動画を公開しました。",
-   "source": "FabScene",
-   "url": "https://fabscene.com/new/infomation/youtube-solidcraft-claude-code-howto/"
-  },
-  {
-   "title": "Claudeのチャットタイトル誤共有が2年半、Anthropicが対象範囲を発表",
-   "summary": "Anthropicは公式ヘルプセンターで、Claudeのチャット・プロジェクト・アーティファクトのタイトルを、不正検知のため契約しているベンダー「Sift」へ誤って送信していたことを明らかにしました。 最も長いWeb版・ […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/17349/"
-  },
-  {
-   "title": "OpenAIの4次元ポアンカレ予想反証に残る課題―数学者バエズが問う「11/8予想」",
-   "summary": "OpenAIは2026年12月4日付の研究原稿で、4次元の滑らかなポアンカレ予想を反証したと発表した。一方、数学者ジョン・バエズは12月30日、ポアンカレ予想の後継に位置付ける数学の難問を提示した。",
+   "title": "[写真]Grokの学習にClaudeを利用か―マスク氏が反論、競合AIの学習を制限する利用規約が焦点に",
+   "summary": "Grokの学習にClaudeが使われたとの報道を受け、マスク氏は利用量の少なさを強調したが、両社の商用規約にはAIモデルの学習利用を制限する条項がある。",
    "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20270101/885191.html"
+   "url": "https://www.zaikei.co.jp/photo/885201.html"
   }
  ]
 }
