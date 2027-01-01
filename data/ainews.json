@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T12:05:15+09:00",
+ "updated_at": "2027-01-01T13:05:12+09:00",
  "stale": false,
  "items": [
   {
-   "title": "生成AIに毎月払える額、全体の76.9％が「0円」 非利用者を含む国内調査",
-   "summary": "生成AIに毎月支払える金額を聞くと、使っていない人を含む15〜69歳の76.9％が「0円」でした。無料版のみの利用は1年で17.6％から35.1％に増え、有料版は7.7％です。モバイル社会研究所の調査をもとに、金額の内訳、性年代の違い、調査の後に下がった料金の例を整理します。",
+   "title": "NVIDIAの研究「SceneAnything」、動画1本から編集できる3D場面を作る 主な結果はClaude Opus 5.5を使用",
+   "summary": "NVIDIAなどの研究「SceneAnything」は、動画1本を、物体ごとに分かれて編集できるBlenderの3D場面にします。AIエージェントが計画、部品作り、審査を分担し、主な結果はClaude Opus 5.5を使用。",
    "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/127012/"
+   "url": "https://innovatopia.jp/ai/ai-news/127015/"
   },
   {
-   "title": "ベンチマークは過去最高なのに使用感は劣化？ ChatGPT・Gemini・Claudeで相次ぐ品質低下報告、データと反証が入り混じる実態",
-   "summary": "12月31日、Sebastian Castellanosが「Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, …",
+   "title": "Javaゼロ行でMinecraft Modを9万4000行生成 — Claude Codeで「コードを書かないModding」は実用レベルに達したか",
+   "summary": "1月1日、How-To Geekが「I asked Claude Code to build me a Minecraft mod and modpack, and I never had to touch a line of Java」と題した記事を公開した。",
    "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36d814992fa89b72fa2a70"
+   "url": "https://ai.freelance-job.com/article/6b36dc0e992fa89b72fa2bf3"
   },
   {
-   "title": "ChatGPTやClaude利用者の不満を分析 4.9万件の投稿から見えた課題",
-   "summary": "生成AIを使っていて、何度指摘しても同じ間違いを繰り返すことや、作業の途中で利用上限に達してしまうことに不満を感じた経験はないだろうか。AIサービス各社が新モデルの開発や性能向上を競うなか、利用者は何に不満を感じているのか。",
-   "source": "Forbes JAPAN",
-   "url": "https://forbesjapan.com/articles/detail/109963"
+   "title": "xAIがAnthropicの競合AIから無断でデータを盗んでいたと報道 — 規約違反を犯した相手が同時に億ドル規模の取引先という業界の構造的矛盾",
+   "summary": "12月31日、The Decoderが「Elon Musk's xAI reportedly trained Grok on Claude's answers」と題した記事を公開した。",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b36d7f5992fa89b72fa2a58"
   },
   {
-   "title": "プライバシー設定は有名無実：ChatGPTデスクトップ版が開発者のローカルコードを無断アップロードか",
-   "summary": "開発者がモデルトレーニングとローカルデータ分析の2つのプライバシーオプションをオフにしても、OpenAI傘下のChatGPTデスクトップ版が会話中にローカルGitリポジトリの未コミットのコード変更を無断でアップロードする可能性があり、APIキーやデータベースのパスワードを含む設…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/10d7e3a0-99bf-46fa-8125-22007d1dd7ef"
+   "title": "【解説】リーマン予想の証明、3つの主張はどこまで確かめられたか Claude・数学者の原稿・OpenAI",
+   "summary": "リーマン予想をめぐり、Anthropicの数学者とClaude、数学者マスッロ氏、OpenAIの主張が出ました。何を示したと言っているのか、検査はどこまで通ったのかを表で比べ、「通常」「一般化」「拡張」の違いと、12月31日に追加されたOpenAIの主張も解説します。",
+   "source": "innovaTopia",
+   "url": "https://innovatopia.jp/ai/ai-news/127013/"
   }
  ]
 }
