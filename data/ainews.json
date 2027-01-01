@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T19:05:11+09:00",
+ "updated_at": "2027-01-01T20:05:15+09:00",
  "stale": false,
  "items": [
   {
-   "title": "東京藝大の生成AI講座にAiHUBが協力、クリエイター向け教育事業を展開",
-   "summary": "東京藝術大学 映像リサーチセンターDoCKが主催する生成AI講座に、AiHUBがカリキュラム制作と運営で協力した。LoRAやComfyUI、著作権まで扱う全6回の内容を展開、2027年1月17日に個人向けベータ版の公開を予定している。",
-   "source": "Brand New Creativity",
-   "url": "https://branc.jp/article/2027/01/01/3442.html"
+   "title": "Grok 5ベータ版がリリース、利用できる人と料金",
+   "summary": "SpaceXのAI部門SpaceXSIは12月31日、プログラミングや複雑な技術作業向けの新しい主力モデル「Grok 5」をベータ版で公開した。API料金の定価は100万トークンあたり入力2ドル、出力6ドル。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51494/grok-5-beta-riyo-ryokin"
   },
   {
-   "title": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大",
-   "summary": "米国時間2026年12月31日夜遅く、生成AI「Claude」を開発するアンソロピック（Anthropic）は、データを意図せず外部に送信していたと顧客に通知した。送信先は偽アカウントや不正行為の検",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/997f8cf7a5e931016ffb04a15361cce973d0d31b"
+   "title": "ChatGPTデスクトップ版のバグ、コードと.envファイルがOpenAIに送信",
+   "summary": "コーディングエージェントのCodexを内蔵するChatGPTのデスクトップアプリが、利用者がアナリティクス（利用データの収集）をオフにしていた場合でも、ローカルのコード変更をOpenAIのサーバーに送信していた。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51456/chatgpt-desktop-code-env-file-bug"
   },
   {
-   "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
-   "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・",
-   "source": "au Webポータル",
-   "url": "https://article.auone.jp/348e471c-7a1c-4eab-ae04-536dceeba9e1"
+   "title": "Anthropicが謝罪、Claudeのチャット名を2024年からSiftに送信",
+   "summary": "Anthropicは、同社のAIアシスタントClaudeで起きた2件のプライバシー問題について謝罪しました。影響範囲が広いのは会話のタイトルに関するもので、2024年6月から2026年12月まで、外部企業のSiftに渡っていました。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51416/anthropic-shazai-claude-chat-title-sift"
   },
   {
-   "title": "[写真]Grokの学習にClaudeを利用か―マスク氏が反論、競合AIの学習を制限する利用規約が焦点に",
-   "summary": "Grokの学習にClaudeが使われたとの報道を受け、マスク氏は利用量の少なさを強調したが、両社の商用規約にはAIモデルの学習利用を制限する条項がある。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/photo/885201.html"
+   "title": "Foxitに不正アクセス、盗まれた鍵でMicrosoft 365にサインイン",
+   "summary": "2026年12月31日、たった1つのIPアドレスが、Foxitに関連するシークレットキーを使って75の組織のMicrosoft環境にアクセスした。従業員のパスワードは1つも知る必要がなかった。この数字は、Huntressが保護している顧客を対象に行った最初の調査で数えたものだ。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51424/foxit-fusei-access-microsoft-365-kagi"
   }
  ]
 }
