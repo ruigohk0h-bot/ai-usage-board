@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T11:05:10+09:00",
+ "updated_at": "2027-01-01T12:05:15+09:00",
  "stale": false,
  "items": [
   {
-   "title": "同接15.8万人突破にピクシブ提携、生成AI規制まで 2026年のVRChat重大ニュース振り返り",
-   "summary": "2026年のVRChatは、年越しイベントでの同時接続記録の更新で幕を開けました。2月にはサンリオバーチャルフェスでの『超かぐや姫！』のパフォーマンス実施日に記録を刷新し、5月には同時接続者数が過去最高の15万8,192 […]",
-   "source": "Mogura VR",
-   "url": "https://www.moguravr.com/vrchat-2026-review/"
-  },
-  {
-   "title": "オピ注目：生成AIに連勝中のなぞかけ芸人ねづっちさん 頭の中の秘密は？",
-   "summary": "赤いチェックのジャケット姿。客席を見渡し、胸元をつまみながら「ねづっちです」。あの決めポーズが記憶に残る芸人である。 ちょっと前は落語家が大喜利で披露していたなぞかけに、まねのできないスピード感とネタの切れ味を取り入れ、多くの人を沸かせてきたねづっちさん（51）。",
-   "source": "毎日新聞",
-   "url": "https://mainichi.jp/articles/20261224/k00/00m/200/110000c"
-  },
-  {
-   "title": "Anthropic CEO「攻撃による侵害は免れた」 2027年はセキュリティ対策を最優先に",
-   "summary": "AnthropicのCEOダリオ・アモデイ氏が、この週の攻撃では侵害を免れたと投稿し、2027年はセキュリティ対策を最優先にする方針を示しました。",
+   "title": "生成AIに毎月払える額、全体の76.9％が「0円」 非利用者を含む国内調査",
+   "summary": "生成AIに毎月支払える金額を聞くと、使っていない人を含む15〜69歳の76.9％が「0円」でした。無料版のみの利用は1年で17.6％から35.1％に増え、有料版は7.7％です。モバイル社会研究所の調査をもとに、金額の内訳、性年代の違い、調査の後に下がった料金の例を整理します。",
    "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/127009/"
+   "url": "https://innovatopia.jp/ai/ai-news/127012/"
   },
   {
-   "title": "Gemini 4のコード盗難―専門家「影響は甚大になり得る」と警鐘",
-   "summary": "グーグルのAIモデル「Gemini」2種のコードが盗まれた。セキュリティー専門家は、盗まれた技術がサイバー攻撃や諜報活動に悪用される恐れがあると警告し、モデルの重みが流出したかどうかが焦点になると指摘した。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20270101/885167.html"
+   "title": "ベンチマークは過去最高なのに使用感は劣化？ ChatGPT・Gemini・Claudeで相次ぐ品質低下報告、データと反証が入り混じる実態",
+   "summary": "12月31日、Sebastian Castellanosが「Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, …",
+   "source": "ai.freelance-job.com",
+   "url": "https://ai.freelance-job.com/article/6b36d814992fa89b72fa2a70"
+  },
+  {
+   "title": "ChatGPTやClaude利用者の不満を分析 4.9万件の投稿から見えた課題",
+   "summary": "生成AIを使っていて、何度指摘しても同じ間違いを繰り返すことや、作業の途中で利用上限に達してしまうことに不満を感じた経験はないだろうか。AIサービス各社が新モデルの開発や性能向上を競うなか、利用者は何に不満を感じているのか。",
+   "source": "Forbes JAPAN",
+   "url": "https://forbesjapan.com/articles/detail/109963"
+  },
+  {
+   "title": "プライバシー設定は有名無実：ChatGPTデスクトップ版が開発者のローカルコードを無断アップロードか",
+   "summary": "開発者がモデルトレーニングとローカルデータ分析の2つのプライバシーオプションをオフにしても、OpenAI傘下のChatGPTデスクトップ版が会話中にローカルGitリポジトリの未コミットのコード変更を無断でアップロードする可能性があり、APIキーやデータベースのパスワードを含む設…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/10d7e3a0-99bf-46fa-8125-22007d1dd7ef"
   }
  ]
 }
