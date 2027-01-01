@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T23:05:12+09:00",
+ "updated_at": "2027-01-02T00:05:11+09:00",
  "stale": false,
  "items": [
   {
-   "title": "米ニューヨーク州のRAISE法が発効、最先端AI開発者に72時間以内のインシデント報告を義務付け",
-   "summary": "米ニューヨーク州の「責任あるAI安全・教育法（RAISE法）」が金曜日に発効し、同州は米国で最も先進的な人工知能モデルを開発する企業に拘束力のある安全報告義務を課す最初の州の一つとなった。",
+   "title": "米エヌビディアに対抗するケレブラス、5月の高値から71%下落 OpenAI依存が380ドル回復の重荷に",
+   "summary": "ケレブラス・システムズ（ CBRS ）は、5月の上場初日に付けた場中高値から71%下落しており、380ドルへの回復は今や1社の顧客と1つの年にかかっている。すなわちOpenAIと2028年だ。そこに到達するには、12月31日終値から242%の上昇が必要となる。",
    "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/bb47b2f3-656a-457e-abb8-f92eea872d27"
+   "url": "https://finance.biggo.jp/news/d248a33e-a7e5-4583-8fd5-7812515b8941"
   },
   {
-   "title": "サーバーログとGoogle AnalyticsでAIエージェントを見分ける方法",
-   "summary": "サーバーログでAIエージェントを見つける方法を解説。ユーザーエージェントとIPアドレスの照合、Web Bot Auth署名の記録、nginxの設定例、Google Analytics 4に表示されない訪問、ブロックすべきページの判断基準まで、CloudflareとCHEQの20…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51584/server-log-ga4-ai-agent-miwakekata"
+   "title": "〝Claudeのチャット題名送信〟はいつから続いた？AIが付ける要約が外部業者へまさかの約2年半（尾藤克之） - エキスパート",
+   "summary": "＜要約＞アンソロピックは米国時間の2026年12月31日、AI「Claude」のチャットの題名を外部業者に送っていたと公表した。送信先は不正検知の委託先Siftで、意図しない送信は全プランで2024年",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/expert/articles/ae227304bbb5775f5574b3a9331ef3785def2ab0"
   },
   {
-   "title": "Grok 5のマンハッタンがブラウザに登場、実際に遊んでみた",
-   "summary": "SpaceXSIがGrok 5のデモとして公開する3Dの「マンハッタン」は、アカウント不要の無料でブラウザから遊べる。2027年1月1日に試すと、徒歩、タクシー、ヘリコプター、地下鉄はいずれも動作した一方、もう1本の遊べるデモであるサンフランシスコのレースは読み込み画面のまま始…",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51562/grok-5-s-manhattan-arrives-in-the-browser-ja"
+   "title": "日本の生成AI有料利用、7.7%に上昇――「国際最下位の15.5%」は2025年9月時点のデータ",
+   "summary": "生成AIの無料版を使う人は、この1年でほぼ倍増しました。 NTTドコモ モバイル社会研究所が2026年12月28日に発表した調査（15〜69歳、有効回答7,223人）によると、プライベートで生成AIの無料版だけを使う人は […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17357/"
   },
   {
-   "title": "2027年の注目ドラマと配信日カレンダー",
-   "summary": "2027年の配信ドラマは1月8日の『ザ・ピット』シーズン3で開幕し、1月14日には『三体』シーズン2が続きます。3月3日は『Vought Rising』、5月13日は『ブリジャートン家』シーズン5、7月9日は『サイロ』の最終シーズンが始まり、10月には『ダンジョン飯』の第2期が…",
+   "title": "2027年おすすめボードゲーム30選、家族・カップル・大人数で楽しめる",
+   "summary": "2027年に買いたいおすすめのボードゲーム は、テーブルを囲む顔ぶれによって変わる。これから始める家族ならCarcassonneかTicket to Ride Europeがあれば十分だ。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51570/most-anticipated-tv-shows-2027-release-dates-ja"
+   "url": "https://pasqualepillitteri.it/ja/news/51622/osusume-board-game-2027"
   }
  ]
 }
