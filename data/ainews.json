@@ -1,7 +1,19 @@
 {
- "updated_at": "2027-01-01T13:05:12+09:00",
+ "updated_at": "2027-01-01T14:05:11+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "Anthropic、2件のプライバシー問題を受け全面監査を開始 サプライヤー関係とデータ収集原則の公開を約束",
+   "summary": "Anthropic のエンジニアリング責任者ラフル・パティル氏は1月1日、先ごろ明らかになった2件のユーザープライバシー問題について公開謝罪し、自社のデータ収集実務とサプライヤー関係を全面監査し、監査結果を公表して外部の監視を受け入れると発表した。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/2c048a30-9e2f-4a02-b7fe-88db71484055"
+  },
+  {
+   "title": "『AIを育てる仕事術』を出版｜生成AIとともに170ページの実用書を制作",
+   "summary": "～ひとりの知恵を、AIで会社の力に。経営者・秘書・バックオフィス担当者に向け、日々の仕事をAIに任せられるようになるまでの試行錯誤を漫画と実例で紹介～ yellow door株式会社は、『AIを育てる仕事術 ― 非エンジニアが、毎日の仕事を任せられるようになるまで』を、Amaz…",
+   "source": "Infoseek",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000009_000176066/"
+  },
   {
    "title": "NVIDIAの研究「SceneAnything」、動画1本から編集できる3D場面を作る 主な結果はClaude Opus 5.5を使用",
    "summary": "NVIDIAなどの研究「SceneAnything」は、動画1本を、物体ごとに分かれて編集できるBlenderの3D場面にします。AIエージェントが計画、部品作り、審査を分担し、主な結果はClaude Opus 5.5を使用。",
@@ -13,18 +25,6 @@
    "summary": "1月1日、How-To Geekが「I asked Claude Code to build me a Minecraft mod and modpack, and I never had to touch a line of Java」と題した記事を公開した。",
    "source": "ai.freelance-job.com",
    "url": "https://ai.freelance-job.com/article/6b36dc0e992fa89b72fa2bf3"
-  },
-  {
-   "title": "xAIがAnthropicの競合AIから無断でデータを盗んでいたと報道 — 規約違反を犯した相手が同時に億ドル規模の取引先という業界の構造的矛盾",
-   "summary": "12月31日、The Decoderが「Elon Musk's xAI reportedly trained Grok on Claude's answers」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36d7f5992fa89b72fa2a58"
-  },
-  {
-   "title": "【解説】リーマン予想の証明、3つの主張はどこまで確かめられたか Claude・数学者の原稿・OpenAI",
-   "summary": "リーマン予想をめぐり、Anthropicの数学者とClaude、数学者マスッロ氏、OpenAIの主張が出ました。何を示したと言っているのか、検査はどこまで通ったのかを表で比べ、「通常」「一般化」「拡張」の違いと、12月31日に追加されたOpenAIの主張も解説します。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/127013/"
   }
  ]
 }
