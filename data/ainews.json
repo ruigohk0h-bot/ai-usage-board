@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T17:05:20+09:00",
+ "updated_at": "2027-01-01T18:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "OpenAIハードウェア担当副社長が言及：自社ウエハー工場建設を排除せず、全面的な垂直統合も視野",
-   "summary": "OpenAIのハードウェア担当副社長リチャード・ホー氏は最近のインタビューで、人工知能（AI）がチップ設計やデータセンター最適化の能力を高め続ける中、同社が将来的に自社でウエハー工場を建設し、全面的な垂直統合へ踏み出す可能性を排除しないと述べた。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/16667c53-3b2f-4e0f-9526-9a15b2613285"
+   "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+   "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・",
+   "source": "au Webポータル",
+   "url": "https://article.auone.jp/348e471c-7a1c-4eab-ae04-536dceeba9e1"
   },
   {
-   "title": "OpenAIのAI、「宇宙検閲官仮説」に反例を提示 ブラックホールに隠れない特異点",
-   "summary": "米OpenAIは12月31日、未公開のAIモデルが、物理学者ロジャー・ペンローズ氏の提唱した「宇宙検閲官仮説」の反例を数学的に構成したと発表した。",
-   "source": "CNET Japan",
-   "url": "https://japan.cnet.com/article/35257193/"
+   "title": "YouTube動画「SolidCraft×Claude Code入門」を配信しました",
+   "summary": "FabScene公式YouTubeチャンネルで、無料の3D CAD「SolidCraft」とAIの「Claude Code」を使い、文章を送るだけでiPhone用スタンドを設計する入門動画を公開しました。",
+   "source": "FabScene",
+   "url": "https://fabscene.com/new/infomation/youtube-solidcraft-claude-code-howto/"
   },
   {
-   "title": "OpenAI、自動車関連どうなる？ 資産２億円を築いた投資家が見る2027年の「勝ち筋」",
-   "summary": "2027年の日経平均はどこまで動くのか。生成AI関連は再び相場を牽引できるのか。そして、置いていかれた自動車関連に出番はあるのか。 文房具店主としても仕事をこなしながら、資産2億円を築いた「名古屋の長期投資家」ことなごちょうさんは、「ボックス相場」をメインシナリオに据えつつ、景…",
-   "source": "みんかぶ（マガジン）",
-   "url": "https://mag.minkabu.jp/money/45581/?membership=1"
+   "title": "Claudeのチャットタイトル誤共有が2年半、Anthropicが対象範囲を発表",
+   "summary": "Anthropicは公式ヘルプセンターで、Claudeのチャット・プロジェクト・アーティファクトのタイトルを、不正検知のため契約しているベンダー「Sift」へ誤って送信していたことを明らかにしました。 最も長いWeb版・ […]",
+   "source": "shiritomo",
+   "url": "https://hashout.jp/ai/17349/"
   },
   {
-   "title": "米NSA、4週間ぶりに再警告…「耐量子暗号への移行をさらに急ぐべき」",
-   "summary": "米国家安全保障局（NSA）が既存暗号方式の脆弱性を再び公にし、耐量子暗号（PQC）への移行を急ぐよう促した。NSAは国家情報長官室（ODNI）、国家サイバー長官室（ONCD）、サイバーセキュリティ・インフラセキュリティ庁（CISA）、米国立標準技術研究所（NIST）と共同で発表…",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/0039ad3b-8c66-4098-97f7-db5262314abb"
+   "title": "OpenAIの4次元ポアンカレ予想反証に残る課題―数学者バエズが問う「11/8予想」",
+   "summary": "OpenAIは2026年12月4日付の研究原稿で、4次元の滑らかなポアンカレ予想を反証したと発表した。一方、数学者ジョン・バエズは12月30日、ポアンカレ予想の後継に位置付ける数学の難問を提示した。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20270101/885191.html"
   }
  ]
 }
