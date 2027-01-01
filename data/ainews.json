@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T20:05:15+09:00",
+ "updated_at": "2027-01-01T21:05:14+09:00",
  "stale": false,
  "items": [
   {
-   "title": "Grok 5ベータ版がリリース、利用できる人と料金",
-   "summary": "SpaceXのAI部門SpaceXSIは12月31日、プログラミングや複雑な技術作業向けの新しい主力モデル「Grok 5」をベータ版で公開した。API料金の定価は100万トークンあたり入力2ドル、出力6ドル。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51494/grok-5-beta-riyo-ryokin"
+   "title": "米ニューヨーク州のRAISE法が発効、最先端AI開発者に72時間以内のインシデント報告を義務付け",
+   "summary": "米ニューヨーク州の「責任あるAI安全・教育法（RAISE法）」が金曜日に発効し、同州は米国で最も先進的な人工知能モデルを開発する企業に拘束力のある安全報告義務を課す最初の州の一つとなった。",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/bb47b2f3-656a-457e-abb8-f92eea872d27"
   },
   {
-   "title": "ChatGPTデスクトップ版のバグ、コードと.envファイルがOpenAIに送信",
-   "summary": "コーディングエージェントのCodexを内蔵するChatGPTのデスクトップアプリが、利用者がアナリティクス（利用データの収集）をオフにしていた場合でも、ローカルのコード変更をOpenAIのサーバーに送信していた。",
+   "title": "サーバーログとGoogle AnalyticsでAIエージェントを見分ける方法",
+   "summary": "サーバーログでAIエージェントを見つける方法を解説。ユーザーエージェントとIPアドレスの照合、Web Bot Auth署名の記録、nginxの設定例、Google Analytics 4に表示されない訪問、ブロックすべきページの判断基準まで、CloudflareとCHEQの20…",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51456/chatgpt-desktop-code-env-file-bug"
+   "url": "https://pasqualepillitteri.it/ja/news/51584/server-log-ga4-ai-agent-miwakekata"
   },
   {
-   "title": "Anthropicが謝罪、Claudeのチャット名を2024年からSiftに送信",
-   "summary": "Anthropicは、同社のAIアシスタントClaudeで起きた2件のプライバシー問題について謝罪しました。影響範囲が広いのは会話のタイトルに関するもので、2024年6月から2026年12月まで、外部企業のSiftに渡っていました。",
+   "title": "Grok 5のマンハッタンがブラウザに登場、実際に遊んでみた",
+   "summary": "SpaceXSIがGrok 5のデモとして公開する3Dの「マンハッタン」は、アカウント不要の無料でブラウザから遊べる。2027年1月1日に試すと、徒歩、タクシー、ヘリコプター、地下鉄はいずれも動作した一方、もう1本の遊べるデモであるサンフランシスコのレースは読み込み画面のまま始…",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51416/anthropic-shazai-claude-chat-title-sift"
+   "url": "https://pasqualepillitteri.it/ja/news/51562/grok-5-s-manhattan-arrives-in-the-browser-ja"
   },
   {
-   "title": "Foxitに不正アクセス、盗まれた鍵でMicrosoft 365にサインイン",
-   "summary": "2026年12月31日、たった1つのIPアドレスが、Foxitに関連するシークレットキーを使って75の組織のMicrosoft環境にアクセスした。従業員のパスワードは1つも知る必要がなかった。この数字は、Huntressが保護している顧客を対象に行った最初の調査で数えたものだ。",
+   "title": "B2BのエージェンティックAI、エージェントで買う顧客への備え方",
+   "summary": "Gartnerは2028年までにB2B購買の90%がAIエージェント経由になると予測しています。エージェンティックAIの仕組みや中小企業への影響、リスク、導入の始め方に加え、エージェントに自社を見つけてもらうための商品データの整え方、カタログや価格表の見直し方、比較業務から小さ…",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51424/foxit-fusei-access-microsoft-365-kagi"
+   "url": "https://pasqualepillitteri.it/ja/news/51541/agentic-ai-b2b-2027"
   }
  ]
 }
