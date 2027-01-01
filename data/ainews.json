@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-01T14:05:11+09:00",
+ "updated_at": "2027-01-01T15:05:10+09:00",
  "stale": false,
  "items": [
+  {
+   "title": "米NSA、4週間ぶりに再警告…「耐量子暗号への移行をさらに急ぐべき」",
+   "summary": "米国家安全保障局（NSA）が既存暗号方式の脆弱性を再び公にし、耐量子暗号（PQC）への移行を急ぐよう促した。NSAは国家情報長官室（ODNI）、国家サイバー長官室（ONCD）、サイバーセキュリティ・インフラセキュリティ庁（CISA）、米国立標準技術研究所（NIST）と共同で発表…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/0039ad3b-8c66-4098-97f7-db5262314abb"
+  },
+  {
+   "title": "マスク氏、レーダーチャートを転載しGrok 5のClaude蒸留を否定 論争はなお沈静化せず",
+   "summary": "マスク氏はSNS「X」でSemiAnalysis創業者ディラン・パテルのモデル能力比較テストを転載し、「まさにその通り」と応じて、Grok 5がAnthropicのClaudeモデルを蒸…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/c5805077-3c0c-482e-9185-e8abf039b4fd"
+  },
+  {
+   "title": "エヌビディア、2027年はチップ販売だけにとどまらず オープンウェイトモデル「Nemotron」がOpenAI、Anthropicに挑むと期待",
+   "summary": "エヌビディア （NVIDIA）の人工知能（AI）市場における次の成長エンジンは、もはやGPUだけではないかもしれない。テクノロジー調査会社Futurum Groupのダニエル・ニューマンCEOは、エヌビディア自社のオープンウェイトモデル「Nemotron」が2027年にOpen…",
+   "source": "BigGo ファイナンス",
+   "url": "https://finance.biggo.jp/news/3e9447e3-51cf-4af6-b5fa-b25a082a581d"
+  },
   {
    "title": "Anthropic、2件のプライバシー問題を受け全面監査を開始 サプライヤー関係とデータ収集原則の公開を約束",
    "summary": "Anthropic のエンジニアリング責任者ラフル・パティル氏は1月1日、先ごろ明らかになった2件のユーザープライバシー問題について公開謝罪し、自社のデータ収集実務とサプライヤー関係を全面監査し、監査結果を公表して外部の監視を受け入れると発表した。",
    "source": "BigGo ファイナンス",
    "url": "https://finance.biggo.jp/news/2c048a30-9e2f-4a02-b7fe-88db71484055"
-  },
-  {
-   "title": "『AIを育てる仕事術』を出版｜生成AIとともに170ページの実用書を制作",
-   "summary": "～ひとりの知恵を、AIで会社の力に。経営者・秘書・バックオフィス担当者に向け、日々の仕事をAIに任せられるようになるまでの試行錯誤を漫画と実例で紹介～ yellow door株式会社は、『AIを育てる仕事術 ― 非エンジニアが、毎日の仕事を任せられるようになるまで』を、Amaz…",
-   "source": "Infoseek",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000009_000176066/"
-  },
-  {
-   "title": "NVIDIAの研究「SceneAnything」、動画1本から編集できる3D場面を作る 主な結果はClaude Opus 5.5を使用",
-   "summary": "NVIDIAなどの研究「SceneAnything」は、動画1本を、物体ごとに分かれて編集できるBlenderの3D場面にします。AIエージェントが計画、部品作り、審査を分担し、主な結果はClaude Opus 5.5を使用。",
-   "source": "innovaTopia",
-   "url": "https://innovatopia.jp/ai/ai-news/127015/"
-  },
-  {
-   "title": "Javaゼロ行でMinecraft Modを9万4000行生成 — Claude Codeで「コードを書かないModding」は実用レベルに達したか",
-   "summary": "1月1日、How-To Geekが「I asked Claude Code to build me a Minecraft mod and modpack, and I never had to touch a line of Java」と題した記事を公開した。",
-   "source": "ai.freelance-job.com",
-   "url": "https://ai.freelance-job.com/article/6b36dc0e992fa89b72fa2bf3"
   }
  ]
 }
