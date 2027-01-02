@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T17:47:52+09:00",
+ "updated_at": "2027-01-02T18:05:15+09:00",
  "stale": false,
  "items": [
   {
@@ -15,16 +15,16 @@
    "url": "https://pasqualepillitteri.it/ja/news/51874/ios-27-iphone-kougeki-d0wnp0ur"
   },
   {
+   "title": "フランスの電気自動車のカルト・グリーズ、公式シミュレーターでkWを課税馬力に換算する方法",
+   "summary": "電気自動車の課税馬力（chevaux fiscaux）は、登録証（certificat d’immatriculation、通称「carte grise」）のP.2欄に記載されたキロワット（kW）表示の出力から、0.00018 × kW² + 0.0387 × kW + 1.3…",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51853/furansu-denki-jidosha-carte-grise-kw-kazei-bariki-shimyureta"
+  },
+  {
    "title": "ProjectDiscovery、認証情報を収集するNucleiテンプレートの公開を確認",
    "summary": "2027年1月1日 、ProjectDiscoveryの nuclei-templates リポジトリが、公式鍵で署名されたテンプレートを配布した。その中には、実行されたマシンからデータやトークンを収集するコードが含まれていた。",
    "source": "Pasquale Pillitteri",
    "url": "https://pasqualepillitteri.it/ja/news/51867/projectdiscovery-nuclei-template-ninsho-joho"
-  },
-  {
-   "title": "BYD Electronic、江向栄執行董事の刑事拘留を公表",
-   "summary": "BYD Electronicは2026年12月31日、執行董事の江向栄氏が中国の警察で 刑事拘留 されていることを明らかにし、同日付で同氏の経営・執行権限をすべて停止した。容疑は示していない。同社は、現時点の情報では本件はグループに関係しないとしている。",
-   "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51843/byd-electronic-jiang-xiangrong-keiji-koryu"
   }
  ]
 }
