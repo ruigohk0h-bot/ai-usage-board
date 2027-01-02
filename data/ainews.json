@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-02T00:05:11+09:00",
+ "updated_at": "2027-01-02T17:47:52+09:00",
  "stale": false,
  "items": [
   {
-   "title": "米エヌビディアに対抗するケレブラス、5月の高値から71%下落 OpenAI依存が380ドル回復の重荷に",
-   "summary": "ケレブラス・システムズ（ CBRS ）は、5月の上場初日に付けた場中高値から71%下落しており、380ドルへの回復は今や1社の顧客と1つの年にかかっている。すなわちOpenAIと2028年だ。そこに到達するには、12月31日終値から242%の上昇が必要となる。",
-   "source": "BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/d248a33e-a7e5-4583-8fd5-7812515b8941"
-  },
-  {
-   "title": "〝Claudeのチャット題名送信〟はいつから続いた？AIが付ける要約が外部業者へまさかの約2年半（尾藤克之） - エキスパート",
-   "summary": "＜要約＞アンソロピックは米国時間の2026年12月31日、AI「Claude」のチャットの題名を外部業者に送っていたと公表した。送信先は不正検知の委託先Siftで、意図しない送信は全プランで2024年",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/ae227304bbb5775f5574b3a9331ef3785def2ab0"
-  },
-  {
-   "title": "日本の生成AI有料利用、7.7%に上昇――「国際最下位の15.5%」は2025年9月時点のデータ",
-   "summary": "生成AIの無料版を使う人は、この1年でほぼ倍増しました。 NTTドコモ モバイル社会研究所が2026年12月28日に発表した調査（15〜69歳、有効回答7,223人）によると、プライベートで生成AIの無料版だけを使う人は […]",
-   "source": "shiritomo",
-   "url": "https://hashout.jp/ai/17357/"
-  },
-  {
-   "title": "2027年おすすめボードゲーム30選、家族・カップル・大人数で楽しめる",
-   "summary": "2027年に買いたいおすすめのボードゲーム は、テーブルを囲む顔ぶれによって変わる。これから始める家族ならCarcassonneかTicket to Ride Europeがあれば十分だ。",
+   "title": "River-1-Base公開、2.66兆パラメータのオープンウェイトモデル",
+   "summary": "River AIは2026年12月31日、言語モデル River-1-Base の重みを公開しました。パラメータ数は2.66兆（2.66T）、コンテキストウィンドウは1,048,576トークンです。誰でもHugging Faceからダウンロードでき、仕事にも使えます。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51622/osusume-board-game-2027"
+   "url": "https://pasqualepillitteri.it/ja/news/51887/river-1-base-open-weight-model-2-66cho"
+  },
+  {
+   "title": "iOS 27のiPhoneを狙う攻撃ツール「d0wnp0ur」、サイト閲覧だけで被害の恐れ",
+   "summary": "d0wnp0ur と呼ばれる攻撃キットが、Webページを通じてiOS 27のiPhoneへの侵入を試みている。対象は27.0から27.2.1までのバージョンだ。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51874/ios-27-iphone-kougeki-d0wnp0ur"
+  },
+  {
+   "title": "ProjectDiscovery、認証情報を収集するNucleiテンプレートの公開を確認",
+   "summary": "2027年1月1日 、ProjectDiscoveryの nuclei-templates リポジトリが、公式鍵で署名されたテンプレートを配布した。その中には、実行されたマシンからデータやトークンを収集するコードが含まれていた。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51867/projectdiscovery-nuclei-template-ninsho-joho"
+  },
+  {
+   "title": "BYD Electronic、江向栄執行董事の刑事拘留を公表",
+   "summary": "BYD Electronicは2026年12月31日、執行董事の江向栄氏が中国の警察で 刑事拘留 されていることを明らかにし、同日付で同氏の経営・執行権限をすべて停止した。容疑は示していない。同社は、現時点の情報では本件はグループに関係しないとしている。",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/ja/news/51843/byd-electronic-jiang-xiangrong-keiji-koryu"
   }
  ]
 }
