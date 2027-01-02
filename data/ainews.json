@@ -1,30 +1,30 @@
 {
- "updated_at": "2027-01-02T18:05:15+09:00",
+ "updated_at": "2027-01-02T19:05:13+09:00",
  "stale": false,
  "items": [
   {
-   "title": "River-1-Base公開、2.66兆パラメータのオープンウェイトモデル",
-   "summary": "River AIは2026年12月31日、言語モデル River-1-Base の重みを公開しました。パラメータ数は2.66兆（2.66T）、コンテキストウィンドウは1,048,576トークンです。誰でもHugging Faceからダウンロードでき、仕事にも使えます。",
+   "title": "三目並べでハッカーのAIエージェントが脱線する仕組みをイタリア市民保護局が公表",
+   "summary": "コンピューターシステムを攻撃するAIエージェントは、三目並べの対局で気をそらすことができる。イタリア市民保護局のCSIRTの実験室では、ゲームに勝ってもどの扉も開かないと知りながら、 112件の攻撃キャンペーンのうち101件 で対局に応じた。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51887/river-1-base-open-weight-model-2-66cho"
+   "url": "https://pasqualepillitteri.it/ja/news/51991/italy-civil-protection-tic-tac-toe-ai-hacker-agents-ja"
   },
   {
-   "title": "iOS 27のiPhoneを狙う攻撃ツール「d0wnp0ur」、サイト閲覧だけで被害の恐れ",
-   "summary": "d0wnp0ur と呼ばれる攻撃キットが、Webページを通じてiOS 27のiPhoneへの侵入を試みている。対象は27.0から27.2.1までのバージョンだ。",
+   "title": "GoogleがPixel 11を値上げ、日本では159,800円からに",
+   "summary": "GoogleがPixel 11シリーズの価格を引き上げた。日本のGoogleストアではPixel 11の256GBモデルが136,800円から159,800円に、Pro 1TBモデルは234,800円から303,800円へ29%高くなった。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51874/ios-27-iphone-kougeki-d0wnp0ur"
+   "url": "https://pasqualepillitteri.it/ja/news/51983/google-pixel-11-neage-159800"
   },
   {
-   "title": "フランスの電気自動車のカルト・グリーズ、公式シミュレーターでkWを課税馬力に換算する方法",
-   "summary": "電気自動車の課税馬力（chevaux fiscaux）は、登録証（certificat d’immatriculation、通称「carte grise」）のP.2欄に記載されたキロワット（kW）表示の出力から、0.00018 × kW² + 0.0387 × kW + 1.3…",
+   "title": "Claudeが米国3州の新規アカウントに年齢確認を導入",
+   "summary": "2027年1月1日から、 カリフォルニア州、コロラド州、ニューヨーク州 でウェブまたはデスクトップアプリからClaudeの新規アカウントを作る人の一部は、最初のメッセージが送信される前に年齢確認を通過する必要があります。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51853/furansu-denki-jidosha-carte-grise-kw-kazei-bariki-shimyureta"
+   "url": "https://pasqualepillitteri.it/ja/news/51947/claude-verifica-eta-california-colorado-new-york-ja"
   },
   {
-   "title": "ProjectDiscovery、認証情報を収集するNucleiテンプレートの公開を確認",
-   "summary": "2027年1月1日 、ProjectDiscoveryの nuclei-templates リポジトリが、公式鍵で署名されたテンプレートを配布した。その中には、実行されたマシンからデータやトークンを収集するコードが含まれていた。",
+   "title": "Mac版WhatsAppに1チャット198項目の記録欄を確認",
+   "summary": "Symbolic Softwareが、Mac版WhatsApp 27.1.19に1つの会話を対象にした198項目の統計レコードを確認した。既読数や閲覧回数、連絡先登録の有無などが入りうる。制御するスイッチは初期状態でオフ、暗号化が破られた形跡はない。",
    "source": "Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/ja/news/51867/projectdiscovery-nuclei-template-ninsho-joho"
+   "url": "https://pasqualepillitteri.it/ja/news/51975/whatsapp-mac-198-koumoku-chat-metadata"
   }
  ]
 }
